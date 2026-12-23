@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Moon, Sun, Clock, Menu, X, Building2 } from "lucide-react";
+import { Moon, Sun, Clock, Menu, X, Building2, Languages } from "lucide-react";
+import { useLanguage } from "@/i18n/LanguageProvider";
+import { TranslationKey } from "@/i18n/translations";
 import { Button } from "@/components/ui/button";
 import { useTheme } from "next-themes";
 import PrayerTimesModal from "@/components/features/PrayerTimesModal";
@@ -10,18 +12,21 @@ const Navbar = () => {
   const [isPrayerModalOpen, setIsPrayerModalOpen] = useState(false);
   const { theme, setTheme } = useTheme();
   const location = useLocation();
+  const { t, lang, setLang } = useLanguage();
+  const toggleLang = () => setLang(lang === "en" ? "ja" : "en");
 
   // Navigation links
   const navLinks = [
-    { path: "/", label: "Home" },
-    { path: "/about", label: "About" },
-    { path: "/prayer-times", label: "Prayer Times" },
-    { path: "/events", label: "Events" },
-    { path: "/gallery", label: "Gallery" },
-    { path: "/boycott", label: "Boycott" },
-    { path: "/donations", label: "Donations" },
-    { path: "/resources", label: "Resources" },
-    { path: "/contact", label: "Contact" },
+    { path: "/", key: "nav.home" },
+    { path: "/about", key: "nav.about" },
+    { path: "/learn-about-islam", key: "nav.learn" },
+    { path: "/prayer-times", key: "nav.prayerTimes" },
+    { path: "/events", key: "nav.events" },
+    { path: "/gallery", key: "nav.gallery" },
+    { path: "/boycott", key: "nav.boycott" },
+    { path: "/donations", key: "nav.donations" },
+    { path: "/resources", key: "nav.resources" },
+    { path: "/contact", key: "nav.contact" },
   ];
 
   const isActiveLink = (path: string) => location.pathname === path;
@@ -59,18 +64,18 @@ const Navbar = () => {
             </Link>
 
             {/* Desktop Navigation Links */}
-            <div className="hidden md:flex items-center space-x-1">
+            <div className="hidden 2xl:flex items-center space-x-1">
               {navLinks.map((link) => (
                 <Link
                   key={link.path}
                   to={link.path}
-                  className={`px-3 py-2 rounded-md text-sm font-medium transition-smooth ${
+                  className={`px-3 py-2 rounded-md text-sm font-medium whitespace-nowrap transition-smooth ${
                     isActiveLink(link.path)
                       ? "bg-primary text-primary-foreground shadow-islamic"
                       : "text-foreground hover:bg-muted hover:text-primary"
                   }`}
                 >
-                  {link.label}
+                  {t(link.key as TranslationKey)}
                 </Link>
               ))}
             </div>
@@ -85,7 +90,19 @@ const Navbar = () => {
                 className="hidden sm:flex items-center space-x-2 bg-primary/10 border-primary/20 text-primary hover:bg-primary hover:text-primary-foreground transition-smooth"
               >
                 <Clock className="h-4 w-4" />
-                <span>Prayer Times</span>
+                <span>{t("nav.prayerButton")}</span>
+              </Button>
+
+              {/* Language Toggle */}
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={toggleLang}
+                aria-label={t("lang.switchLabel")}
+                className="flex items-center gap-1 hover:bg-secondary hover:text-secondary-foreground transition-smooth"
+              >
+                <Languages className="h-4 w-4" />
+                <span>{t("lang.switchTo")}</span>
               </Button>
 
               {/* Theme Toggle */}
@@ -107,7 +124,7 @@ const Navbar = () => {
                 variant="outline"
                 size="sm"
                 onClick={() => setIsMenuOpen(!isMenuOpen)}
-                className="md:hidden"
+                className="2xl:hidden"
               >
                 {isMenuOpen ? (
                   <X className="h-4 w-4" />
@@ -120,20 +137,20 @@ const Navbar = () => {
 
           {/* Mobile Navigation Menu */}
           {isMenuOpen && (
-            <div className="md:hidden py-4 border-t border-border animate-fade-in">
+            <div className="2xl:hidden py-4 border-t border-border animate-fade-in">
               <div className="flex flex-col space-y-2">
                 {navLinks.map((link) => (
                   <Link
                     key={link.path}
                     to={link.path}
                     onClick={() => setIsMenuOpen(false)}
-                    className={`px-3 py-2 rounded-md text-sm font-medium transition-smooth ${
+                    className={`px-3 py-2 rounded-md text-sm font-medium whitespace-nowrap transition-smooth ${
                       isActiveLink(link.path)
                         ? "bg-primary text-primary-foreground"
                         : "text-foreground hover:bg-muted hover:text-primary"
                     }`}
                   >
-                    {link.label}
+                    {t(link.key as TranslationKey)}
                   </Link>
                 ))}
 

@@ -245,18 +245,6 @@ const upcomingEvents = [
     priority: "high",
   },
   {
-    title: "Quran Study Circle",
-    category: "Educational",
-    description:
-      "Weekly Quran study and tajweed sessions using the 'Noorani Qaida' method and Arabic basics for non-native speakers.",
-    date: "Every Friday / Saturdays (see schedule)",
-    time: "After Dhuhr / Asr sessions (varies)",
-    location: "Mosque Study Rooms (Men & Women separate sessions)",
-    icon: Users,
-    color: "bg-primary",
-    priority: "regular",
-  },
-  {
     title: "Interfaith Dialogue & Peace Ambassadors",
     category: "Community Outreach",
     description:
@@ -299,8 +287,8 @@ const upcomingEvents = [
     category: "Youth Program",
     description:
       "Interactive classes designed for children and teenagers to learn Quran, morals, and community values.",
-    date: "Saturdays (Weekly)",
-    time: "10:00 AM - 12:00 PM",
+    date: "Saturdays (Weekly) – please contact us first",
+    time: "4:00 PM - 5:30 PM",
     location: "Youth Learning Center",
     icon: Calendar,
     color: "bg-primary",

@@ -7,6 +7,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { getFajrOpening } from "@/utils/prayerTimes";
+import { useLanguage } from "@/i18n/LanguageProvider";
 
 interface OpeningTimesProps {
   className?: string;
@@ -14,22 +15,23 @@ interface OpeningTimesProps {
 
 const OpeningTimes = ({ className = "" }: OpeningTimesProps) => {
   const fajr = getFajrOpening();
+  const { t } = useLanguage();
 
   const rows = [
     {
-      label: "Fajr (every day)",
+      label: t("opening.fajr"),
       time: `${fajr.start} – ${fajr.end}`,
-      note: "Opens at Fajr time for 30 minutes; the time changes daily",
+      note: t("opening.fajrNote"),
     },
     {
-      label: "Isha (every day)",
+      label: t("opening.isha"),
       time: "20:00 – 20:30",
-      note: "Fixed time",
+      note: t("opening.ishaNote"),
     },
     {
-      label: "Jumu'ah (Friday)",
+      label: t("opening.jumuah"),
       time: "12:00 – 13:30",
-      note: "Friday khutba and prayer",
+      note: t("opening.jumuahNote"),
     },
   ];
 
@@ -40,9 +42,9 @@ const OpeningTimes = ({ className = "" }: OpeningTimesProps) => {
           <div className="bg-primary/10 p-2 rounded-lg">
             <DoorOpen className="h-6 w-6 text-primary" />
           </div>
-          <span>Masjid Opening Times</span>
+          <span>{t("opening.title")}</span>
         </CardTitle>
-        <CardDescription>Japan time (Nagasaki)</CardDescription>
+        <CardDescription>{t("opening.tz")}</CardDescription>
       </CardHeader>
       <CardContent className="space-y-4">
         {rows.map((row) => (
@@ -61,10 +63,7 @@ const OpeningTimes = ({ className = "" }: OpeningTimesProps) => {
         ))}
         <div className="flex items-start gap-3 rounded-lg bg-muted p-4 text-sm text-muted-foreground">
           <Info className="h-5 w-5 shrink-0 text-secondary mt-0.5" />
-          <p>
-            We don't have a regular imam at the moment, so the masjid is closed
-            outside these times. We are sorry for the inconvenience.
-          </p>
+          <p>{t("opening.notice")}</p>
         </div>
       </CardContent>
     </Card>

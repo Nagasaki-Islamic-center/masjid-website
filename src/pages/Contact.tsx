@@ -266,29 +266,6 @@ const Contact = () => {
         </div>
       </section>
 
-      {/* Emergency Contact */}
-      <section className="py-16 px-4">
-        <div className="container mx-auto max-w-4xl">
-          <Card className="bg-gradient-islamic text-white">
-            <CardContent className="p-8 text-center space-y-4">
-              <Phone className="h-12 w-12 mx-auto text-secondary" />
-              <h3 className="text-2xl font-bold">Emergency Contact</h3>
-              <p className="text-white/90">
-                For urgent matters or emergencies requiring immediate Islamic
-                guidance
-              </p>
-              <div className="space-y-2">
-                {/* <p className="text-xl font-bold text-secondary">
-                  080-5216-1966
-                </p> */}
-                <p className="text-sm text-white/80">
-                  Available 24/7 for community members
-                </p>
-              </div>
-            </CardContent>
-          </Card>
-        </div>
-      </section>
     </div>
   );
 };

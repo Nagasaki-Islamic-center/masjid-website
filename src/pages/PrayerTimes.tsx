@@ -10,10 +10,12 @@ import { Badge } from "@/components/ui/badge";
 import { getPrayerTimes, getNextPrayer, NAGASAKI } from "@/utils/prayerTimes";
 import { Coordinates, Qibla } from "adhan";
 import OpeningTimes from "@/components/features/OpeningTimes";
+import { useLanguage } from "@/i18n/LanguageProvider";
 
 const PrayerTimes = () => {
   const prayerTimes = getPrayerTimes();
   const nextPrayer = getNextPrayer();
+  const { t } = useLanguage();
   const qibla = Math.round(
     Qibla(new Coordinates(NAGASAKI.latitude, NAGASAKI.longitude))
   );
@@ -24,10 +26,10 @@ const PrayerTimes = () => {
       <section className="bg-gradient-islamic text-white py-20 px-4 pattern-islamic">
         <div className="container mx-auto text-center space-y-6 relative z-10">
           <h1 className="text-5xl md:text-6xl font-bold animate-fade-in">
-            Prayer Times
+            {t("prayer.title")}
           </h1>
           <p className="text-xl text-white/90 max-w-3xl mx-auto animate-slide-up">
-            Stay connected with Allah through timely prayers
+            {t("prayer.subtitle")}
           </p>
           <div className="flex items-center justify-center space-x-2 text-secondary">
             <MapPin className="h-5 w-5" />
@@ -48,7 +50,7 @@ const PrayerTimes = () => {
               {nextPrayer && (
                 <div className="flex items-center justify-center space-x-4">
                   <Badge variant="secondary" className="text-lg px-4 py-2">
-                    Next Prayer: {nextPrayer.name} at {nextPrayer.time}
+                    {t("prayer.next")}: {nextPrayer.name} {nextPrayer.time}
                   </Badge>
                 </div>
               )}
@@ -99,8 +101,7 @@ const PrayerTimes = () => {
             ))}
           </div>
           <p className="text-center text-sm text-muted-foreground">
-            Calculated every day for Nagasaki (Muslim World League method).
-            Times are Japan time.
+            {t("prayer.calcNote")}
           </p>
 
           {/* Opening Times */}

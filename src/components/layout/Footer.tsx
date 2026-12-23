@@ -6,8 +6,10 @@
 import { Building2, MapPin, Phone, Mail, Clock, Heart } from "lucide-react";
 import { Link } from "react-router-dom";
 import { getPrayerTimes } from "@/utils/prayerTimes";
+import { useLanguage } from "@/i18n/LanguageProvider";
 
 const Footer = () => {
+  const { t } = useLanguage();
   const footerPrayers = getPrayerTimes().prayers.filter(
     (p) => p.name !== "Shuruq"
   );
@@ -49,45 +51,51 @@ const Footer = () => {
 
           {/* Quick Links */}
           <div className="space-y-4 flex flex-col items-center md:items-start">
-            <h3 className="font-bold text-lg text-secondary">Quick Links</h3>
+            <h3 className="font-bold text-lg text-secondary">{t("footer.quickLinks")}</h3>
             <nav className="flex flex-col space-y-2 items-center md:items-start">
               <Link
                 to="/about"
                 className="text-sm hover:text-secondary transition-smooth"
               >
-                About Us
+                {t("nav.about")}
+              </Link>
+              <Link
+                to="/learn-about-islam"
+                className="text-sm hover:text-secondary transition-smooth"
+              >
+                {t("nav.learn")}
               </Link>
               <Link
                 to="/prayer-times"
                 className="text-sm hover:text-secondary transition-smooth"
               >
-                Prayer Times
+                {t("nav.prayerTimes")}
               </Link>
               <Link
                 to="/events"
                 className="text-sm hover:text-secondary transition-smooth"
               >
-                Events
+                {t("nav.events")}
               </Link>
 
               <Link
                 to="/resources"
                 className="text-sm hover:text-secondary transition-smooth"
               >
-                Resources
+                {t("nav.resources")}
               </Link>
               <Link
                 to="/contact"
                 className="text-sm hover:text-secondary transition-smooth"
               >
-                Contact Us
+                {t("nav.contact")}
               </Link>
             </nav>
           </div>
 
           {/* Contact Information */}
           <div className="space-y-4 flex flex-col items-center md:items-start">
-            <h3 className="font-bold text-lg text-secondary">Contact Info</h3>
+            <h3 className="font-bold text-lg text-secondary">{t("footer.contactInfo")}</h3>
             <div className="space-y-3 w-full max-w-xs">
               <div className="flex items-center md:items-start space-x-3 justify-center md:justify-start">
                 <MapPin className="h-5 w-5 text-secondary mt-0.5" />
@@ -130,7 +138,7 @@ const Footer = () => {
           {/* Prayer Times Summary */}
           <div className="space-y-4 flex flex-col items-center md:items-start">
             <h3 className="font-bold text-lg text-secondary">
-              Today's Prayers
+              {t("footer.todaysPrayers")}
             </h3>
             <div className="space-y-2 w-full max-w-xs">
               {footerPrayers.map((p) => (

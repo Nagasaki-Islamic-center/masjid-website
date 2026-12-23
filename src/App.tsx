@@ -9,6 +9,8 @@ import ScrollToTopForNav from "@/components/layout/ScrollToTopForNav";
 import Footer from "@/components/layout/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
 import React from "react";
+import { LanguageProvider } from "@/i18n/LanguageProvider";
+import LearnAboutIslam from "./pages/LearnAboutIslam";
 import "./Scrollbar.css";
 
 // Pages
@@ -33,6 +35,7 @@ const App = () => (
       enableSystem
       disableTransitionOnChange
     >
+      <LanguageProvider>
       <TooltipProvider>
         <Toaster />
         <Sonner />
@@ -51,6 +54,7 @@ const App = () => (
                 <Route path="/donations" element={<Donations />} />
                 <Route path="/resources" element={<Resources />} />
                 <Route path="/contact" element={<Contact />} />
+                <Route path="/learn-about-islam" element={<LearnAboutIslam />} />
                 <Route path="*" element={<NotFound />} />
               </Routes>
             </main>
@@ -59,6 +63,7 @@ const App = () => (
           </div>
         </BrowserRouter>
       </TooltipProvider>
+      </LanguageProvider>
     </ThemeProvider>
   </QueryClientProvider>
 );

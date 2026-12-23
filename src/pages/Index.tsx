@@ -27,6 +27,10 @@ import InteractiveHero from "@/components/features/InteractiveHero";
 import HijriCalendar from "@/components/features/HijriCalendar";
 import Reveal from "@/components/Reveal";
 import PostersSection from "@/components/features/PostersSection";
+import WelcomeSection from "@/components/features/WelcomeSection";
+import FreeQuranSection from "@/components/features/FreeQuranSection";
+import QASection from "@/components/features/QASection";
+import LearnTeaser from "@/components/features/LearnTeaser";
 
 const Index = () => {
   const galleryImages = [
@@ -49,6 +53,12 @@ const Index = () => {
           <InteractiveHero />
         </div>
       </div>
+
+      {/* Welcome everyone */}
+      <WelcomeSection />
+
+      {/* Free Japanese Qur'an */}
+      <FreeQuranSection />
 
       {/* Enhanced Community Showcase Section */}
       <Reveal>
@@ -528,17 +538,6 @@ const Index = () => {
                             </div>
                           </div>
 
-                          <div className="flex items-center space-x-3">
-                            <div className="bg-secondary/10 p-2 rounded-lg">
-                              <BookOpen className="h-5 w-5 text-secondary" />
-                            </div>
-                            <div>
-                              <p className="font-medium">Quran Study Circle</p>
-                              <p className="text-sm text-muted-foreground">
-                                Saturdays 17:00
-                              </p>
-                            </div>
-                          </div>
                         </div>
 
                         <div className="space-y-3">
@@ -549,7 +548,8 @@ const Index = () => {
                             <div>
                               <p className="font-medium">Youth Programs</p>
                               <p className="text-sm text-muted-foreground">
-                                Saturdays 16:00
+                                Saturdays 16:00 – 17:30 (please contact us
+                                first)
                               </p>
                             </div>
                           </div>
@@ -582,6 +582,12 @@ const Index = () => {
       </Reveal>
       {/* Reminder posters */}
       <PostersSection />
+
+      {/* About Islam */}
+      <LearnTeaser />
+
+      {/* Questions & Answers */}
+      <QASection />
 
       {/* Call to Action Section */}
       <Reveal>

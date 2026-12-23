@@ -26,6 +26,7 @@ import mosqueInterior from "@/assets/mosque-interior.jpg";
 import InteractiveHero from "@/components/features/InteractiveHero";
 import HijriCalendar from "@/components/features/HijriCalendar";
 import Reveal from "@/components/Reveal";
+import PostersSection from "@/components/features/PostersSection";
 
 const Index = () => {
   const galleryImages = [
@@ -579,6 +580,9 @@ const Index = () => {
           </div>
         </section>
       </Reveal>
+      {/* Reminder posters */}
+      <PostersSection />
+
       {/* Call to Action Section */}
       <Reveal>
         <section className="py-20 px-4 bg-gradient-hero relative overflow-hidden">

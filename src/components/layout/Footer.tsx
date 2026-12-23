@@ -5,8 +5,12 @@
 
 import { Building2, MapPin, Phone, Mail, Clock, Heart } from "lucide-react";
 import { Link } from "react-router-dom";
+import { getPrayerTimes } from "@/utils/prayerTimes";
 
 const Footer = () => {
+  const footerPrayers = getPrayerTimes().prayers.filter(
+    (p) => p.name !== "Shuruq"
+  );
   const currentYear = new Date().getFullYear();
 
   return (
@@ -112,12 +116,12 @@ const Footer = () => {
               <div className="flex items-center space-x-3 justify-center md:justify-start">
                 <Mail className="h-5 w-5 text-secondary" />
                 <a
-                  href="mailto:info@nagasakiislamiccenter.com"
+                  href="mailto:nagasakiislamiccenter@gmail.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center"
                 >
-                  <p className="text-sm">info@nagasakiislamiccenter.com</p>
+                  <p className="text-sm">nagasakiislamiccenter@gmail.com</p>
                 </a>
               </div>
             </div>
@@ -129,26 +133,15 @@ const Footer = () => {
               Today's Prayers
             </h3>
             <div className="space-y-2 w-full max-w-xs">
-              <div className="flex justify-between items-center text-sm">
-                <span>Fajr</span>
-                <span className="text-secondary">4:42</span>
-              </div>
-              <div className="flex justify-between items-center text-sm">
-                <span>Dhuhr</span>
-                <span className="text-secondary">12:15</span>
-              </div>
-              <div className="flex justify-between items-center text-sm">
-                <span>Asr</span>
-                <span className="text-secondary">15:45</span>
-              </div>
-              <div className="flex justify-between items-center text-sm">
-                <span>Maghrib</span>
-                <span className="text-secondary">18:25 </span>
-              </div>
-              <div className="flex justify-between items-center text-sm">
-                <span>Isha</span>
-                <span className="text-secondary">19:43</span>
-              </div>
+              {footerPrayers.map((p) => (
+                <div
+                  key={p.name}
+                  className="flex justify-between items-center text-sm"
+                >
+                  <span>{p.name}</span>
+                  <span className="text-secondary tabular-nums">{p.time}</span>
+                </div>
+              ))}
             </div>
           </div>
         </div>

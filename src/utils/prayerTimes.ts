@@ -1,6 +1,21 @@
+import {
+  CalculationMethod,
+  Coordinates,
+  Madhab,
+  PrayerTimes as AdhanPrayerTimes,
+} from "adhan";
+
+/**
+ * Prayer times for Nagasaki, calculated every day in the browser
+ * (Muslim World League method, standard Asr), always shown in Japan time.
+ */
+
+export const NAGASAKI = { latitude: 32.7503, longitude: 129.8777 };
+export const TIME_ZONE = "Asia/Tokyo";
+
 export interface PrayerTime {
   name: string;
-  time: string;
+  time: string; // "HH:MM" in Japan time
   arabic: string;
 }
 
@@ -9,90 +24,87 @@ export interface DailyPrayerTimes {
   prayers: PrayerTime[];
 }
 
-export const getPrayerTimes = (): DailyPrayerTimes => {
-  const today = new Date();
-  const dateString = today.toLocaleDateString("en-US", {
+const timeFormatter = new Intl.DateTimeFormat("en-GB", {
+  timeZone: TIME_ZONE,
+  hour: "2-digit",
+  minute: "2-digit",
+  hour12: false,
+});
+
+export const formatJapanTime = (date: Date): string =>
+  timeFormatter.format(date);
+
+/** Today's calendar date in Japan, as a Date at local noon (safe for adhan). */
+const japanToday = (now: Date = new Date()): Date => {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: TIME_ZONE,
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(now); // YYYY-MM-DD
+  const [y, m, d] = parts.split("-").map(Number);
+  return new Date(y, m - 1, d, 12, 0, 0);
+};
+
+const calculate = (day: Date) => {
+  const params = CalculationMethod.MuslimWorldLeague();
+  params.madhab = Madhab.Shafi;
+  return new AdhanPrayerTimes(
+    new Coordinates(NAGASAKI.latitude, NAGASAKI.longitude),
+    day,
+    params
+  );
+};
+
+/** Raw times for today in Japan (Date objects). */
+export const getTodayAdhanTimes = (now: Date = new Date()) =>
+  calculate(japanToday(now));
+
+export const getPrayerTimes = (now: Date = new Date()): DailyPrayerTimes => {
+  const t = getTodayAdhanTimes(now);
+  const date = new Intl.DateTimeFormat("en-US", {
+    timeZone: TIME_ZONE,
     weekday: "long",
     year: "numeric",
     month: "long",
     day: "numeric",
-  });
+  }).format(now);
 
   const prayers: PrayerTime[] = [
-    {
-      name: "Fajr",
-      time: "4:42",
-      arabic: "الفجر",
-    },
-    {
-      name: "Shuruq",
-      time: "5:57",
-      arabic: "الشروق",
-    },
-    {
-      name: "Dhuhr",
-      time: "12:15",
-      arabic: "الظهر",
-    },
-    {
-      name: "Asr",
-      time: "15:45",
-      arabic: "العصر",
-    },
-    {
-      name: "Maghrib",
-      time: "18:25",
-      arabic: "المغرب",
-    },
-    {
-      name: "Isha",
-      time: "19:43",
-      arabic: "العشاء",
-    },
+    { name: "Fajr", time: formatJapanTime(t.fajr), arabic: "الفجر" },
+    { name: "Shuruq", time: formatJapanTime(t.sunrise), arabic: "الشروق" },
+    { name: "Dhuhr", time: formatJapanTime(t.dhuhr), arabic: "الظهر" },
+    { name: "Asr", time: formatJapanTime(t.asr), arabic: "العصر" },
+    { name: "Maghrib", time: formatJapanTime(t.maghrib), arabic: "المغرب" },
+    { name: "Isha", time: formatJapanTime(t.isha), arabic: "العشاء" },
   ];
 
-  return {
-    date: dateString,
-    prayers,
-  };
+  return { date, prayers };
 };
 
-/**
- * Get the next upcoming prayer
- */
-export const getNextPrayer = (): PrayerTime | null => {
-  const prayerTimes = getPrayerTimes();
-  const now = new Date();
-  const currentTime = now.getHours() * 60 + now.getMinutes();
-
-  // Convert prayer times to minutes for comparison
-  const prayerMinutes = prayerTimes.prayers.map((prayer) => {
-    const [time, period] = prayer.time.split(" ");
-    const [hours, minutes] = time.split(":").map(Number);
-    let totalMinutes = hours * 60 + minutes;
-
-    if (period === "PM" && hours !== 12) {
-      totalMinutes += 12 * 60;
-    } else if (period === "AM" && hours === 12) {
-      totalMinutes = minutes;
-    }
-
-    return { ...prayer, totalMinutes };
-  });
-
-  // Find next prayer
-  const nextPrayer = prayerMinutes.find(
-    (prayer) => prayer.totalMinutes > currentTime
-  );
-
-  if (nextPrayer) {
-    return {
-      name: nextPrayer.name,
-      time: nextPrayer.time,
-      arabic: nextPrayer.arabic,
-    };
+/** The next prayer (Shuruq is skipped), using the real current time. */
+export const getNextPrayer = (now: Date = new Date()): PrayerTime | null => {
+  const t = getTodayAdhanTimes(now);
+  const order: [string, string, Date][] = [
+    ["Fajr", "الفجر", t.fajr],
+    ["Dhuhr", "الظهر", t.dhuhr],
+    ["Asr", "العصر", t.asr],
+    ["Maghrib", "المغرب", t.maghrib],
+    ["Isha", "العشاء", t.isha],
+  ];
+  const next = order.find(([, , time]) => time.getTime() > now.getTime());
+  if (next) {
+    return { name: next[0], arabic: next[1], time: formatJapanTime(next[2]) };
   }
+  // After Isha: tomorrow's Fajr
+  const tomorrow = new Date(now.getTime() + 24 * 60 * 60 * 1000);
+  const tf = getTodayAdhanTimes(tomorrow).fajr;
+  return { name: "Fajr", arabic: "الفجر", time: formatJapanTime(tf) };
+};
 
-  // If no prayer found today, return Fajr of next day
-  return prayerTimes.prayers[0];
+/** Fajr opening window: from Fajr time for 30 minutes. */
+export const getFajrOpening = (now: Date = new Date()) => {
+  const fajr = getTodayAdhanTimes(now).fajr;
+  const end = new Date(fajr.getTime() + 30 * 60 * 1000);
+  return { start: formatJapanTime(fajr), end: formatJapanTime(end) };
 };

@@ -7,11 +7,16 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { getPrayerTimes, getNextPrayer } from "@/utils/prayerTimes";
+import { getPrayerTimes, getNextPrayer, NAGASAKI } from "@/utils/prayerTimes";
+import { Coordinates, Qibla } from "adhan";
+import OpeningTimes from "@/components/features/OpeningTimes";
 
 const PrayerTimes = () => {
   const prayerTimes = getPrayerTimes();
   const nextPrayer = getNextPrayer();
+  const qibla = Math.round(
+    Qibla(new Coordinates(NAGASAKI.latitude, NAGASAKI.longitude))
+  );
 
   return (
     <div className="min-h-screen">
@@ -93,6 +98,13 @@ const PrayerTimes = () => {
               </Card>
             ))}
           </div>
+          <p className="text-center text-sm text-muted-foreground">
+            Calculated every day for Nagasaki (Muslim World League method).
+            Times are Japan time.
+          </p>
+
+          {/* Opening Times */}
+          <OpeningTimes className="max-w-2xl mx-auto" />
 
           {/* Information Cards */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-16">
@@ -109,7 +121,7 @@ const PrayerTimes = () => {
                   From Nagasaki, Japan, the Qibla direction (towards Mecca) is:
                 </p>
                 <div className="text-center">
-                  <div className="text-4xl font-bold text-accent">292°</div>
+                  <div className="text-4xl font-bold text-accent">{qibla}°</div>
                   <p className="text-sm text-muted-foreground">
                     West-Northwest
                   </p>

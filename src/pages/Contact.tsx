@@ -1,3 +1,4 @@
+import OpeningTimes from "@/components/features/OpeningTimes";
 import {
   MapPin,
   Phone,
@@ -5,9 +6,7 @@ import {
   Clock,
   MessageCircle,
   Facebook,
-  Twitter,
   Instagram,
-  Youtube,
 } from "lucide-react";
 import {
   Card,
@@ -127,33 +126,7 @@ const Contact = () => {
                     </p>
                   </CardContent>
                 </Card>
-                {/* Office Hours
-                <Card className="hover:shadow-islamic transition-smooth">
-                  <CardHeader>
-                    <CardTitle className="flex items-center space-x-3">
-                      <div className="bg-primary/10 p-2 rounded-lg">
-                        <Clock className="h-6 w-6 text-primary" />
-                      </div>
-                      <span>Office Hours</span>
-                    </CardTitle>
-                  </CardHeader>
-                  <CardContent className="space-y-2">
-                    <div className="flex justify-between">
-                      <span>Monday - Friday:</span>
-                      <span className="font-semibold">9:00 AM - 6:00 PM</span>
-                    </div>
-                    <div className="flex justify-between">
-                      <span>Saturday:</span>
-                      <span className="font-semibold">10:00 AM - 4:00 PM</span>
-                    </div>
-                    <div className="flex justify-between">
-                      <span>Sunday:</span>
-                      <span className="font-semibold">
-                        After Jumu'ah prayer
-                      </span>
-                    </div>
-                  </CardContent>
-                </Card> */}
+                <OpeningTimes />
               </div>
             </div>
 
@@ -278,7 +251,7 @@ const Contact = () => {
                     <h3 className="font-semibold text-foreground">
                       {social.name}
                     </h3>
-                    <p className="text-sm text-muted-foreground">
+                    <p className="text-sm text-muted-foreground break-all">
                       {social.handle}
                     </p>
                   </CardContent>
@@ -323,32 +296,32 @@ const Contact = () => {
 // Social Media Data
 const socialMediaLinks = [
   {
-    name: "Facebook",
-    handle: "@NagasakiMosque",
+    name: "Message us",
+    handle: "Facebook page",
+    icon: MessageCircle,
+    color: "bg-blue-700",
+    url: "https://www.facebook.com/profile.php?id=61598031383115",
+  },
+  {
+    name: "Facebook group",
+    handle: "Join our community",
     icon: Facebook,
     color: "bg-blue-600",
     url: "https://www.facebook.com/groups/1406226049644745/",
   },
   {
-    name: "YouTube",
-    handle: "Nagasaki Center",
-    icon: Youtube,
-    color: "bg-red-600",
-    url: "https://www.youtube.com/@NagasakiIslamicCenter",
-  },
-  {
-    name: "Twitter",
-    handle: "@NagasakiIslamic",
-    icon: Twitter,
-    color: "bg-blue-400",
-    url: "https://x.com/NICNagasaki",
-  },
-  {
     name: "Instagram",
-    handle: "@nagasaki_mosque",
+    handle: "@nagasakiislamiccenter",
     icon: Instagram,
     color: "bg-pink-600",
-    url: "https://www.instagram.com/nagasakiislamiccenter?igsh=MWpuYWxpMnowYWZnbw==",
+    url: "https://www.instagram.com/nagasakiislamiccenter/",
+  },
+  {
+    name: "Email",
+    handle: "nagasakiislamiccenter@gmail.com",
+    icon: Mail,
+    color: "bg-teal-700",
+    url: "mailto:nagasakiislamiccenter@gmail.com",
   },
 ];
 

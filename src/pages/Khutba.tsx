@@ -3,7 +3,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { useLanguage } from "@/i18n/LanguageProvider";
 import { khutbas } from "@/data/khutbas";
 
-const LOCALE = { en: "en-GB", ja: "ja-JP", id: "id-ID" } as const;
+const LOCALE = { en: "en-GB", ja: "ja-JP", id: "id-ID", ar: "ar" } as const;
 
 const Khutba = () => {
   const { tx, lang } = useLanguage();
@@ -14,13 +14,14 @@ const Khutba = () => {
         <div className="container mx-auto text-center space-y-5 relative z-10 max-w-3xl">
           <Mic className="h-12 w-12 mx-auto text-secondary" />
           <h1 className="text-4xl md:text-6xl font-bold">
-            {tx({ en: "Friday Khutba", ja: "金曜日の説教", id: "Khutbah Jumat" })}
+            {tx({ en: "Friday Khutba", ja: "金曜日の説教", id: "Khutbah Jumat", ar: "خطبة الجمعة" })}
           </h1>
           <p className="text-xl text-white/90">
             {tx({
               en: "A short summary of each week's khutba, for those who missed it and for anyone who wants to remember.",
               ja: "毎週の説教の要約です。参加できなかった方や、内容を振り返りたい方のために。",
               id: "Ringkasan singkat khutbah setiap pekan, bagi yang tidak sempat hadir dan siapa saja yang ingin mengingatnya.",
+      ar: "ملخص قصير لخطبة كل أسبوع، لمن فاتته ولمن أراد التذكّر.",
             })}
           </p>
           <p className="text-white/80">
@@ -28,6 +29,7 @@ const Khutba = () => {
               en: "Jumu'ah every Friday, 12:00 – 13:30. The khutba is in Arabic and English.",
               ja: "金曜礼拝は毎週金曜日 12:00〜13:30。説教はアラビア語と英語で行います。",
               id: "Salat Jumat setiap Jumat, 12.00 – 13.30. Khutbah dalam bahasa Arab dan Inggris.",
+      ar: "صلاة الجمعة كل جمعة من ١٢:٠٠ إلى ١٣:٣٠. الخطبة بالعربية والإنجليزية.",
             })}
           </p>
         </div>
@@ -50,7 +52,7 @@ const Khutba = () => {
                     {date} · {tx(k.hijri)}
                   </p>
                   <CardTitle className="text-2xl leading-snug">{tx(k.title)}</CardTitle>
-                  {k.arabicTitle && (
+                  {k.arabicTitle && lang !== "ar" && (
                     <p dir="rtl" lang="ar" className="font-arabic text-2xl text-primary text-right">
                       {k.arabicTitle}
                     </p>
@@ -69,7 +71,7 @@ const Khutba = () => {
                   <div className="rounded-lg bg-primary/10 p-4 space-y-3">
                     <p className="font-semibold flex items-center gap-2">
                       <CheckCircle2 className="h-5 w-5 text-primary" />
-                      {tx({ en: "This week's action", ja: "今週の実践", id: "Amalan pekan ini" })}
+                      {tx({ en: "This week's action", ja: "今週の実践", id: "Amalan pekan ini", ar: "عمل هذا الأسبوع" })}
                     </p>
                     <p>{tx(k.action)}</p>
                     {k.arabicDhikr && (
@@ -80,7 +82,7 @@ const Khutba = () => {
                   </div>
                   <div className="flex flex-wrap gap-2 text-sm">
                     <span className="text-muted-foreground">
-                      {tx({ en: "Evidence:", ja: "典拠：", id: "Dalil:" })}
+                      {tx({ en: "Evidence:", ja: "典拠：", id: "Dalil:", ar: "الأدلة:" })}
                     </span>
                     {k.evidence.map((e) => (
                       <a

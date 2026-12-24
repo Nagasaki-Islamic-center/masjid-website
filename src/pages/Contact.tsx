@@ -1,3 +1,4 @@
+import { site } from "@/config/site";
 import { useLanguage } from "@/i18n/LanguageProvider";
 import OpeningTimes from "@/components/features/OpeningTimes";
 import {
@@ -22,7 +23,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 
 const Contact = () => {
-  const { tr } = useLanguage();
+  const { tr, lang } = useLanguage();
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
@@ -63,13 +64,13 @@ const Contact = () => {
                     <p className="text-foreground font-semibold">
                       {tr("Nagasaki Islamic Center")}
                     </p>
-                    <p className="text-muted-foreground">{tr("Nagasaki City")}</p>
+                    <p className="text-muted-foreground">{site.address[lang] || site.address.en}</p>
                     <p className="text-muted-foreground">
                       {tr("Nagasaki Prefecture, Japan")}
                     </p>
                     <Button asChild variant="outline" className="mt-3">
                       <a
-                        href="https://maps.app.goo.gl/V1AyZLub78usrBXS6"
+                        href={site.mapLink}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="inline-flex items-center"

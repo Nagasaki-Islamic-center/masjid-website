@@ -1,9 +1,10 @@
-export type Lang = "en" | "ja" | "id";
+export type Lang = "en" | "ja" | "id" | "ar";
 
 export const LANGUAGES: { code: Lang; label: string }[] = [
   { code: "en", label: "English" },
   { code: "ja", label: "日本語" },
   { code: "id", label: "Bahasa Indonesia" },
+  { code: "ar", label: "العربية" },
 ];
 
 const en = {
@@ -95,7 +96,7 @@ const en = {
     "Yes. Please contact us in advance by email or Facebook message so we can arrange a date and time.",
   "qa.q5": "Can I take photos?",
   "qa.a5":
-    "Please ask first, and avoid taking photos of people while they are praying.",
+    "Yes, you are welcome to take photos. Please ask for permission before photographing people's faces.",
 
   // Learn about Islam
   "learn.title": "Want to Know About Islam?",
@@ -193,7 +194,7 @@ const ja: Record<TranslationKey, string> = {
     "はい。日時を調整しますので、事前にメールまたはFacebookのメッセージでご連絡ください。",
   "qa.q5": "写真を撮ってもいいですか？",
   "qa.a5":
-    "撮影の前にお声がけください。また、礼拝中の方の撮影はご遠慮ください。",
+    "はい、写真撮影は自由です。ただし、人の顔を撮影する場合は、事前にご本人の許可を得てください。",
 
   "learn.title": "イスラームについて知りたい方へ",
   "learn.subtitle": "イスラームに興味のある方のための、やさしい入門",
@@ -288,7 +289,7 @@ const id: Record<TranslationKey, string> = {
     "Ya. Mohon hubungi kami terlebih dahulu melalui email atau pesan Facebook agar kami bisa mengatur tanggal dan waktunya.",
   "qa.q5": "Bolehkah saya mengambil foto?",
   "qa.a5":
-    "Mohon minta izin terlebih dahulu, dan hindari memotret orang yang sedang salat.",
+    "Ya, Anda boleh mengambil foto. Mohon minta izin terlebih dahulu sebelum memotret wajah orang.",
 
   "learn.title": "Ingin Mengenal Islam?",
   "learn.subtitle": "Pengantar sederhana bagi siapa saja yang ingin tahu tentang Islam.",
@@ -301,8 +302,81 @@ const id: Record<TranslationKey, string> = {
   "learn.homeBtn": "Mengenal Islam",
 };
 
+const ar: Record<TranslationKey, string> = {
+  "nav.home": "الرئيسية",
+  "nav.about": "من نحن",
+  "nav.prayerTimes": "مواقيت الصلاة",
+  "nav.events": "الفعاليات",
+  "nav.gallery": "معرض الصور",
+  "nav.boycott": "المقاطعة",
+  "nav.donations": "التبرعات",
+  "nav.resources": "مصادر",
+  "nav.contact": "اتصل بنا",
+  "nav.learn": "عن الإسلام",
+  "nav.prayerButton": "مواقيت الصلاة",
+  "nav.peace": "الإسلام والسلام",
+  "nav.visit": "زيارة المسجد",
+  "nav.khutba": "خطبة الجمعة",
+  "nav.more": "المزيد",
+  "lang.label": "اللغة",
+  "lang.switchTo": "English",
+  "lang.switchLabel": "تغيير اللغة",
+  "footer.quickLinks": "روابط",
+  "footer.contactInfo": "معلومات التواصل",
+  "footer.todaysPrayers": "مواقيت صلاة اليوم",
+  "prayer.title": "مواقيت الصلاة",
+  "prayer.subtitle": "حافظ على صلتك بالله بأداء الصلاة في وقتها",
+  "prayer.next": "الصلاة القادمة",
+  "prayer.calcNote": "تُحسب يوميًا لمدينة ناغاساكي (طريقة رابطة العالم الإسلامي). الأوقات بتوقيت اليابان.",
+  "opening.title": "مواعيد فتح المسجد",
+  "opening.tz": "بتوقيت اليابان (ناغاساكي)",
+  "opening.fajr": "الفجر (يوميًا)",
+  "opening.fajrNote": "يُفتح وقت الفجر لمدة ٣٠ دقيقة، ويتغير الوقت يوميًا",
+  "opening.isha": "العشاء (يوميًا)",
+  "opening.ishaNote": "وقت ثابت",
+  "opening.jumuah": "الجمعة",
+  "opening.jumuahNote": "خطبة الجمعة والصلاة",
+  "opening.notice": "لا يوجد لدينا إمام راتب حاليًا، لذلك يكون المسجد مغلقًا في غير هذه الأوقات. نعتذر عن ذلك.",
+  "welcome.title": "الجميع مرحَّب بهم",
+  "welcome.body": "مسجدنا مفتوح للجميع، مسلمين وغير مسلمين. سواء أردت الصلاة، أو التعرف على الإسلام، أو رؤية مسجد لأول مرة، فأنت على الرحب والسعة.",
+  "welcome.schools": "نرحب بزيارة المدارس والمجموعات. يُرجى التواصل معنا مسبقًا لنرتب لكم موعدًا.",
+  "welcome.programs": "ونرحب بمشاركتك في أي من برامجنا. لا تتردد في سؤالنا عن أي شيء.",
+  "welcome.contactBtn": "رتّب زيارة",
+  "quran.title": "نسخة مجانية من ترجمة القرآن باليابانية",
+  "quran.body": "هل تود قراءة القرآن باللغة اليابانية؟ اطلب نسختك منا مجانًا.",
+  "quran.donate": "إن شئت، يمكنك دعمنا بتبرع لنتمكن من إهداء النسخ لمزيد من الناس.",
+  "quran.requestBtn": "اطلب نسخة",
+  "quran.donateBtn": "تبرّع (اختياري)",
+  "programs.title": "دروس يوم السبت",
+  "programs.list": "اللغة العربية · القرآن للرجال · القرآن للنساء · الأطفال",
+  "programs.youth": "كل سبت ١٦:٠٠ – ١٧:٣٠",
+  "programs.contactFirst": "يُستحسن التواصل معنا قبل حضور الدرس الأول.",
+  "qa.title": "أسئلة وأجوبة",
+  "qa.subtitle": "يسعدنا أن تسألنا عن أي شيء. إليك بعض الأسئلة الشائعة.",
+  "qa.askBtn": "اطرح سؤالًا",
+  "qa.emailBtn": "راسلنا بالبريد",
+  "qa.q1": "هل يمكن لغير المسلمين زيارة المسجد؟",
+  "qa.a1": "نعم، الجميع مرحَّب بهم. تفضّل في أوقات الفتح، أو تواصل معنا مسبقًا ليستقبلك أحدنا.",
+  "qa.q2": "هل هناك رسوم دخول؟",
+  "qa.a2": "لا، زيارة المسجد مجانية.",
+  "qa.q3": "ماذا ألبس؟",
+  "qa.a3": "يُرجى ارتداء ملابس محتشمة تغطي الكتفين والركبتين. ونرجو من النساء تغطية الشعر في قاعة الصلاة. وتُخلع الأحذية قبل دخول مكان الصلاة.",
+  "qa.q4": "هل يمكن للمدارس أو المجموعات الزيارة؟",
+  "qa.a4": "نعم. يُرجى التواصل معنا مسبقًا عبر البريد الإلكتروني أو رسائل فيسبوك لنحدد موعدًا.",
+  "qa.q5": "هل يمكنني التقاط الصور؟",
+  "qa.a5": "نعم، يمكنك التقاط الصور. لكن يُرجى استئذان الأشخاص قبل تصوير وجوههم.",
+  "learn.title": "هل تود التعرف على الإسلام؟",
+  "learn.subtitle": "مدخل مبسّط لكل من يرغب في معرفة الإسلام.",
+  "learn.body": "نعمل على إعداد هذا القسم بشرح واضح وبسيط لما يؤمن به المسلمون وكيف يعيشون. وإلى أن يكتمل، يسعدنا أن تزورنا أو ترسل إلينا أسئلتك.",
+  "learn.soon": "سيُضاف مزيد من المحتوى قريبًا.",
+  "learn.homeTitle": "فضولي تجاه الإسلام؟",
+  "learn.homeBody": "إجابات بسيطة عن عقيدة المسلمين وحياتهم، أو اسألنا مباشرة.",
+  "learn.homeBtn": "تعرّف على الإسلام",
+};
+
 export const translations: Record<Lang, Record<TranslationKey, string>> = {
   en,
   ja,
   id,
+  ar,
 };

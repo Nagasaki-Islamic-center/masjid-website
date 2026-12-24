@@ -45,7 +45,7 @@ const PrayerTimes = () => {
           <div className="text-center space-y-6 animate-fade-in">
             <div className="bg-muted p-6 rounded-lg">
               <h2 className="text-2xl font-bold text-foreground mb-2">
-                {new Intl.DateTimeFormat(lang === "ja" ? "ja-JP" : lang === "id" ? "id-ID" : "en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric", timeZone: "Asia/Tokyo" }).format(new Date())}
+                {new Intl.DateTimeFormat(lang === "ja" ? "ja-JP" : lang === "id" ? "id-ID" : lang === "ar" ? "ar" : "en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric", timeZone: "Asia/Tokyo" }).format(new Date())}
               </h2>
               {nextPrayer && (
                 <div className="flex items-center justify-center space-x-4">

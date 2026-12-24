@@ -241,7 +241,7 @@ const Gallery = () => {
 const galleryImages = [
   {
     src: "https://github.com/Mazen-mo-10/imgs/blob/main/NagImgBen.jpg?raw=true",
-    title: "Our Journey — The Beginning of Nagasaki Mosque",
+    title: "Our Journey — The Beginning of Nagasaki Islamic Center",
     description:
       "This is our story from the very beginning — how we came together, founded the mosque, and made the key decisions that shaped our community.",
     category: "videos",
@@ -270,7 +270,7 @@ const galleryImages = [
   },
   {
     src: "https://github.com/Mazen-mo-10/imgs/blob/main/NagImgoff.jpeg?raw=true",
-    title: "photo with Japanese Government — Nagasaki Mosque",
+    title: "photo with Japanese Government — Nagasaki Islamic Center",
     description:
       "A memorable moment at our mosque in Nagasaki, where our multicultural community gathered together with Japanese government representatives to celebrate unity and faith.",
     category: "community",
@@ -278,7 +278,7 @@ const galleryImages = [
   },
   {
     src: "https://github.com/Mazen-mo-10/imgs/blob/main/NagImggor.jpeg?raw=true",
-    title: "Featured in a Japanese Newspaper — Nagasaki Mosque",
+    title: "Featured in a Japanese Newspaper — Nagasaki Islamic Center",
     description:
       "A proud moment for our community as our story and efforts were featured in a Japanese newspaper, highlighting our growth and cultural connection.",
     category: "news",
@@ -320,7 +320,7 @@ const galleryImages = [
     src: "https://github.com/Mazen-mo-10/Nagasaki-Mosque-Site/blob/main/src/assets/PicTM.png?raw=true",
     title: "Participation in the 27th Nagasaki International Festival",
     description:
-      "Our team from Nagasaki Mosque joined the 27th Nagasaki International Festival — an opportunity to connect, learn, and share with a diverse global community.",
+      "Our team from Nagasaki Islamic Center joined the 27th Nagasaki International Festival — an opportunity to connect, learn, and share with a diverse global community.",
     category: "events",
     date: "2024",
   },
@@ -343,9 +343,9 @@ const galleryImages = [
   },
   {
     src: "https://github.com/Mazen-mo-10/imgs/blob/main/NagImgLec.jpeg?raw=true",
-    title: "Introducing Islam — Open Lecture at Nagasaki Mosque",
+    title: "Introducing Islam — Open Lecture at Nagasaki Islamic Center",
     description:
-      "An open lecture held at Nagasaki Mosque, where non-Muslim guests learned about Islam alongside our mosque members — a day of sharing, understanding, and meaningful dialogue.",
+      "An open lecture held at Nagasaki Islamic Center, where non-Muslim guests learned about Islam alongside our mosque members — a day of sharing, understanding, and meaningful dialogue.",
     category: "community",
     date: "February 2024",
   },

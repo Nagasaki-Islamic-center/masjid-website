@@ -41,7 +41,7 @@ const PrayerTimesModal = ({ isOpen, onClose }: PrayerTimesModalProps) => {
           {/* Date */}
           <div className="text-center">
             <p className="text-primary-foreground/80 text-xs sm:text-sm">
-              {new Intl.DateTimeFormat(lang === "ja" ? "ja-JP" : lang === "id" ? "id-ID" : "en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric", timeZone: "Asia/Tokyo" }).format(new Date())}
+              {new Intl.DateTimeFormat(lang === "ja" ? "ja-JP" : lang === "id" ? "id-ID" : lang === "ar" ? "ar" : "en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric", timeZone: "Asia/Tokyo" }).format(new Date())}
             </p>
             <p className="text-secondary font-semibold text-sm sm:text-base">
               {tr("Nagasaki, Japan")}

@@ -428,3 +428,8 @@
   line-height: 2.2;
   direction: rtl;
 }
+
+/* Arabic interface */
+html[lang="ar"] body {
+  font-family: "Noto Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+}

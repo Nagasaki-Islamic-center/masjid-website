@@ -61,16 +61,16 @@ const Navbar = () => {
               <div className="bg-gradient-islamic p-2 rounded-lg shadow-gold flex items-center justify-center">
                 <img
                   src="https://github.com/Mazen-mo-10/imgs/blob/main/logo.png?raw=true"
-                  alt="Nagasaki Mosque Logo"
+                  alt="Nagasaki Islamic Center Logo"
                   className="h-8 w-8 object-contain"
                 />
               </div>
-              <div className="flex flex-col">
-                <span className="font-bold text-lg text-foreground">
-                  Nagasaki Mosque
+              <div className="flex flex-col min-w-0">
+                <span className="font-bold text-sm sm:text-lg leading-tight text-foreground">
+                  Nagasaki Islamic Center
                 </span>
-                <span className="text-xs text-muted-foreground">
-                  長崎モスク
+                <span className="hidden sm:block text-xs text-muted-foreground">
+                  長崎イスラミックセンター
                 </span>
               </div>
             </Link>

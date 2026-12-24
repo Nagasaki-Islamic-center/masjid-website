@@ -1,6 +1,7 @@
+import { site } from "@/config/site";
 import type { TranslationKey } from "@/i18n/translations";
 /**
- * Footer Component for Nagasaki Mosque
+ * Footer Component for Nagasaki Islamic Center
  * Responsive: centered on mobile, left-aligned on md+ (desktop)
  */
 
@@ -10,7 +11,7 @@ import { getPrayerTimes } from "@/utils/prayerTimes";
 import { useLanguage } from "@/i18n/LanguageProvider";
 
 const Footer = () => {
-  const { t, tr } = useLanguage();
+  const { t, tr, lang } = useLanguage();
   const footerPrayers = getPrayerTimes().prayers.filter(
     (p) => p.name !== "Shuruq"
   );
@@ -31,16 +32,16 @@ const Footer = () => {
               <div className="bg-gradient-islamic p-2 rounded-lg shadow-gold flex items-center justify-center">
                 <img
                   src="https://github.com/Mazen-mo-10/imgs/blob/main/logo.png?raw=true"
-                  alt="Nagasaki Mosque Logo"
+                  alt="Nagasaki Islamic Center Logo"
                   className="h-8 w-8 object-contain"
                 />
               </div>
               <div className="flex flex-col">
                 <span className="font-bold text-lg text-foreground">
-                  Nagasaki Mosque
+                  Nagasaki Islamic Center
                 </span>
                 <span className="text-xs text-muted-foreground">
-                  長崎モスク
+                  長崎イスラミックセンター
                 </span>
               </div>
             </Link>
@@ -89,7 +90,7 @@ const Footer = () => {
                     rel="noopener noreferrer"
                     className="inline-flex items-center"
                   >
-                    <p className="text-sm">{tr("Nagasaki City")}</p>
+                    <a href={site.mapLink} target="_blank" rel="noopener noreferrer" className="text-sm hover:text-secondary underline-offset-4 hover:underline">{site.address[lang] || site.address.en}</a>
                   </a>
                   <p className="text-sm text-primary-foreground/80">
                     {tr("Nagasaki Prefecture, Japan")}
@@ -145,7 +146,7 @@ const Footer = () => {
             {/* Copyright */}
             <div className="flex items-center space-x-2 text-sm text-primary-foreground/80">
               <span className="text-center md:text-left">
-                © {currentYear} Nagasaki Mosque. All rights reserved.
+                © {currentYear} Nagasaki Islamic Center. All rights reserved.
               </span>
             </div>
 

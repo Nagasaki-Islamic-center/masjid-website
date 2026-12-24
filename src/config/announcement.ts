@@ -14,13 +14,14 @@ export const announcement: {
   link: string;
 } = {
   show: true,
-  label: { en: "Islam & Peace", ja: "イスラームと平和", id: "Islam & Perdamaian" },
+  label: { en: "Islam & Peace", ja: "イスラームと平和", id: "Islam & Perdamaian", ar: "الإسلام والسلام" },
   text: {
     en: "From Nagasaki, the City of Peace: learn what salam means in Islam, and visit us.",
     ja: "平和の街・長崎から。イスラームの「サラーム（平安）」について知り、モスクを訪れてみませんか。",
     id: "Dari Nagasaki, Kota Perdamaian: kenali makna salam dalam Islam, dan kunjungi kami.",
+      ar: "من ناغاساكي، مدينة السلام: تعرّف على معنى السلام في الإسلام، وتفضّل بزيارتنا.",
   },
-  button: { en: "Read more", ja: "詳しく見る", id: "Selengkapnya" },
+  button: { en: "Read more", ja: "詳しく見る", id: "Selengkapnya", ar: "اقرأ المزيد" },
   link: "/islam-and-peace",
 };
 

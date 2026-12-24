@@ -23,9 +23,9 @@ const PageTitle = () => {
   const { t, lang } = useLanguage();
 
   useEffect(() => {
-    const site = lang === "ja" ? "長崎モスク" : "Nagasaki Islamic Center";
+    const site = lang === "ja" ? "長崎イスラミックセンター" : lang === "ar" ? "المركز الإسلامي في ناغاساكي" : "Nagasaki Islamic Center";
     const key = TITLES[pathname];
-    document.title = key ? `${t(key)} | ${site}` : `${site} | 長崎モスク`;
+    document.title = key ? `${t(key)} | ${site}` : `${site}`;
   }, [pathname, lang, t]);
 
   return null;

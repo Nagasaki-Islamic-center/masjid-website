@@ -23,13 +23,17 @@ export const HIJRI_MONTHS: Record<Lang, string[]> = {
     "Muharram", "Safar", "Rabiul Awal", "Rabiul Akhir", "Jumadil Awal", "Jumadil Akhir",
     "Rajab", "Syakban", "Ramadan", "Syawal", "Zulkaidah", "Zulhijah",
   ],
+  ar: [
+    "محرم", "صفر", "ربيع الأول", "ربيع الآخر", "جمادى الأولى", "جمادى الآخرة",
+    "رجب", "شعبان", "رمضان", "شوال", "ذو القعدة", "ذو الحجة",
+  ],
 };
 
 export const EVENT_NAMES: Record<string, Record<Lang, string>> = {
-  "Eid al-Fitr": { en: "Eid al-Fitr", ja: "イード・アルフィトル（断食明けの祭り）", id: "Idulfitri" },
-  "Eid al-Adha": { en: "Eid al-Adha", ja: "イード・アルアドハー（犠牲祭）", id: "Iduladha" },
-  "Islamic New Year": { en: "Islamic New Year", ja: "イスラーム暦の新年", id: "Tahun Baru Islam" },
-  "Mawlid al-Nabi": { en: "Mawlid al-Nabi", ja: "マウリド", id: "Maulid Nabi" },
+  "Eid al-Fitr": { en: "Eid al-Fitr", ja: "イード・アルフィトル（断食明けの祭り）", id: "Idulfitri", ar: "عيد الفطر" },
+  "Eid al-Adha": { en: "Eid al-Adha", ja: "イード・アルアドハー（犠牲祭）", id: "Iduladha", ar: "عيد الأضحى" },
+  "Islamic New Year": { en: "Islamic New Year", ja: "イスラーム暦の新年", id: "Tahun Baru Islam", ar: "رأس السنة الهجرية" },
+  "Mawlid al-Nabi": { en: "Mawlid al-Nabi", ja: "マウリド", id: "Maulid Nabi", ar: "المولد النبوي" },
 };
 
 const formatter = new Intl.DateTimeFormat("en-u-ca-islamic-umalqura-nu-latn", {
@@ -53,6 +57,7 @@ export function formatHijri(date: Date, lang: Lang = "en") {
   const h = toHijri(date);
   const month = hijriMonthName(h.month, lang);
   if (lang === "ja") return `ヒジュラ暦${h.year}年 ${month}月${h.day}日`;
+  if (lang === "ar") return `${h.day} ${month} ${h.year}هـ`;
   return `${h.day} ${month} ${h.year}`;
 }
 

@@ -10,7 +10,8 @@ import {
  * (Muslim World League method, standard Asr), always shown in Japan time.
  */
 
-export const NAGASAKI = { latitude: 32.7503, longitude: 129.8777 };
+// Position of the masjid (Kawaguchi-machi, Nagasaki)
+export const NAGASAKI = { latitude: 32.7686, longitude: 129.863 };
 export const TIME_ZONE = "Asia/Tokyo";
 
 export interface PrayerTime {

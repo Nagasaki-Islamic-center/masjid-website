@@ -55,7 +55,7 @@ const About = () => {
             {tr("About Our Mosque")}
           </h1>
           <p className="text-xl text-white/90 max-w-3xl mx-auto animate-slide-up">
-            {tr("Discover the history, mission, and community spirit of Nagasaki Mosque")}
+            {tr("Discover the history, mission, and community spirit of Nagasaki Islamic Center")}
           </p>
         </div>
       </section>
@@ -72,7 +72,7 @@ const About = () => {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
               <div className="space-y-6">
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  {tr("Nagasaki Mosque stands as a beacon of Islamic faith and community in Japan. Our mosque serves not only as a place of worship but as a cultural bridge, fostering understanding between the Muslim community and Japanese society.")}
+                  {tr("Nagasaki Islamic Center stands as a beacon of Islamic faith and community in Japan. Our mosque serves not only as a place of worship but as a cultural bridge, fostering understanding between the Muslim community and Japanese society.")}
                 </p>
                 <p className="text-lg text-muted-foreground leading-relaxed">
                   {tr("Established to serve the growing Muslim population in Nagasaki, we provide a welcoming space for prayer, education, and community gathering. Our doors are open to all who seek to learn about Islam or find spiritual guidance.")}
@@ -100,7 +100,7 @@ const About = () => {
                 <div className="relative aspect-video rounded-xl overflow-hidden shadow-islamic hover-lift">
                   <iframe
                     src="https://www.youtube.com/embed/_Q7Gl0cE9ms"
-                    title="Nagasaki Mosque Community Video"
+                    title="Nagasaki Islamic Center Community Video"
                     className="w-full h-full"
                     allowFullScreen
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -124,7 +124,7 @@ const About = () => {
                             {tr("Experience Our Community")}
                           </h3>
                           <p className="text-white/90 text-sm">
-                            {tr("Discover the spiritual atmosphere and brotherhood at Nagasaki Mosque")}
+                            {tr("Discover the spiritual atmosphere and brotherhood at Nagasaki Islamic Center")}
                           </p>
                         </div>
                       </div>

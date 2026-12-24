@@ -9,8 +9,8 @@ import { useLanguage, Localized } from "@/i18n/LanguageProvider";
  *  - Qur'an: Arabic + Saheeh International (newer revision) + Indonesian (Kemenag)
  *    from quran.com, cross-checked with alquran.cloud.
  *  - Hadith: Arabic from sunnah.com, grading checked on dorar.net (all sahih).
- * Japanese lines for verses are explanations of the meaning, not a published
- * translation; replace them with the printed Japanese translation when available.
+ * Japanese for verses is copied word for word from 『クルアーン やさしい和訳』
+ * (水谷周 監訳, 杉本恭一郎 訳補完, 国書刊行会): 5:32 p.101, 49:13 p.487, 25:63 p.340.
  */
 
 type Evidence = {
@@ -27,11 +27,11 @@ const verses: Evidence[] = [
       "مَن قَتَلَ نَفْسًۢا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍ فِى ٱلْأَرْضِ فَكَأَنَّمَا قَتَلَ ٱلنَّاسَ جَمِيعًا وَمَنْ أَحْيَاهَا فَكَأَنَّمَآ أَحْيَا ٱلنَّاسَ جَمِيعًا",
     meaning: {
       en: "“...whoever kills a soul unless for a soul or for corruption [done] in the land - it is as if he had slain mankind entirely. And whoever saves one - it is as if he had saved mankind entirely.”",
-      ja: "（意味）正当な理由なく一人の命を奪う者は、全人類を殺したのと同じであり、一人の命を救う者は、全人類を救ったのと同じである。",
+      ja: "「……人を殺し地上に腐敗を広めたという理由なく、人一人を殺す者は、全人類を殺したのに等しい、また人一人の命を救う者は、全人類の命を救ったのに等しい……」",
       id: "“...barang siapa membunuh seseorang, bukan karena orang itu membunuh orang lain, atau bukan karena berbuat kerusakan di bumi, maka seakan-akan dia telah membunuh semua manusia. Barang siapa memelihara kehidupan seorang manusia, maka seakan-akan dia telah memelihara kehidupan semua manusia.”",
     },
     quran: true,
-    ref: { en: "Qur'an, Al-Ma'idah 5:32", ja: "クルアーン 食卓章 5:32", id: "Al-Qur'an, Al-Ma'idah 5:32" },
+    ref: { en: "Qur'an, Al-Ma'idah 5:32", ja: "クルアーン 食卓章 5:32（『クルアーン やさしい和訳』より）", id: "Al-Qur'an, Al-Ma'idah 5:32" },
     link: "https://quran.com/5/32",
   },
   {
@@ -39,11 +39,11 @@ const verses: Evidence[] = [
       "يَـٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَـٰكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَـٰكُمْ شُعُوبًا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌ",
     meaning: {
       en: "“O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allah is the most righteous of you. Indeed, Allah is Knowing and Aware.”",
-      ja: "（意味）人々よ、われはあなたがたを男と女から創り、互いに知り合うように民族と部族に分けた。アッラーのもとで最も尊い者は、最も敬虔な者である。アッラーはすべてを知り、すべてに通じておられる。",
+      ja: "「人びとよ、われらは一人の男と一人の女からあなた方を創り、さまざまな種族と部族に分けました。それはあなた方が、互いに知り合いになるためです。アッラーの御元で最も貴い人は、あなた方の中、最も（アッラーを）意識する人です。確かにアッラーは、全知にして、あらゆることに通暁しています。」",
       id: "“Wahai manusia! Sungguh, Kami telah menciptakan kamu dari seorang laki-laki dan seorang perempuan, kemudian Kami jadikan kamu berbangsa-bangsa dan bersuku-suku agar kamu saling mengenal. Sungguh, yang paling mulia di antara kamu di sisi Allah ialah orang yang paling bertakwa. Sungguh, Allah Maha Mengetahui, Mahateliti.”",
     },
     quran: true,
-    ref: { en: "Qur'an, Al-Hujurat 49:13", ja: "クルアーン 部屋章 49:13", id: "Al-Qur'an, Al-Hujurat 49:13" },
+    ref: { en: "Qur'an, Al-Hujurat 49:13", ja: "クルアーン 部屋章 49:13（『クルアーン やさしい和訳』より）", id: "Al-Qur'an, Al-Hujurat 49:13" },
     link: "https://quran.com/49/13",
   },
   {
@@ -51,11 +51,11 @@ const verses: Evidence[] = [
       "وَعِبَادُ ٱلرَّحْمَـٰنِ ٱلَّذِينَ يَمْشُونَ عَلَى ٱلْأَرْضِ هَوْنًا وَإِذَا خَاطَبَهُمُ ٱلْجَـٰهِلُونَ قَالُوا۟ سَلَـٰمًا",
     meaning: {
       en: "“And the servants of the Most Merciful are those who walk upon the earth easily, and when the ignorant address them [harshly], they say [words of] peace.”",
-      ja: "（意味）慈悲深きお方のしもべとは、地上を謙虚に歩み、無知な者が（乱暴に）話しかけても「平安あれ（サラーム）」と答える人々である。",
+      ja: "「慈愛深きお方の僕とは、謙虚に地上を歩く人たちで、無知の人たち（非信者）が話しかけても、かれらは平安あれと応えます。」",
       id: "“Adapun hamba-hamba Tuhan Yang Maha Pengasih itu adalah orang-orang yang berjalan di bumi dengan rendah hati dan apabila orang-orang bodoh menyapa mereka (dengan kata-kata yang menghina), mereka mengucapkan, “salām.””",
     },
     quran: true,
-    ref: { en: "Qur'an, Al-Furqan 25:63", ja: "クルアーン 識別章 25:63", id: "Al-Qur'an, Al-Furqan 25:63" },
+    ref: { en: "Qur'an, Al-Furqan 25:63", ja: "クルアーン 識別章 25:63（『クルアーン やさしい和訳』より）", id: "Al-Qur'an, Al-Furqan 25:63" },
     link: "https://quran.com/25/63",
   },
 ];

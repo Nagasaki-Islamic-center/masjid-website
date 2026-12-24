@@ -11,9 +11,17 @@ export const site = {
   instagram: "https://www.instagram.com/nagasakiislamiccenter/",
   url: "https://nagasakiislamiccenter.com",
 
-  // TODO: add the masjid's address and nearest tram stop / station
-  address: { en: "", ja: "", id: "" },
-  nearestStop: { en: "", ja: "", id: "" },
-  /** Text searched on Google Maps for the embedded map (e.g. the Japanese address). */
-  mapQuery: "",
+  // The street address can be added here later; the map then shows the masjid itself.
+  address: {
+    en: "Nagasaki City, near Nagasaki University Hospital",
+    ja: "長崎市（長崎大学病院の近く）",
+    id: "Kota Nagasaki, dekat Rumah Sakit Universitas Nagasaki",
+  },
+  nearestStop: {
+    en: "Nearest tram stop: Daigaku-byoin (University Hospital). Contact us for the exact directions.",
+    ja: "最寄りの電停：大学病院。詳しい行き方はお問い合わせください。",
+    id: "Halte trem terdekat: Daigaku-byoin (Rumah Sakit Universitas). Hubungi kami untuk petunjuk arah yang tepat.",
+  },
+  /** Text searched on Google Maps for the embedded map (now the tram stop). */
+  mapQuery: "大学病院電停 長崎",
 };

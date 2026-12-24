@@ -281,18 +281,6 @@ const upcomingEvents = [
     color: "bg-accent",
     priority: "regular",
   },
-  {
-    title: "Youth Islamic Education",
-    category: "Youth Program",
-    description:
-      "Interactive classes designed for children and teenagers to learn Quran, morals, and community values.",
-    date: "Saturdays (Weekly) – please contact us first",
-    time: "4:00 PM - 5:30 PM",
-    location: "Youth Learning Center",
-    icon: Calendar,
-    color: "bg-primary",
-    priority: "regular",
-  },
 ];
 const regularPrograms = [
   {
@@ -300,7 +288,7 @@ const regularPrograms = [
     description:
       "Weekly congregational prayers with Islamic sermons and community gathering.",
     schedule: "Every Friday",
-    duration: "1 hour",
+    duration: "12:00 – 13:30",
     icon: Users,
     tags: ["Prayer", "Weekly", "Community"],
   },
@@ -308,28 +296,34 @@ const regularPrograms = [
     title: "Arabic Language Classes",
     description:
       "Learn to read and understand Arabic for better Quran comprehension.",
-    schedule: "Tuesdays & Thursdays",
-    duration: "1.5 hours",
+    schedule: "Saturdays – please contact us before your first class",
+    duration: "16:00 – 17:30",
     icon: Users,
     tags: ["Education", "Language", "Beginner-Friendly"],
   },
   {
-    title: "Children's Islamic Education",
-    description:
-      "Age-appropriate Islamic education for children in our community.",
-    schedule: "Sundays",
-    duration: "2 hours",
+    title: "Qur'an Classes for Men",
+    description: "Learn to recite and understand the Qur'an, for brothers.",
+    schedule: "Saturdays – please contact us before your first class",
+    duration: "16:00 – 17:30",
     icon: Users,
-    tags: ["Children", "Education", "Family"],
+    tags: ["Quran", "Weekly", "Education"],
   },
   {
-    title: "Women's Circle",
-    description:
-      "Sisters' gathering for Islamic discussions, support, and sisterhood.",
-    schedule: "Monthly",
-    duration: "2 hours",
+    title: "Qur'an Classes for Women",
+    description: "A separate Qur'an class for sisters.",
+    schedule: "Saturdays – please contact us before your first class",
+    duration: "16:00 – 17:30",
     icon: Users,
-    tags: ["Women", "Support", "Islamic Studies"],
+    tags: ["Quran", "Women", "Weekly"],
+  },
+  {
+    title: "Children's Classes",
+    description: "Age-appropriate Islamic education for children in our community.",
+    schedule: "Saturdays – please contact us before your first class",
+    duration: "16:00 – 17:30",
+    icon: Users,
+    tags: ["Children", "Education", "Family"],
   },
 ];
 const specialHighlights = [

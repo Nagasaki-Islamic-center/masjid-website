@@ -44,6 +44,7 @@ const WelcomeSection = () => {
               <p className="text-lg font-bold text-primary">
                 {t("programs.youth")}
               </p>
+              <p className="text-sm text-foreground mt-1">{t("programs.list")}</p>
               <p className="text-sm text-muted-foreground">
                 {t("programs.contactFirst")}
               </p>

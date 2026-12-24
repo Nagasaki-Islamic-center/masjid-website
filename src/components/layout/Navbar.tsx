@@ -38,7 +38,6 @@ const Navbar = () => {
     { path: "/gallery", key: "nav.gallery" },
     { path: "/resources", key: "nav.resources" },
     { path: "/donations", key: "nav.donations" },
-    { path: "/boycott", key: "nav.boycott" },
   ];
   const navLinks = [...mainLinks, ...moreLinks];
 

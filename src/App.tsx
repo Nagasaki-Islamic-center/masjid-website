@@ -23,7 +23,6 @@ import About from "./pages/About";
 import PrayerTimes from "./pages/PrayerTimes";
 import Events from "./pages/Events";
 import Gallery from "./pages/Gallery";
-import Boycott from "./pages/Boycott";
 import Donations from "./pages/Donations";
 import Resources from "./pages/Resources";
 import Contact from "./pages/Contact";
@@ -55,7 +54,6 @@ const App = () => (
                 <Route path="/prayer-times" element={<PrayerTimes />} />
                 <Route path="/events" element={<Events />} />
                 <Route path="/gallery" element={<Gallery />} />
-                <Route path="/boycott" element={<Boycott />} />
                 <Route path="/donations" element={<Donations />} />
                 <Route path="/resources" element={<Resources />} />
                 <Route path="/contact" element={<Contact />} />

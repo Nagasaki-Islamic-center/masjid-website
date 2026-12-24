@@ -15,7 +15,6 @@ const TITLES: Record<string, TranslationKey> = {
   "/resources": "nav.resources",
   "/donations": "nav.donations",
   "/contact": "nav.contact",
-  "/boycott": "nav.boycott",
 };
 
 /** Sets the browser tab title for each page, in the chosen language. */

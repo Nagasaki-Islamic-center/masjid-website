@@ -315,7 +315,7 @@ const Donations = () => {
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground">
-                  {tr("Thanks to the generous support of Muslims around the world, an old building was transformed into a beautiful mosque. Praise be to God, our dream came true in April 2025.")}
+                  {tr("Thanks to the generous support of Muslims around the world, an old building was transformed into a beautiful mosque. Praise be to God, our dream came true in April 2024.")}
                 </p>
               </CardContent>
             </Card>

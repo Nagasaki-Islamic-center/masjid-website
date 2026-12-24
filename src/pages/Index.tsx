@@ -545,7 +545,7 @@ const Index = () => {
                               <Star className="h-5 w-5 text-accent" />
                             </div>
                             <div>
-                              <p className="font-medium">{tr("Youth Programs")}</p>
+                              <p className="font-medium">{tr("Saturday Classes")}</p>
                               <p className="text-sm text-muted-foreground">
                                 {tr("Saturdays 16:00 – 17:30 (please contact us first)")}
                               </p>

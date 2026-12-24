@@ -71,9 +71,10 @@ const en = {
   "quran.donateBtn": "Donate (optional)",
 
   // Youth program
-  "programs.title": "Youth Program",
+  "programs.title": "Saturday Classes",
+  "programs.list": "Arabic · Qur'an for men · Qur'an for women · Children",
   "programs.youth": "Saturdays 16:00 – 17:30",
-  "programs.contactFirst": "Please contact us before your first visit.",
+  "programs.contactFirst": "Contacting us before your first class is recommended.",
 
   // Q&A
   "qa.title": "Questions & Answers",
@@ -169,9 +170,10 @@ const ja: Record<TranslationKey, string> = {
   "quran.requestBtn": "申し込む",
   "quran.donateBtn": "寄付する（任意）",
 
-  "programs.title": "ユースプログラム",
+  "programs.title": "土曜日のクラス",
+  "programs.list": "アラビア語・男性のクルアーン・女性のクルアーン・子ども",
   "programs.youth": "毎週土曜日 16:00 – 17:30",
-  "programs.contactFirst": "初めて参加される方は、事前にご連絡ください。",
+  "programs.contactFirst": "初めての方は、事前にご連絡いただくことをおすすめします。",
 
   "qa.title": "よくある質問",
   "qa.subtitle":
@@ -263,9 +265,10 @@ const id: Record<TranslationKey, string> = {
   "quran.requestBtn": "Minta salinan",
   "quran.donateBtn": "Donasi (opsional)",
 
-  "programs.title": "Program Remaja",
+  "programs.title": "Kelas Hari Sabtu",
+  "programs.list": "Bahasa Arab · Al-Qur'an laki-laki · Al-Qur'an perempuan · Anak-anak",
   "programs.youth": "Setiap Sabtu 16.00 – 17.30",
-  "programs.contactFirst": "Mohon hubungi kami sebelum kunjungan pertama Anda.",
+  "programs.contactFirst": "Disarankan menghubungi kami sebelum kelas pertama.",
 
   "qa.title": "Tanya Jawab",
   "qa.subtitle":

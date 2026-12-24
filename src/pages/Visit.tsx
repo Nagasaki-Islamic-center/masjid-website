@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { MapPin, Train, Shirt, Footprints, Camera, Clock, School, MessageCircle, Mail, VolumeX } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -98,10 +99,10 @@ const Visit = () => {
                   </a>
                 </Button>
                 <Button asChild size="lg" variant="outline">
-                  <a href={`mailto:${site.email}?subject=${encodeURIComponent("Masjid visit")}`}>
+                  <Link to="/contact?topic=visit#form">
                     <Mail className="mr-2 h-4 w-4" />
                     {tx({ en: "Email us", ja: "メールで問い合わせる", id: "Kirim email", ar: "راسلنا بالبريد" })}
-                  </a>
+                  </Link>
                 </Button>
               </div>
             </CardContent>

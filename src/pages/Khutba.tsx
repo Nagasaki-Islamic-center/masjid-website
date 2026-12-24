@@ -1,7 +1,7 @@
 import { Mic, CheckCircle2, CalendarDays } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { useLanguage } from "@/i18n/LanguageProvider";
-import { khutbas } from "@/data/khutbas";
+import { publishedKhutbas } from "@/data/khutbas";
 
 const LOCALE = { en: "en-GB", ja: "ja-JP", id: "id-ID", ar: "ar" } as const;
 
@@ -37,7 +37,7 @@ const Khutba = () => {
 
       <section className="py-16 px-4">
         <div className="container mx-auto max-w-3xl space-y-8">
-          {khutbas.map((k) => {
+          {publishedKhutbas().map((k) => {
             const date = new Intl.DateTimeFormat(LOCALE[lang], {
               day: "numeric",
               month: "long",

@@ -240,7 +240,7 @@ const Gallery = () => {
 // Gallery Images Data (In a real app, this would come from a database)
 const galleryImages = [
   {
-    src: "https://github.com/Mazen-mo-10/imgs/blob/main/NagImgBen.jpg?raw=true",
+    src: "/images/nagimgben.jpg",
     title: "Our Journey — The Beginning of Nagasaki Islamic Center",
     description:
       "This is our story from the very beginning — how we came together, founded the mosque, and made the key decisions that shaped our community.",
@@ -259,7 +259,7 @@ const galleryImages = [
     videoUrl: "https://youtu.be/K047EPySyMA",
   },
   {
-    src: "https://github.com/Mazen-mo-10/imgs/blob/main/NagImgJoe.jpg?raw=true",
+    src: "/images/nagimgjoe.jpg",
     title: "Yusuf — The First Muslim in Nagasaki",
     description:
       "A touching story of Yusuf, the first Muslim in Nagasaki, sharing his inspiring journey of faith, discovery, and perseverance. From his first encounter with Islam to becoming a guiding light for others, Yusuf’s story reflects courage, sincerity, and the beauty of embracing truth in a new land.",
@@ -269,7 +269,7 @@ const galleryImages = [
       "https://www.instagram.com/reel/DIlT2u2tVKf/?igsh=a2dvcHoxcDBsbW1l",
   },
   {
-    src: "https://github.com/Mazen-mo-10/imgs/blob/main/NagImgoff.jpeg?raw=true",
+    src: "/images/nagimgoff.jpg",
     title: "photo with Japanese Government — Nagasaki Islamic Center",
     description:
       "A memorable moment at our mosque in Nagasaki, where our multicultural community gathered together with Japanese government representatives to celebrate unity and faith.",
@@ -277,7 +277,7 @@ const galleryImages = [
     date: "March 2024",
   },
   {
-    src: "https://github.com/Mazen-mo-10/imgs/blob/main/NagImggor.jpeg?raw=true",
+    src: "/images/nagimggor.jpg",
     title: "Featured in a Japanese Newspaper — Nagasaki Islamic Center",
     description:
       "A proud moment for our community as our story and efforts were featured in a Japanese newspaper, highlighting our growth and cultural connection.",
@@ -285,7 +285,7 @@ const galleryImages = [
     date: "March 2024",
   },
   {
-    src: "https://github.com/Mazen-mo-10/imgs/blob/main/pic2.JPG?raw=true",
+    src: "/images/pic2.jpg",
     title: "Community Gathering before we had our beloved mosque now",
     description:
       "A special day where mosque members come together for prayer, discussions, and strengthening brotherhood.",
@@ -293,7 +293,7 @@ const galleryImages = [
     date: "April 2024",
   },
   {
-    src: "https://github.com/Mazen-mo-10/imgs/blob/main/nag4.jpeg?raw=true",
+    src: "/images/nag4.jpg",
     title: "Mosque Community before we have our mosque",
     description:
       "Complete mosque community members standing together in a memorable group photo before we have our mosque.",
@@ -301,7 +301,7 @@ const galleryImages = [
     date: "March 2024",
   },
   {
-    src: "https://github.com/Mazen-mo-10/imgs/blob/main/NagImgfetr.jpeg?raw=true",
+    src: "/images/nagimgfetr.jpg",
     title: "Community Iftar Gathering",
     description:
       "Mosque members sharing a blessed iftar meal together during Ramadan.",
@@ -309,7 +309,7 @@ const galleryImages = [
     date: "January 2024",
   },
   {
-    src: "https://github.com/Mazen-mo-10/imgs/blob/main/pic6.jpeg?raw=true",
+    src: "/images/pic6.jpg",
     title: "Special Visit",
     description:
       "Honored gathering with a respected Sheikh and distinguished guests at the mosque.",
@@ -317,7 +317,7 @@ const galleryImages = [
     date: "January 2024",
   },
   {
-    src: "https://github.com/Mazen-mo-10/Nagasaki-Mosque-Site/blob/main/src/assets/PicTM.png?raw=true",
+    src: "/images/pictm.jpg",
     title: "Participation in the 27th Nagasaki International Festival",
     description:
       "Our team from Nagasaki Islamic Center joined the 27th Nagasaki International Festival — an opportunity to connect, learn, and share with a diverse global community.",
@@ -325,7 +325,7 @@ const galleryImages = [
     date: "2024",
   },
   {
-    src: "https://github.com/Mazen-mo-10/Nagasaki-Mosque-Site/blob/main/src/assets/PicYE.png?raw=true",
+    src: "/images/picye.jpg",
     title:
       "Cultural Activities and Halal Food — 27th Nagasaki International Festival",
     description:
@@ -334,7 +334,7 @@ const galleryImages = [
     date: "2024",
   },
   {
-    src: "https://github.com/Mazen-mo-10/Nagasaki-Mosque-Site/blob/main/src/assets/PictwoSandH.jpg?raw=true",
+    src: "/images/pictwosandh.jpg",
     title: "Young Visitors in Hijab in 27th Nagasaki International Festival",
     description:
       "Two young girls wearing hijab experiencing the beauty of Japanese Muslim traditions at the 27th Nagasaki International Festival.",
@@ -342,7 +342,7 @@ const galleryImages = [
     date: "2024",
   },
   {
-    src: "https://github.com/Mazen-mo-10/imgs/blob/main/NagImgLec.jpeg?raw=true",
+    src: "/images/nagimglec.jpg",
     title: "Introducing Islam — Open Lecture at Nagasaki Islamic Center",
     description:
       "An open lecture held at Nagasaki Islamic Center, where non-Muslim guests learned about Islam alongside our mosque members — a day of sharing, understanding, and meaningful dialogue.",
@@ -350,14 +350,14 @@ const galleryImages = [
     date: "February 2024",
   },
   {
-    src: "https://github.com/Mazen-mo-10/Nagasaki-Mosque-Site/blob/main/src/assets/Picture%202.jpg?raw=true",
+    src: "/images/picture-2.jpg",
     title: "Mosque Architecture",
     description: "Beautiful Islamic architectural details of our prayer hall",
     category: "architecture",
     date: "February 2024",
   },
   {
-    src: "https://github.com/Mazen-mo-10/imgs/blob/main/nag6.jpeg?raw=true",
+    src: "/images/nag6.jpg",
     title: "Friday Sermon",
     description:
       "The Imam delivering the weekly Friday Khutbah to the congregation, sharing Islamic knowledge and guidance.",

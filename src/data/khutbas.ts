@@ -3,6 +3,8 @@ import type { Localized } from "@/i18n/LanguageProvider";
 /*
  * Weekly Friday khutba summaries. Newest first.
  * To add a week, copy one entry to the top and change the text.
+ * An entry dated in the future stays hidden until that Friday (Japan time),
+ * so a summary can be added before the khutba is delivered.
  * Only verified evidence (Qur'an checked on quran.com, hadith sahih on
  * sunnah.com and dorar.net) goes in `evidence`.
  */
@@ -19,6 +21,67 @@ export type Khutba = {
 };
 
 export const khutbas: Khutba[] = [
+  {
+    date: "2026-12-25",
+    hijri: { en: "Rajab 1448", ja: "ヒジュラ暦1448年 ラジャブ月", id: "Rajab 1448", ar: "رجب ١٤٤٨هـ" },
+    title: {
+      en: "Al-Mu'min, Al-Muhaymin, Al-Jabbar: the Giver of Safety, the Overseer, the One who mends",
+      ja: "アル・ムウミン、アル・ムハイミン、アル・ジャッバール：安全を与えるお方、見守るお方、壊れたものを癒やすお方",
+      id: "Al-Mu'min, Al-Muhaimin, Al-Jabbar: Pemberi Rasa Aman, Yang Maha Mengawasi, Yang Memperbaiki",
+      ar: "المؤمن المهيمن الجبار",
+    },
+    arabicTitle: "المؤمن المهيمن الجبار",
+    message: {
+      en: "Every safety in this world can end in a moment. Lasting safety comes from Allah: He gives safety, He watches over everything, and He mends what is broken.",
+      ja: "この世の安全は一瞬で終わることがあります。終わることのない安心はアッラーから来ます。アッラーは安全を与え、すべてを見守り、壊れたものを癒やされます。",
+      id: "Setiap rasa aman di dunia bisa hilang dalam sekejap. Rasa aman yang abadi datang dari Allah: Dia memberi rasa aman, mengawasi segala sesuatu, dan memperbaiki yang rusak.",
+      ar: "كل أمن في الدنيا قد يزول في لحظة، والأمن الدائم من الله: فهو يؤمِّن عباده، ويهيمن على كل شيء، ويجبر كل كسير.",
+    },
+    points: [
+      {
+        en: "Al-Mu'min: Allah confirms the truth and never breaks His promise, and He gives safety. Full safety is for those who do not mix their faith with shirk (Qur'an 6:82; Bukhari 3429).",
+        ja: "アル・ムウミン：アッラーは真実を確証し、約束を決して破らず、安全を与えるお方です。完全な安心は、信仰に多神崇拝（シルク）を混ぜない人々のためにあります（クルアーン 6:82、ブハーリー 3429）。",
+        id: "Al-Mu'min: Allah membenarkan kebenaran, tidak pernah mengingkari janji, dan memberi rasa aman. Rasa aman yang sempurna bagi orang yang tidak mencampuri imannya dengan syirik (QS 6:82; Bukhari 3429).",
+        ar: "المؤمن: يصدِّق الحق ولا يخلف وعده، ويمنح الأمن. والأمن التام لمن لم يلبسوا إيمانهم بشرك (الأنعام ٨٢؛ البخاري ٣٤٢٩).",
+      },
+      {
+        en: "Al-Muhaymin: Allah is the Witness over every deed. This comforts us when we are afraid, and makes us shy before Him when we are alone (ihsan, Bukhari 50).",
+        ja: "アル・ムハイミン：アッラーはすべての行いの証人です。怖いときには心の支えとなり、一人のときにはアッラーの前で恥じらう心を育てます（イフサーン、ブハーリー 50）。",
+        id: "Al-Muhaimin: Allah menyaksikan setiap perbuatan. Ini menenangkan kita saat takut, dan membuat kita malu kepada-Nya saat sendirian (ihsan, Bukhari 50).",
+        ar: "المهيمن: الشاهد على كل عمل؛ فهذا يطمئننا عند الخوف، ويورثنا الحياء منه في الخلوة (الإحسان، البخاري ٥٠).",
+      },
+      {
+        en: "Al-Jabbar: the arrogant have no place before Him, and the broken have a door that never closes. Musa's du'a in Madyan and the story of Umm Sulaym show how Allah mends.",
+        ja: "アル・ジャッバール：傲慢な者にはアッラーの前に居場所がなく、心が傷ついた人には決して閉じない扉があります。マドヤンでのムーサーの祈りや、ウンム・スライムの話が、アッラーの癒やしを教えてくれます。",
+        id: "Al-Jabbar: orang sombong tidak punya tempat di hadapan-Nya, dan orang yang hancur hatinya punya pintu yang tidak pernah tertutup. Doa Musa di Madyan dan kisah Ummu Sulaim menunjukkan cara Allah memperbaiki.",
+        ar: "الجبار: لا مكان للمتكبرين بين يديه، وللمنكسرين باب لا يُغلق. ودعاء موسى في مدين وقصة أم سليم يبيّنان كيف يجبر الله.",
+      },
+      {
+        en: "Living with these Names: let our neighbours feel safe from us, and help mend the hearts around us.",
+        ja: "これらの御名とともに生きる：隣人が私たちから安心していられるようにし、周りの人の心を癒やす手助けをしましょう。",
+        id: "Hidup dengan nama-nama ini: buat tetangga merasa aman dari kita, dan bantu memperbaiki hati orang-orang di sekitar kita.",
+        ar: "العيش بهذه الأسماء: أن يأمن جيراننا من أذانا، وأن نجبر القلوب من حولنا.",
+      },
+    ],
+    action: {
+      en: "This week, help one person with a need: a call, a visit or a meal. “Whoever fulfils the needs of his brother, Allah will fulfil his needs.” (Bukhari 2442)",
+      ja: "今週、困っている人を一人助けましょう。電話一本、訪問、食事一回でも構いません。「兄弟の必要を満たす者は、アッラーがその人の必要を満たされる。」（ブハーリー 2442）",
+      id: "Pekan ini, bantu satu orang yang membutuhkan: telepon, kunjungan, atau sepiring makanan. “Siapa yang memenuhi kebutuhan saudaranya, Allah akan memenuhi kebutuhannya.” (Bukhari 2442)",
+      ar: "هذا الأسبوع، أعن شخصًا واحدًا في حاجته: باتصال أو زيارة أو وجبة. «ومن كان في حاجة أخيه كان الله في حاجته» (البخاري ٢٤٤٢).",
+    },
+    arabicDhikr: "رَبِّ إِنِّى لِمَآ أَنزَلْتَ إِلَىَّ مِنْ خَيْرٍ فَقِيرٌ",
+    evidence: [
+      { label: "Qur'an 59:23", link: "https://quran.com/59/23" },
+      { label: "Qur'an 6:82", link: "https://quran.com/6/82" },
+      { label: "Qur'an 20:46", link: "https://quran.com/20/46" },
+      { label: "Qur'an 28:24", link: "https://quran.com/28/24" },
+      { label: "Bukhari 3429", link: "https://sunnah.com/bukhari:3429" },
+      { label: "Bukhari 50", link: "https://sunnah.com/bukhari:50" },
+      { label: "Muslim 2788", link: "https://sunnah.com/muslim:2788a" },
+      { label: "Bukhari 6016", link: "https://sunnah.com/bukhari:6016" },
+      { label: "Bukhari 2442", link: "https://sunnah.com/bukhari:2442" },
+    ],
+  },
   {
     date: "2026-12-18",
     hijri: { en: "Rajab 1448", ja: "ヒジュラ暦1448年 ラジャブ月", id: "Rajab 1448", ar: "رجب ١٤٤٨هـ" },
@@ -79,3 +142,8 @@ export const khutbas: Khutba[] = [
     ],
   },
 ];
+
+const todayInJapan = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tokyo" }).format(new Date());
+/** Summaries already delivered (date today or earlier, Japan time), newest first. */
+export const publishedKhutbas = () =>
+  khutbas.filter((k) => k.date <= todayInJapan()).sort((a, b) => b.date.localeCompare(a.date));

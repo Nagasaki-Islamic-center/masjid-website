@@ -333,14 +333,14 @@ const specialHighlights = [
     summary:
       "A Japanese lecture on Islamic civilization and outreach that led to new interest and a recorded shahada.",
     date: "17th of December 2024",
-    pic: "https://github.com/Mazen-mo-10/Nagasaki-Mosque-Site/blob/main/src/assets/WhatsApp%20Image%202025-07-05%20at%2021.00.00.jpeg?raw=true",
+    pic: "/images/whatsapp-image-2025-07-05-at-21-00-00.jpg",
   },
   {
     id: "h-yusuf",
     title: "lecture Series JMPF",
     summary: "Seminar 2024 with sheikh Mohammad Al Naqwi.",
     date: "17th of November 2024",
-    pic: "https://github.com/Mazen-mo-10/Nagasaki-Mosque-Site/blob/main/src/assets/pic6.jpeg?raw=true",
+    pic: "/images/pic6.jpg",
   },
   {
     id: "h-kuwait-delegation",
@@ -348,7 +348,7 @@ const specialHighlights = [
     summary:
       "A delegation visit that supported the mosque opening and community development projects.",
     date: "April 2024",
-    pic: "https://github.com/Mazen-mo-10/Nagasaki-Mosque-Site/blob/main/src/assets/pic1.jpg?raw=true",
+    pic: "/images/pic1.jpg",
   },
 ];
 

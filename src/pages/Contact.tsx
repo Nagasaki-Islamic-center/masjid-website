@@ -18,9 +18,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { Label } from "@/components/ui/label";
+import ContactForm from "@/components/features/ContactForm";
 
 const Contact = () => {
   const { tr, lang } = useLanguage();
@@ -139,7 +137,7 @@ const Contact = () => {
                 {tr("Send us a Message")}
               </h2>
 
-              <Card className="shadow-islamic">
+              <Card id="form" className="shadow-islamic scroll-mt-24">
                 <CardHeader>
                   <CardTitle className="flex items-center space-x-3">
                     <MessageCircle className="h-6 w-6 text-primary" />
@@ -150,71 +148,7 @@ const Contact = () => {
                   </CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-6">
-                  <form
-                    className="space-y-4"
-                    action="https://formspree.io/f/mblangay"
-                    method="POST"
-                  >
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                      <div className="space-y-2">
-                        <Label htmlFor="firstName">{tr("First Name")}</Label>
-                        <Input
-                          id="firstName"
-                          placeholder={tr("Your first name")}
-                          name="firstName"
-                          required
-                        />
-                      </div>
-                      <div className="space-y-2">
-                        <Label htmlFor="lastName">{tr("Last Name")}</Label>
-                        <Input
-                          id="lastName"
-                          name="lastName"
-                          placeholder={tr("Your last name")}
-                          required
-                        />
-                      </div>
-                    </div>
-
-                    <div className="space-y-2">
-                      <Label htmlFor="email">{tr("Email")}</Label>
-                      <Input
-                        id="email"
-                        type="email"
-                        name="email"
-                        placeholder="your.email@example.com"
-                        required
-                      />
-                    </div>
-
-                    <div className="space-y-2">
-                      <Label htmlFor="subject">{tr("Subject")}</Label>
-                      <Input
-                        id="subject"
-                        name="subject"
-                        placeholder={tr("What is this regarding?")}
-                        required
-                      />
-                    </div>
-
-                    <div className="space-y-2">
-                      <Label htmlFor="message">{tr("Message")}</Label>
-                      <Textarea
-                        id="message"
-                        name="message"
-                        placeholder={tr("Tell us how we can help you...")}
-                        className="min-h-[120px]"
-                        required
-                      />
-                    </div>
-
-                    <Button
-                      type="submit"
-                      className="w-full bg-primary hover:bg-primary-light transition-smooth"
-                    >
-                      {tr("Send Message")}
-                    </Button>
-                  </form>
+                  <ContactForm />
                 </CardContent>
               </Card>
             </div>

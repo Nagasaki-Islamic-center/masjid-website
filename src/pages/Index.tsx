@@ -33,13 +33,14 @@ import FreeQuranSection from "@/components/features/FreeQuranSection";
 import QASection from "@/components/features/QASection";
 import LearnTeaser from "@/components/features/LearnTeaser";
 import PeaceBanner from "@/components/features/PeaceBanner";
+import QuickLinks from "@/components/features/QuickLinks";
 
 const Index = () => {
   const { tr, tx } = useLanguage();
   const galleryImages = [
-    "https://github.com/Mazen-mo-10/imgs/blob/main/img1.jpg?raw=true",
-    "https://github.com/Mazen-mo-10/imgs/blob/main/img2.jpg?raw=true",
-    "https://github.com/Mazen-mo-10/imgs/blob/main/img3.jpg?raw=true",
+    "/images/img1.jpg",
+    "/images/img2.jpg",
+    "/images/img3.jpg",
   ];
   return (
     <div className="min-h-screen">
@@ -48,7 +49,7 @@ const Index = () => {
         <div
           className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
           style={{
-            backgroundImage: `url('https://github.com/Mazen-mo-10/imgs/blob/main/IMG-20240410-WA0070.jpg?raw=true')`,
+            backgroundImage: `url('/images/img-20240410-wa0070.jpg')`,
             filter: "blur(2px) brightness(0.7)",
           }}
         />
@@ -57,311 +58,23 @@ const Index = () => {
         </div>
       </div>
 
+      {/* Most used links */}
+      <QuickLinks />
+
       {/* Welcome everyone */}
       <WelcomeSection />
 
-      {/* Free Japanese Qur'an */}
-      <FreeQuranSection />
+      {/* Reminder posters */}
+      <PostersSection />
 
       {/* Islam & Peace / Nagasaki, City of Peace */}
       <PeaceBanner />
 
-      {/* Enhanced Community Showcase Section */}
-      <Reveal>
-        <section className="py-20 px-4 bg-background relative overflow-hidden">
-          {/* Background decorative elements */}
-          <div className="absolute top-0 left-0 w-64 h-64 bg-primary/5 rounded-full -translate-x-32 -translate-y-32 animate-pulse-slow" />
-          <div className="absolute bottom-0 right-0 w-96 h-96 bg-secondary/5 rounded-full translate-x-48 translate-y-48 animate-float" />
+      {/* About Islam */}
+      <LearnTeaser />
 
-          <div className="container mx-auto relative z-10">
-            <Reveal>
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-                {/* Interactive Image Gallery Preview */}
-                <div className="space-y-6 animate-slide-in-left">
-                  <div className="relative group">
-                    <div className="absolute inset-0  opacity-20 rounded-xl blur-sm group-hover:blur-none transition-all duration-500"></div>
-                    <img
-                      src="https://github.com/Mazen-mo-10/imgs/blob/main/IMG-20240410-WA0070.jpg?raw=true"
-                      alt="People praying inside Nagasaki Islamic Center"
-                      className="w-full h-96 object-cover rounded-xl shadow-islamic hover-lift"
-                    />
-
-                    {/* Interactive overlay - UPDATED LINK */}
-                    <div className="absolute inset-0 bg-black/40 rounded-xl opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center">
-                      <Button
-                        asChild
-                        size="lg"
-                        className="bg-white/90 text-primary hover:bg-white"
-                      >
-                        <Link to="/about" className="inline-flex items-center">
-                          <Play className="mr-2 h-5 w-5" />
-                          {tr("Watch Video")}
-                        </Link>
-                      </Button>
-                    </div>
-
-                    {/* Floating info badge */}
-                    <div className="absolute bottom-6 left-6 bg-white/95 backdrop-blur-sm rounded-lg px-4 py-2 shadow-lg animate-bounce-gentle">
-                      <p className="text-sm font-medium text-primary flex items-center">
-                        <Sparkles className="h-4 w-4 mr-2 text-secondary" />
-                        {tr("Sacred Prayer Space")}
-                      </p>
-                    </div>
-                  </div>
-
-                  {/* Mini gallery preview */}
-                  <div className="grid grid-cols-3 gap-3">
-                    {galleryImages.map((url, idx) => (
-                      <div
-                        key={idx}
-                        className="aspect-video rounded-lg hover-lift cursor-pointer relative overflow-hidden"
-                      >
-                        <img
-                          src={url}
-                          alt={`Photo ${idx + 1}`}
-                          className="w-full h-full object-cover"
-                        />
-                      </div>
-                    ))}
-                  </div>
-                </div>
-
-                {/* Enhanced Content */}
-                <div className="space-y-8 animate-slide-in-right">
-                  <div className="space-y-4">
-                    <div className="inline-flex items-center space-x-2 bg-primary/10 rounded-full px-4 py-2">
-                      <Star className="h-4 w-4 text-primary" />
-                      <span className="text-primary text-sm font-medium">
-                        {tr("Our Sacred Community")}
-                      </span>
-                    </div>
-
-                    <h2 className="text-5xl font-bold text-foreground leading-tight">
-                      {tr("Where Faith")}
-                      <span className="block text-primary">
-                        {tr("Meets Community")}
-                      </span>
-                    </h2>
-
-                    <p className="text-xl text-muted-foreground leading-relaxed">
-                      {tr("Experience the tranquility and spiritual atmosphere where Muslims from around the world come together in Nagasaki. Our mosque serves as a bridge between cultures, fostering understanding and spiritual growth.")}
-                    </p>
-                  </div>
-
-                  {/* Interactive stats */}
-                  <div className="grid grid-cols-2 gap-6">
-                    <Card className="hover-lift card-interactive bg-gradient-to-br from-primary/5 to-transparent border-primary/20">
-                      <CardContent className="p-6 text-center space-y-2">
-                        <div className="bg-primary/10 p-3 rounded-full mx-auto w-fit">
-                          <Users className="h-6 w-6 text-primary animate-pulse-slow" />
-                        </div>
-                        <div className="text-2xl font-bold text-primary">
-                          300+
-                        </div>
-                        <div className="text-sm text-muted-foreground">
-                          {tr("Active Members")}
-                        </div>
-                      </CardContent>
-                    </Card>
-
-                    <Card className="hover-lift card-interactive bg-gradient-to-br from-secondary/5 to-transparent border-secondary/20">
-                      <CardContent className="p-6 text-center space-y-2">
-                        <div className="bg-secondary/10 p-3 rounded-full mx-auto w-fit">
-                          <BookOpen className="h-6 w-6 text-secondary animate-pulse-slow" />
-                        </div>
-                        <div className="text-2xl font-bold text-secondary">
-                          60+
-                        </div>
-                        <div className="text-sm text-muted-foreground">
-                          {tr("Nationalities")}
-                        </div>
-                      </CardContent>
-                    </Card>
-                  </div>
-
-                  {/* Action buttons - UPDATED LINK */}
-                  <div className="flex flex-col sm:flex-row gap-4">
-                    <Button
-                      asChild
-                      size="lg"
-                      className="bg-primary hover:bg-primary-light transition-smooth hover-lift group"
-                    >
-                      <Link to="/about" className="inline-flex items-center">
-                        {tr("Discover Our Story")}
-                        <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-                      </Link>
-                    </Button>
-
-                    <Button
-                      asChild
-                      size="lg"
-                      variant="outline"
-                      className="hover-lift border-primary/20 text-primary hover:bg-primary hover:text-primary-foreground group"
-                    >
-                      <Link to="/visit" className="inline-flex items-center">
-                        <MapPin className="mr-2 h-5 w-5 group-hover:bounce transition-all" />
-                        {tr("Visit Us")}
-                      </Link>
-                    </Button>
-                  </div>
-                </div>
-              </div>
-            </Reveal>
-          </div>
-        </section>
-      </Reveal>
-
-      {/* Halal Market Announcement Section */}
-      <Reveal>
-        <section className="py-20 px-4 bg-gradient-to-br from-emerald-50/80 via-white to-green-50/60 dark:from-emerald-950/20 dark:via-card dark:to-green-900/10 relative overflow-hidden">
-          {/* Animated background elements */}
-          <div className="absolute top-10 left-10 w-20 h-20 bg-emerald-200/40 rounded-full animate-float" />
-          <div
-            className="absolute bottom-10 right-10 w-16 h-16 bg-green-200/40 rounded-full animate-float"
-            style={{ animationDelay: "2s" }}
-          />
-          <div className="absolute top-1/2 left-1/4 w-12 h-12 bg-amber-200/30 rounded-full animate-pulse-slow" />
-
-          <div className="container mx-auto relative z-10">
-            <div className="max-w-5xl mx-auto">
-              <Card className="hover-lift card-interactive bg-gradient-to-r from-white/90 to-emerald-50/70 dark:from-card/95 dark:to-emerald-900/10 border-emerald-200/60 dark:border-emerald-700/40 shadow-xl relative overflow-hidden group">
-                {/* Animated background pattern */}
-                <div className="absolute inset-0 opacity-[0.03] group-hover:opacity-[0.05] transition-all duration-500">
-                  <div className="absolute inset-0 pattern-islamic scale-150" />
-                </div>
-
-                {/* Shimmer effect on hover */}
-                <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -skew-x-12 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000" />
-
-                <CardContent className="p-8 md:p-12 relative z-10">
-                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                    {/* Animated Icon Section */}
-                    <div className="lg:col-span-4 flex justify-center">
-                      <div className="relative group/icon">
-                        <div className="w-28 h-28 bg-gradient-to-br from-emerald-500 via-green-600 to-emerald-700 rounded-2xl flex items-center justify-center shadow-lg hover-lift hover-rotate transition-all duration-500 group-hover/icon:scale-110 group-hover/icon:shadow-2xl">
-                          <ShoppingBasket className="h-14 w-14 text-white animate-bounce-gentle" />
-                        </div>
-
-                        {/* Floating stars around icon */}
-                        <div className="absolute -top-3 -right-3 w-8 h-8 bg-amber-500 rounded-full flex items-center justify-center animate-bounce-gentle group-hover/icon:scale-125 transition-transform">
-                          <Sparkles className="h-4 w-4 text-white" />
-                        </div>
-                        <div
-                          className="absolute -bottom-2 -left-2 w-6 h-6 bg-secondary/80 rounded-full flex items-center justify-center animate-bounce-gentle"
-                          style={{ animationDelay: "1s" }}
-                        >
-                          <Star className="h-3 w-3 text-white" />
-                        </div>
-                      </div>
-                    </div>
-
-                    {/* Content Section */}
-                    <div className="lg:col-span-5 text-center lg:text-left space-y-6">
-                      <div className="inline-flex items-center space-x-2 bg-gradient-to-r from-emerald-100 to-green-100 dark:from-emerald-900/40 dark:to-green-900/40 text-emerald-700 dark:text-emerald-300 rounded-full px-4 py-2 border border-emerald-200/50 dark:border-emerald-700/30 hover-lift transition-all duration-300 hover:scale-105">
-                        <Leaf className="h-4 w-4 animate-pulse-slow" />
-                        <span className="text-sm font-bold">{tr("Coming Soon")}</span>
-                      </div>
-
-                      <div className="space-y-4">
-                        <h3 className="text-3xl md:text-4xl font-bold text-foreground leading-tight">
-                          Nagasaki{" "}
-                          <span className="text-transparent bg-gradient-to-r from-emerald-600 to-green-600 bg-clip-text animate-gradient">
-                            {tr("Halal Market")}
-                          </span>
-                        </h3>
-
-                        <p className="text-muted-foreground leading-relaxed text-lg">
-                          {tr("We support our brothers and sisters in Nagasaki by providing halal food that is not part of any boycott.")}
-                        </p>
-
-                        <div className="bg-gradient-to-r from-emerald-500/10 to-green-500/10 rounded-xl p-4 border border-emerald-200/50 dark:border-emerald-700/30">
-                          <p className="text-emerald-700 dark:text-emerald-300 font-semibold text-center">
-                            {tr("🕋 100% Halal • 100% Ethical • 100% Community-Focused 🕋")}
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-
-                    {/* Interactive Features & Badge */}
-                    <div className="lg:col-span-3 space-y-6">
-                      {/* Interactive Badges */}
-                      <div className="flex flex-col gap-4">
-                        <div className="group/badge flex items-center space-x-3 bg-white/80 dark:bg-card/80 backdrop-blur-sm rounded-2xl p-4 border border-emerald-200/50 dark:border-emerald-700/30 shadow-sm hover-lift hover:scale-105 hover:bg-emerald-50 dark:hover:bg-emerald-900/20 transition-all duration-300 cursor-pointer">
-                          <div className="flex-shrink-0 w-12 h-12 bg-red-100 dark:bg-red-900/30 rounded-xl flex items-center justify-center group-hover/badge:scale-110 transition-transform">
-                            <ShieldCheck className="h-6 w-6 text-red-600 dark:text-red-400 animate-pulse-slow" />
-                          </div>
-                          <div>
-                            <p className="font-bold text-foreground">
-                              {tr("Support Muslims")}
-                            </p>
-                            <p className="text-xs text-muted-foreground">
-                              {tr("Support Boycott")}
-                            </p>
-                          </div>
-                        </div>
-
-                        <div className="group/badge flex items-center space-x-3 bg-white/80 dark:bg-card/80 backdrop-blur-sm rounded-2xl p-4 border border-green-200/50 dark:border-green-700/30 shadow-sm hover-lift hover:scale-105 hover:bg-green-50 dark:hover:bg-green-900/20 transition-all duration-300 cursor-pointer">
-                          <div className="flex-shrink-0 w-12 h-12 bg-green-100 dark:bg-green-900/30 rounded-xl flex items-center justify-center group-hover/badge:scale-110 transition-transform">
-                            <Leaf className="h-6 w-6 text-green-600 dark:text-green-400 animate-pulse-slow" />
-                          </div>
-                          <div>
-                            <p className="font-bold text-foreground">
-                              {tr("Halal Certified")}
-                            </p>
-                            <p className="text-xs text-muted-foreground">
-                              {tr("Fully compliant")}
-                            </p>
-                          </div>
-                        </div>
-                      </div>
-
-                      {/* Main Coming Soon Badge */}
-                      <div className="text-center">
-                        <div className="inline-flex items-center space-x-2 bg-gradient-to-r from-amber-500 to-yellow-500 text-white rounded-full px-6 py-3 shadow-lg hover-lift hover:scale-105 hover:shadow-xl transition-all duration-300 group/soon cursor-pointer">
-                          <Sparkles className="h-5 w-5 animate-spin-slow group-hover/soon:animate-bounce" />
-                          <span className="font-bold text-sm">
-                            {tr("LAUNCHING SOON")}
-                          </span>
-                          <Sparkles
-                            className="h-5 w-5 animate-spin-slow group-hover/soon:animate-bounce"
-                            style={{ animationDelay: "0.5s" }}
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Decorative Footer */}
-                  <div className="mt-8 pt-6 border-t border-emerald-200/30 dark:border-emerald-700/30">
-                    <div className="flex flex-wrap items-center justify-center gap-4 text-sm text-muted-foreground">
-                      <div className="flex items-center space-x-2">
-                        <div className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></div>
-                        <span>{tr("Community Market")}</span>
-                      </div>
-                      <div className="w-1 h-1 bg-emerald-300 rounded-full"></div>
-                      <div className="flex items-center space-x-2">
-                        <div
-                          className="w-2 h-2 bg-green-500 rounded-full animate-pulse"
-                          style={{ animationDelay: "0.3s" }}
-                        ></div>
-                        <span>{tr("Ethical Products")}</span>
-                      </div>
-                      <div className="w-1 h-1 bg-emerald-300 rounded-full"></div>
-                      <div className="flex items-center space-x-2">
-                        <div
-                          className="w-2 h-2 bg-amber-500 rounded-full animate-pulse"
-                          style={{ animationDelay: "0.6s" }}
-                        ></div>
-                        <span>{tr("Support Muslims")}</span>
-                      </div>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            </div>
-          </div>
-        </section>
-      </Reveal>
+      {/* Free Japanese Qur'an */}
+      <FreeQuranSection />
 
       {/* Interactive Features Grid */}
       <Reveal>
@@ -578,11 +291,151 @@ const Index = () => {
           </div>
         </section>
       </Reveal>
-      {/* Reminder posters */}
-      <PostersSection />
 
-      {/* About Islam */}
-      <LearnTeaser />
+      {/* Enhanced Community Showcase Section */}
+      <Reveal>
+        <section className="py-20 px-4 bg-background relative overflow-hidden">
+          {/* Background decorative elements */}
+          <div className="absolute top-0 left-0 w-64 h-64 bg-primary/5 rounded-full -translate-x-32 -translate-y-32 animate-pulse-slow" />
+          <div className="absolute bottom-0 right-0 w-96 h-96 bg-secondary/5 rounded-full translate-x-48 translate-y-48 animate-float" />
+
+          <div className="container mx-auto relative z-10">
+            <Reveal>
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                {/* Interactive Image Gallery Preview */}
+                <div className="space-y-6 animate-slide-in-left">
+                  <div className="relative group">
+                    <div className="absolute inset-0  opacity-20 rounded-xl blur-sm group-hover:blur-none transition-all duration-500"></div>
+                    <img
+                      src="/images/img-20240410-wa0070.jpg"
+                      alt="People praying inside Nagasaki Islamic Center"
+                      className="w-full h-96 object-cover rounded-xl shadow-islamic hover-lift"
+                    />
+
+                    {/* Interactive overlay - UPDATED LINK */}
+                    <div className="absolute inset-0 bg-black/40 rounded-xl opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center">
+                      <Button
+                        asChild
+                        size="lg"
+                        className="bg-white/90 text-primary hover:bg-white"
+                      >
+                        <Link to="/about" className="inline-flex items-center">
+                          <Play className="mr-2 h-5 w-5" />
+                          {tr("Watch Video")}
+                        </Link>
+                      </Button>
+                    </div>
+
+                    {/* Floating info badge */}
+                    <div className="absolute bottom-6 left-6 bg-white/95 backdrop-blur-sm rounded-lg px-4 py-2 shadow-lg animate-bounce-gentle">
+                      <p className="text-sm font-medium text-primary flex items-center">
+                        <Sparkles className="h-4 w-4 mr-2 text-secondary" />
+                        {tr("Sacred Prayer Space")}
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Mini gallery preview */}
+                  <div className="grid grid-cols-3 gap-3">
+                    {galleryImages.map((url, idx) => (
+                      <div
+                        key={idx}
+                        className="aspect-video rounded-lg hover-lift cursor-pointer relative overflow-hidden"
+                      >
+                        <img
+                          src={url}
+                          alt={`Photo ${idx + 1}`}
+                          className="w-full h-full object-cover"
+                        />
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Enhanced Content */}
+                <div className="space-y-8 animate-slide-in-right">
+                  <div className="space-y-4">
+                    <div className="inline-flex items-center space-x-2 bg-primary/10 rounded-full px-4 py-2">
+                      <Star className="h-4 w-4 text-primary" />
+                      <span className="text-primary text-sm font-medium">
+                        {tr("Our Sacred Community")}
+                      </span>
+                    </div>
+
+                    <h2 className="text-5xl font-bold text-foreground leading-tight">
+                      {tr("Where Faith")}
+                      <span className="block text-primary">
+                        {tr("Meets Community")}
+                      </span>
+                    </h2>
+
+                    <p className="text-xl text-muted-foreground leading-relaxed">
+                      {tr("Experience the tranquility and spiritual atmosphere where Muslims from around the world come together in Nagasaki. Our mosque serves as a bridge between cultures, fostering understanding and spiritual growth.")}
+                    </p>
+                  </div>
+
+                  {/* Interactive stats */}
+                  <div className="grid grid-cols-2 gap-6">
+                    <Card className="hover-lift card-interactive bg-gradient-to-br from-primary/5 to-transparent border-primary/20">
+                      <CardContent className="p-6 text-center space-y-2">
+                        <div className="bg-primary/10 p-3 rounded-full mx-auto w-fit">
+                          <Users className="h-6 w-6 text-primary animate-pulse-slow" />
+                        </div>
+                        <div className="text-2xl font-bold text-primary">
+                          300+
+                        </div>
+                        <div className="text-sm text-muted-foreground">
+                          {tr("Active Members")}
+                        </div>
+                      </CardContent>
+                    </Card>
+
+                    <Card className="hover-lift card-interactive bg-gradient-to-br from-secondary/5 to-transparent border-secondary/20">
+                      <CardContent className="p-6 text-center space-y-2">
+                        <div className="bg-secondary/10 p-3 rounded-full mx-auto w-fit">
+                          <BookOpen className="h-6 w-6 text-secondary animate-pulse-slow" />
+                        </div>
+                        <div className="text-2xl font-bold text-secondary">
+                          60+
+                        </div>
+                        <div className="text-sm text-muted-foreground">
+                          {tr("Nationalities")}
+                        </div>
+                      </CardContent>
+                    </Card>
+                  </div>
+
+                  {/* Action buttons - UPDATED LINK */}
+                  <div className="flex flex-col sm:flex-row gap-4">
+                    <Button
+                      asChild
+                      size="lg"
+                      className="bg-primary hover:bg-primary-light transition-smooth hover-lift group"
+                    >
+                      <Link to="/about" className="inline-flex items-center">
+                        {tr("Discover Our Story")}
+                        <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+                      </Link>
+                    </Button>
+
+                    <Button
+                      asChild
+                      size="lg"
+                      variant="outline"
+                      className="hover-lift border-primary/20 text-primary hover:bg-primary hover:text-primary-foreground group"
+                    >
+                      <Link to="/visit" className="inline-flex items-center">
+                        <MapPin className="mr-2 h-5 w-5 group-hover:bounce transition-all" />
+                        {tr("Visit Us")}
+                      </Link>
+                    </Button>
+                  </div>
+                </div>
+              </div>
+            </Reveal>
+          </div>
+        </section>
+      </Reveal>
 
       {/* Questions & Answers */}
       <QASection />

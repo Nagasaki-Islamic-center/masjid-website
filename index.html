@@ -50,6 +50,12 @@
 
   <body>
     <div id="root"></div>
+    <!-- For Netlify Forms detection (the real form is in React) -->
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="topic" /><input type="text" name="name" /><input type="email" name="email" />
+      <input type="text" name="preferred_date" /><input type="text" name="people" />
+      <textarea name="address"></textarea><textarea name="message"></textarea><input name="bot-field" />
+    </form>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

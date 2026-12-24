@@ -4,9 +4,6 @@ import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/i18n/LanguageProvider";
 
 const FB_PAGE = "https://www.facebook.com/profile.php?id=61598031383115";
-const MAIL =
-  "mailto:nagasakiislamiccenter@gmail.com?subject=" +
-  encodeURIComponent("Japanese Qur'an copy request / 日本語訳クルアーンの申し込み");
 
 const FreeQuranSection = () => {
   const { t } = useLanguage();
@@ -35,7 +32,7 @@ const FreeQuranSection = () => {
                 variant="outline"
                 className="bg-transparent text-white border-white/60 hover:bg-white/10 hover:text-white"
               >
-                <a href={MAIL}>{t("qa.emailBtn")}</a>
+                <Link to="/contact?topic=quran#form">{t("qa.emailBtn")}</Link>
               </Button>
               <Button
                 asChild

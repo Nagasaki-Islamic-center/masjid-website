@@ -31,7 +31,7 @@ const Footer = () => {
             >
               <div className="bg-gradient-islamic p-2 rounded-lg shadow-gold flex items-center justify-center">
                 <img
-                  src="https://github.com/Mazen-mo-10/imgs/blob/main/logo.png?raw=true"
+                  src="/images/logo.png"
                   alt="Nagasaki Islamic Center Logo"
                   className="h-8 w-8 object-contain"
                 />

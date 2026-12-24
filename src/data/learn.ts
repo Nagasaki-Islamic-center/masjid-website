@@ -21,7 +21,7 @@ export type Evidence = {
 
 export type Topic = {
   slug: string;
-  icon: "book" | "utensils" | "heart" | "baby" | "rings";
+  icon: "book" | "utensils" | "heart" | "baby" | "rings" | "hijab" | "parents" | "elderly";
   title: Localized;
   summary: Localized;
   points: Localized[];
@@ -42,10 +42,10 @@ export const topics: Topic[] = [
     },
     points: [
       {
-        en: "Islam means submitting to the One God, Allah, with love and trust. A Muslim is a person who does this.",
-        ja: "イスラームとは、唯一の神アッラーに、愛と信頼をもって身をゆだねることです。そうする人をムスリムと呼びます。",
-        id: "Islam berarti berserah diri kepada Tuhan Yang Esa, Allah, dengan cinta dan kepercayaan. Muslim adalah orang yang melakukannya.",
-        ar: "الإسلام هو الاستسلام لله الواحد محبةً وثقةً، والمسلم هو من يفعل ذلك.",
+        en: "Islam means submitting to the One God, Allah: worshipping Him alone and obeying Him, with love and trust. A Muslim is a person who does this.",
+        ja: "イスラームとは、唯一の神アッラーだけを崇拝し、愛と信頼をもってかれに従い、身をゆだねることです。そうする人をムスリムと呼びます。",
+        id: "Islam berarti berserah diri kepada Allah Yang Esa: menyembah-Nya semata dan menaati-Nya, dengan cinta dan kepercayaan. Muslim adalah orang yang melakukannya.",
+        ar: "الإسلام هو الاستسلام لله بالتوحيد والانقياد له بالطاعة، محبةً وثقةً، والمسلم هو من يفعل ذلك.",
       },
       {
         en: "Muslims believe in Allah, His angels, His books, His messengers (including Noah, Abraham, Moses, Jesus and Muhammad, peace be upon them), the Last Day, and Allah's decree.",
@@ -118,7 +118,7 @@ export const topics: Topic[] = [
     points: [
       {
         en: "Halal means “permitted”, and haram means “not permitted” (Japan Halal Association).",
-        ja: "ハラールとは「許されたもの」、ハラームとは「許されていないもの」という意味です（日本ハラール協会）。",
+        ja: "ハラールとはイスラーム法で許された（合法な）もの、ハラームとは許されていない（非合法な）ものという意味です（日本ハラール協会）。",
         id: "Halal berarti “dibolehkan”, dan haram berarti “tidak dibolehkan” (Japan Halal Association).",
         ar: "الحلال هو المباح، والحرام هو الممنوع.",
       },
@@ -194,10 +194,10 @@ export const topics: Topic[] = [
           ar: "اقرأ المكوّنات وابحث عن كلمات الخنزير: 豚肉 و ポーク و ポークエキス و ラード (دهن الخنزير) و ゼラチン (جيلاتين، وكثيرًا ما يكون من الخنزير).",
         },
         {
-          en: "Many Japanese seasonings contain alcohol: 酒, 料理酒, みりん (mirin) and 洋酒. Many Muslims avoid them, so ask before using them in a dish.",
-          ja: "日本の調味料には、酒・料理酒・みりん・洋酒などアルコールを含むものが多くあります。避けるムスリムが多いので、料理に使う前に確認してください。",
-          id: "Banyak bumbu Jepang mengandung alkohol: 酒, 料理酒, みりん (mirin), dan 洋酒. Banyak Muslim menghindarinya, jadi tanyakan dulu sebelum memakainya dalam masakan.",
-          ar: "كثير من التوابل اليابانية فيها كحول: 酒 و 料理酒 و みりん (ميرين) و 洋酒، ويتجنبها كثير من المسلمين، فاسأل قبل استعمالها في الطبخ.",
+          en: "Many Japanese seasonings contain alcohol: 酒, 料理酒, みりん (mirin) and 洋酒. Please leave them out when cooking for Muslim guests, or ask first.",
+          ja: "日本の調味料には、酒・料理酒・みりん・洋酒などアルコールを含むものが多くあります。ムスリムのための料理には使わないか、事前に確認してください。",
+          id: "Banyak bumbu Jepang mengandung alkohol: 酒, 料理酒, みりん (mirin), dan 洋酒. Mohon jangan memakainya dalam masakan untuk tamu Muslim, atau tanyakan dulu.",
+          ar: "كثير من المنكّهات اليابانية فيها كحول: 酒 و 料理酒 و みりん (ميرين) و 洋酒، فلا تستعملها في طعام الضيوف المسلمين، أو اسأل قبل ذلك.",
         },
         {
           en: "Safe and easy choices for guests: fish and seafood, vegetables, rice, tofu, fruit, and drinks without alcohol. Showing the ingredient label is always appreciated.",
@@ -220,10 +220,10 @@ export const topics: Topic[] = [
     },
     points: [
       {
-        en: "Men and women are equal before Allah in faith, worship and reward. Each will be rewarded for their own good deeds.",
-        ja: "男性と女性は、信仰・崇拝・報奨においてアッラーの前で平等です。それぞれが自分の善い行いに対して報われます。",
-        id: "Laki-laki dan perempuan setara di hadapan Allah dalam iman, ibadah, dan pahala. Masing-masing diberi balasan atas amal baiknya.",
-        ar: "الرجل والمرأة سواء عند الله في الإيمان والعبادة والجزاء، وكلٌّ يُجزى بعمله الصالح.",
+        en: "Men and women are equal before Allah in human dignity and in reward: each will be rewarded for their own faith and good deeds.",
+        ja: "男性と女性は、人としての尊さと報奨において、アッラーの前で平等です。それぞれが自分の信仰と善い行いに対して報われます。",
+        id: "Laki-laki dan perempuan setara di hadapan Allah dalam kemuliaan dan pahala: masing-masing diberi balasan atas iman dan amal baiknya.",
+        ar: "الرجل والمرأة سواء عند الله في الكرامة والجزاء، وكلٌّ يُجزى بإيمانه وعمله الصالح.",
       },
       {
         en: "The mother has a very high place: the Prophet ﷺ named her three times before the father as the person most deserving of good treatment.",
@@ -400,10 +400,10 @@ export const topics: Topic[] = [
         ar: "جعل الله الزواج سكنًا ومودةً ورحمةً بين الزوجين.",
       },
       {
-        en: "Marriage needs the free consent of the woman. No one may force her.",
-        ja: "結婚には女性本人の自由な同意が必要で、誰も彼女に強制することはできません。",
-        id: "Pernikahan memerlukan persetujuan bebas dari perempuan. Tidak seorang pun boleh memaksanya.",
-        ar: "لا بد في الزواج من رضا المرأة، ولا يجوز إكراهها.",
+        en: "Marriage needs the woman's consent: the Prophet ﷺ said she must be asked.",
+        ja: "結婚には女性本人の同意が必要です。預言者ﷺは、本人に尋ねなければならないと言いました。",
+        id: "Pernikahan memerlukan persetujuan perempuan: Nabi ﷺ bersabda bahwa ia harus dimintai izin.",
+        ar: "لا بد في الزواج من رضا المرأة، فقد أمر النبي ﷺ باستئذانها.",
       },
       {
         en: "The husband gives his wife a bridal gift (mahr) as a sign of respect; it is hers alone.",
@@ -415,7 +415,7 @@ export const topics: Topic[] = [
         en: "Choose a spouse for faith and good character. At home, the Prophet ﷺ helped his family with the housework.",
         ja: "結婚相手は信仰と人柄で選びましょう。預言者ﷺは家では家事を手伝い、家族に尽くしていました。",
         id: "Pilihlah pasangan karena agama dan akhlaknya. Di rumah, Nabi ﷺ membantu pekerjaan rumah keluarganya.",
-        ar: "اختر شريك حياتك لدينه وخلقه، وكان النبي ﷺ في بيته يكون في مهنة أهله.",
+        ar: "اختر شريك حياتك لدينه وخلقه، وكان النبي ﷺ يعين أهله في عمل البيت.",
       },
     ],
     evidence: [
@@ -459,9 +459,9 @@ export const topics: Topic[] = [
         kind: "hadith",
         ar: "تُنْكَحُ الْمَرْأَةُ لأَرْبَعٍ: لِمَالِهَا وَلِحَسَبِهَا وَجَمَالِهَا وَلِدِينِهَا، فَاظْفَرْ بِذَاتِ الدِّينِ تَرِبَتْ يَدَاكَ",
         meaning: {
-          en: "The Prophet ﷺ said: “A woman is married for four things: her wealth, her family, her beauty and her religion. So choose the one with religion, and you will prosper.”",
-          ja: "預言者ﷺは言いました。「女性は四つのことで妻に選ばれる。財産、家柄、美しさ、そして信仰である。信仰のある人を選びなさい。そうすれば幸せになるだろう。」",
-          id: "Nabi ﷺ bersabda: “Perempuan dinikahi karena empat hal: hartanya, keturunannya, kecantikannya, dan agamanya. Pilihlah yang beragama, niscaya engkau beruntung.”",
+          en: "The Prophet ﷺ said: “A woman is married for four things: her wealth, her family, her beauty and her religion. So be sure to choose the one with religion.”",
+          ja: "預言者ﷺは言いました。「女性は四つのことで妻に選ばれる。財産、家柄、美しさ、そして信仰である。だから、必ず信仰のある人を選びなさい。」",
+          id: "Nabi ﷺ bersabda: “Perempuan dinikahi karena empat hal: hartanya, keturunannya, kecantikannya, dan agamanya. Maka utamakanlah yang beragama.”",
           ar: "",
         },
         ref: { en: "Sahih al-Bukhari 5090", ja: "サヒーフ・ブハーリー 5090", id: "Shahih al-Bukhari 5090", ar: "صحيح البخاري ٥٠٩٠" },
@@ -469,7 +469,7 @@ export const topics: Topic[] = [
       },
       {
         kind: "hadith",
-        ar: "كَانَ يَكُونُ فِي مِهْنَةِ أَهْلِهِ، فَإِذَا حَضَرَتِ الصَّلاَةُ خَرَجَ إِلَى الصَّلاَةِ",
+        ar: "كَانَ يَكُونُ فِي مِهْنَةِ أَهْلِهِ ... فَإِذَا حَضَرَتِ الصَّلاَةُ خَرَجَ إِلَى الصَّلاَةِ",
         meaning: {
           en: "'A'ishah was asked what the Prophet ﷺ did at home. She said: “He used to help his family with their work, and when the time for prayer came, he went out to pray.”",
           ja: "アーイシャは、預言者ﷺが家で何をしていたかと尋ねられ、こう答えました。「家族の仕事を手伝っていました。そして礼拝の時間になると、礼拝に出かけました。」",
@@ -478,6 +478,255 @@ export const topics: Topic[] = [
         },
         ref: { en: "Sahih al-Bukhari 676", ja: "サヒーフ・ブハーリー 676", id: "Shahih al-Bukhari 676", ar: "صحيح البخاري ٦٧٦" },
         link: "https://sunnah.com/bukhari:676",
+      },
+    ],
+  },
+  {
+    slug: "hijab",
+    icon: "hijab",
+    title: { en: "Hijab and modesty", ja: "ヒジャーブと慎み", id: "Hijab dan rasa malu", ar: "الحجاب والحياء" },
+    summary: {
+      en: "Why Muslim women cover their hair, and why modesty is asked of men too.",
+      ja: "ムスリム女性が髪を覆う理由と、男性にも慎みが求められていることについて。",
+      id: "Mengapa perempuan Muslim menutup rambutnya, dan mengapa laki-laki juga diminta menjaga diri.",
+      ar: "لماذا تغطي المرأة المسلمة شعرها، ولماذا يُطلب الحياء من الرجال أيضًا.",
+    },
+    points: [
+      {
+        en: "Hijab means “covering”. A Muslim woman covers her hair and body in front of men other than her husband and her mahram (close male relatives she can never marry, such as her father, brothers, sons and uncles). She does this as worship, because Allah asked it.",
+        ja: "ヒジャーブとは「覆うもの」という意味です。ムスリムの女性は、夫とマフラム（父・兄弟・息子・おじなど、結婚することが決してできない近親の男性）以外の男性の前では、髪と体を覆います。アッラーが命じられたことなので、崇拝として行っています。",
+        id: "Hijab berarti “penutup”. Perempuan Muslim menutup rambut dan tubuhnya di hadapan laki-laki selain suami dan mahramnya (kerabat laki-laki yang tidak boleh dinikahinya selamanya, seperti ayah, saudara laki-laki, anak laki-laki, dan paman). Ia melakukannya sebagai ibadah, karena Allah memerintahkannya.",
+        ar: "الحجاب هو الستر؛ تستر المرأة المسلمة شعرها وجسدها أمام الرجال من غير زوجها ومحارمها، عبادةً لله لأنه أمر بذلك.",
+      },
+      {
+        en: "Modesty is for men too: Allah tells believing men first to lower their gaze and guard their chastity, and men also dress modestly.",
+        ja: "慎みは男性にも求められています。アッラーはまず信仰する男性に、視線を下げ、貞節を守るよう命じています。男性も控えめな服装をします。",
+        id: "Kesopanan juga untuk laki-laki: Allah lebih dulu memerintahkan laki-laki beriman untuk menjaga pandangan dan kehormatannya, dan laki-laki juga berpakaian sopan.",
+        ar: "الحياء للرجال أيضًا؛ فقد أمر الله المؤمنين أولًا بغض البصر وحفظ الفروج، والرجال كذلك يلبسون لباسًا محتشمًا.",
+      },
+      {
+        en: "Hijab is a sign of dignity and protection, not a sign of being less. Muslim women with hijab study, work and take part in society.",
+        ja: "ヒジャーブは尊厳と守りのしるしであり、劣っているというしるしではありません。ヒジャーブを着けたムスリム女性も、学び、働き、社会で活躍しています。",
+        id: "Hijab adalah tanda kehormatan dan perlindungan, bukan tanda kekurangan. Perempuan Muslim berhijab tetap belajar, bekerja, dan berperan di masyarakat.",
+        ar: "الحجاب علامة كرامة وصيانة لا علامة نقص، والمسلمات المحجبات يتعلّمن ويعملن ويشاركن في المجتمع.",
+      },
+      {
+        en: "If you meet a sister with hijab: talk to her normally and kindly. Please don't ask her to take it off for photos or events.",
+        ja: "ヒジャーブを着けた女性と会ったら、普通に親しく話してください。写真やイベントのために外すようお願いするのは控えてください。",
+        id: "Jika bertemu muslimah berhijab: ajak bicara seperti biasa dengan ramah. Mohon jangan memintanya melepas hijab untuk foto atau acara.",
+        ar: "إذا قابلت أختًا محجبة فتحدث معها بشكل طبيعي ولطيف، ولا تطلب منها خلع حجابها لصورة أو مناسبة.",
+      },
+    ],
+    evidence: [
+      {
+        kind: "quran",
+        ar: "قُل لِّلۡمُؤۡمِنِينَ يَغُضُّواْ مِنۡ أَبۡصَٰرِهِمۡ وَيَحۡفَظُواْ فُرُوجَهُمۡۚ ذَٰلِكَ أَزۡكَىٰ لَهُمۡۚ إِنَّ ٱللَّهَ خَبِيرُۢ بِمَا يَصۡنَعُونَ",
+        meaning: {
+          en: "Tell the believing men to reduce [some] of their vision and guard their private parts. That is purer for them. Indeed, Allah is [fully] Aware of what they do.",
+          ja: "（意味）信仰する男性たちに言いなさい。視線を下げ、貞節を守るように。それはかれらにとって、より清いことである。まことにアッラーは、かれらの行いをよくご存じである。",
+          id: "Katakanlah kepada laki-laki yang beriman, agar mereka menjaga pandangannya, dan memelihara kemaluannya; yang demikian itu lebih suci bagi mereka. Sungguh, Allah Maha Mengetahui apa yang mereka perbuat.",
+          ar: "",
+        },
+        ref: { en: "Qur'an, An-Nur 24:30", ja: "クルアーン 御光章 24:30", id: "QS An-Nur 24:30", ar: "سورة النور ٣٠" },
+        link: "https://quran.com/24/30",
+      },
+      {
+        kind: "quran",
+        ar: "وَقُل لِّلۡمُؤۡمِنَٰتِ يَغۡضُضۡنَ مِنۡ أَبۡصَٰرِهِنَّ وَيَحۡفَظۡنَ فُرُوجَهُنَّ وَلَا يُبۡدِينَ زِينَتَهُنَّ إِلَّا مَا ظَهَرَ مِنۡهَاۖ وَلۡيَضۡرِبۡنَ بِخُمُرِهِنَّ عَلَىٰ جُيُوبِهِنَّ",
+        meaning: {
+          en: "And tell the believing women to reduce [some] of their vision and guard their private parts and not expose their adornment except that which [necessarily] appears thereof and to wrap [a portion of] their headcovers over their chests...",
+          ja: "（意味）また信仰する女性たちに言いなさい。視線を下げ、貞節を守り、自然に表れるもの以外の飾りを見せないように。そして頭の覆い（ヒマール）を胸元まで垂らすように……",
+          id: "Dan katakanlah kepada para perempuan yang beriman, agar mereka menjaga pandangannya, dan memelihara kemaluannya, dan janganlah menampakkan perhiasannya (auratnya), kecuali yang (biasa) terlihat. Dan hendaklah mereka menutupkan kain kerudung ke dadanya...",
+          ar: "",
+        },
+        ref: { en: "Qur'an, An-Nur 24:31 (part)", ja: "クルアーン 御光章 24:31（一部）", id: "QS An-Nur 24:31 (sebagian)", ar: "سورة النور ٣١ (جزء)" },
+        link: "https://quran.com/24/31",
+      },
+      {
+        kind: "quran",
+        ar: "يَـٰٓأَيُّهَا ٱلنَّبِيُّ قُل لِّأَزۡوَٰجِكَ وَبَنَاتِكَ وَنِسَآءِ ٱلۡمُؤۡمِنِينَ يُدۡنِينَ عَلَيۡهِنَّ مِن جَلَٰبِيبِهِنَّۚ ذَٰلِكَ أَدۡنَىٰٓ أَن يُعۡرَفۡنَ فَلَا يُؤۡذَيۡنَۗ وَكَانَ ٱللَّهُ غَفُورٗا رَّحِيمٗا",
+        meaning: {
+          en: "O Prophet, tell your wives and your daughters and the women of the believers to bring down over themselves [part] of their outer garments. That is more suitable that they will be known and not be abused. And ever is Allah Forgiving and Merciful.",
+          ja: "（意味）預言者よ、あなたの妻たち、娘たち、そして信仰する女性たちに、外衣を身にまとうよう言いなさい。そうすれば（慎み深い女性だと）分かり、嫌な思いをさせられずにすむ。アッラーは寛容で慈悲深いお方である。",
+          id: "Wahai Nabi! Katakanlah kepada istri-istrimu, anak-anak perempuanmu dan istri-istri orang mukmin, “Hendaklah mereka menutupkan jilbabnya ke seluruh tubuh mereka.” Yang demikian itu agar mereka lebih mudah untuk dikenali, sehingga mereka tidak diganggu. Dan Allah Maha Pengampun, Maha Penyayang.",
+          ar: "",
+        },
+        ref: { en: "Qur'an, Al-Ahzab 33:59", ja: "クルアーン 部族連合章 33:59", id: "QS Al-Ahzab 33:59", ar: "سورة الأحزاب ٥٩" },
+        link: "https://quran.com/33/59",
+      },
+      {
+        kind: "hadith",
+        ar: "دَعْهُ فَإِنَّ الْحَيَاءَ مِنَ الإِيمَانِ",
+        meaning: {
+          en: "The Prophet ﷺ passed by a man of the Ansar who was admonishing his brother about his shyness, and said: “Leave him, for modesty is part of faith.”",
+          ja: "預言者ﷺは、アンサールのある男性が兄弟の恥じらい深さをいさめているところを通りかかり、言いました。「放っておきなさい。慎み（ハヤー）は信仰の一部なのだから。」",
+          id: "Nabi ﷺ melewati seorang laki-laki Anshar yang sedang menasihati saudaranya tentang rasa malunya, lalu bersabda: “Biarkan dia, karena rasa malu adalah bagian dari iman.”",
+          ar: "",
+        },
+        ref: { en: "Sahih al-Bukhari 24", ja: "サヒーフ・ブハーリー 24", id: "Shahih al-Bukhari 24", ar: "صحيح البخاري ٢٤" },
+        link: "https://sunnah.com/bukhari:24",
+      },
+    ],
+  },
+  {
+    slug: "parents",
+    icon: "parents",
+    title: { en: "Parents in Islam", ja: "イスラームにおける両親", id: "Orang tua dalam Islam", ar: "الوالدان في الإسلام" },
+    summary: {
+      en: "After worshipping Allah alone, kindness to parents is one of the greatest deeds.",
+      ja: "アッラーだけを崇拝することに次いで、両親への孝行は最も大切な行いの一つです。",
+      id: "Setelah menyembah Allah semata, berbakti kepada orang tua adalah salah satu amal terbesar.",
+      ar: "بعد عبادة الله وحده، يأتي برّ الوالدين من أعظم الأعمال.",
+    },
+    points: [
+      {
+        en: "In the Qur'an, Allah often mentions kindness to parents right after the command to worship Him alone.",
+        ja: "クルアーンでは、アッラーだけを崇拝せよという命令のすぐ後に、両親への孝行がよく述べられています。",
+        id: "Dalam Al-Qur'an, Allah sering menyebut berbakti kepada orang tua tepat setelah perintah menyembah-Nya semata.",
+        ar: "كثيرًا ما يقرن الله في القرآن الأمر بالإحسان إلى الوالدين بالأمر بعبادته وحده.",
+      },
+      {
+        en: "The Prophet ﷺ said that, after prayer on time, kindness to parents is among the deeds Allah loves most.",
+        ja: "預言者ﷺは、時間通りの礼拝に次いで、両親への孝行がアッラーの最も愛される行いの一つだと言いました。",
+        id: "Nabi ﷺ bersabda bahwa setelah salat tepat waktu, berbakti kepada orang tua termasuk amal yang paling dicintai Allah.",
+        ar: "أخبر النبي ﷺ أن برّ الوالدين من أحب الأعمال إلى الله بعد الصلاة على وقتها.",
+      },
+      {
+        en: "Speak to them gently and never with anger, not even a word like “uff”. Help them, thank them, and make du'a for them.",
+        ja: "両親にはやさしく話し、決して怒らないこと。「ちぇっ」といういら立ちの一言さえ言わないように。手伝い、感謝し、両親のために祈りましょう。",
+        id: "Bicaralah kepada mereka dengan lembut, jangan pernah marah, bahkan berkata “ah” pun jangan. Bantu mereka, berterima kasihlah, dan doakan mereka.",
+        ar: "خاطبهما بلين، ولا تغضب عليهما ولا تقل لهما «أُفّ»، وأعنهما واشكرهما وادعُ لهما.",
+      },
+      {
+        en: "The mother is mentioned three times before the father, because of all she went through in pregnancy, birth and raising us.",
+        ja: "母親は父親より先に三度挙げられています。妊娠、出産、子育てで多くの苦労をしたからです。",
+        id: "Ibu disebut tiga kali sebelum ayah, karena beratnya kehamilan, melahirkan, dan membesarkan kita.",
+        ar: "ذُكرت الأم ثلاث مرات قبل الأب لما تحمّلته من الحمل والولادة والتربية.",
+      },
+    ],
+    evidence: [
+      {
+        kind: "quran",
+        ar: "وَقَضَىٰ رَبُّكَ أَلَّا تَعۡبُدُوٓاْ إِلَّآ إِيَّاهُ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنًاۚ إِمَّا يَبۡلُغَنَّ عِندَكَ ٱلۡكِبَرَ أَحَدُهُمَآ أَوۡ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفّٖ وَلَا تَنۡهَرۡهُمَا وَقُل لَّهُمَا قَوۡلٗا كَرِيمٗا ۝ وَٱخۡفِضۡ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحۡمَةِ وَقُل رَّبِّ ٱرۡحَمۡهُمَا كَمَا رَبَّيَانِي صَغِيرٗا",
+        meaning: {
+          en: "And your Lord has decreed that you worship not except Him, and to parents, good treatment. Whether one or both of them reach old age [while] with you, say not to them [so much as], “uff,” and do not repel them but speak to them a noble word. And lower to them the wing of humility out of mercy and say, “My Lord, have mercy upon them as they brought me up [when I was] small.”",
+          ja: "（意味）あなたの主は、かれ以外の何ものも崇拝してはならないこと、そして両親に孝行することを定められた。両親のどちらか、または二人ともが、あなたのもとで老年に達しても、「ちぇっ」とも言ってはならず、きつく当たってはならない。敬意のこもった言葉をかけなさい。慈しみの心から、両親に謙虚な翼を低く垂れ、「主よ、私が幼いとき両親が私を育ててくれたように、二人を慈しんでください」と言いなさい。",
+          id: "Dan Tuhanmu telah memerintahkan agar kamu jangan menyembah selain Dia dan hendaklah berbuat baik kepada ibu bapak. Jika salah seorang di antara keduanya atau kedua-duanya sampai berusia lanjut dalam pemeliharaanmu, maka sekali-kali janganlah engkau mengatakan kepada keduanya perkataan “ah” dan janganlah engkau membentak keduanya, dan ucapkanlah kepada keduanya perkataan yang baik. Dan rendahkanlah dirimu terhadap keduanya dengan penuh kasih sayang dan ucapkanlah, “Wahai Tuhanku! Sayangilah keduanya sebagaimana mereka berdua telah mendidik aku pada waktu kecil.”",
+          ar: "",
+        },
+        ref: { en: "Qur'an, Al-Isra' 17:23–24", ja: "クルアーン 夜の旅章 17:23〜24", id: "QS Al-Isra' 17:23–24", ar: "سورة الإسراء ٢٣–٢٤" },
+        link: "https://quran.com/17/23-24",
+      },
+      {
+        kind: "quran",
+        ar: "وَوَصَّيۡنَا ٱلۡإِنسَٰنَ بِوَٰلِدَيۡهِ حَمَلَتۡهُ أُمُّهُۥ وَهۡنًا عَلَىٰ وَهۡنٖ وَفِصَٰلُهُۥ فِي عَامَيۡنِ أَنِ ٱشۡكُرۡ لِي وَلِوَٰلِدَيۡكَ إِلَيَّ ٱلۡمَصِيرُ",
+        meaning: {
+          en: "And We have enjoined upon man [care] for his parents. His mother carried him, [increasing her] in weakness upon weakness, and his weaning is in two years. Be grateful to Me and to your parents; to Me is the [final] destination.",
+          ja: "（意味）われは人間に、両親を大切にするよう命じた。母親は弱さの上に弱さを重ねながらかれを身ごもり、二年で乳離れさせた。「われと、あなたの両親に感謝しなさい。帰り着く所はわれのもとである。」",
+          id: "Dan Kami perintahkan kepada manusia (agar berbuat baik) kepada kedua orang tuanya. Ibunya telah mengandungnya dalam keadaan lemah yang bertambah-tambah, dan menyapihnya dalam usia dua tahun. Bersyukurlah kepada-Ku dan kepada kedua orang tuamu. Hanya kepada Aku kembalimu.",
+          ar: "",
+        },
+        ref: { en: "Qur'an, Luqman 31:14", ja: "クルアーン ルクマーン章 31:14", id: "QS Luqman 31:14", ar: "سورة لقمان ١٤" },
+        link: "https://quran.com/31/14",
+      },
+      {
+        kind: "hadith",
+        ar: "سَأَلْتُ النَّبِيَّ ﷺ: أَىُّ الْعَمَلِ أَحَبُّ إِلَى اللَّهِ؟ قَالَ: «الصَّلاَةُ عَلَى وَقْتِهَا». قَالَ: ثُمَّ أَىٌّ؟ قَالَ: «ثُمَّ بِرُّ الْوَالِدَيْنِ». قَالَ: ثُمَّ أَىٌّ؟ قَالَ: «الْجِهَادُ فِي سَبِيلِ اللَّهِ»",
+        meaning: {
+          en: "Ibn Mas'ud asked the Prophet ﷺ which deed Allah loves most. He said: “Prayer at its proper time.” He asked: “Then what?” He said: “Then kindness to parents.” He asked: “Then what?” He said: “Striving in the cause of Allah.”",
+          ja: "イブン・マスウードが預言者ﷺに、アッラーが最も愛される行いは何かと尋ねると、「時間通りの礼拝」と答えました。「その次は」と聞くと「両親への孝行」、「その次は」と聞くと「アッラーの道のために努めること」と答えました。",
+          id: "Ibnu Mas'ud bertanya kepada Nabi ﷺ amal apa yang paling dicintai Allah. Beliau menjawab: “Salat pada waktunya.” Ia bertanya: “Kemudian apa?” Beliau menjawab: “Kemudian berbakti kepada kedua orang tua.” Ia bertanya: “Kemudian apa?” Beliau menjawab: “Berjuang di jalan Allah.”",
+          ar: "",
+        },
+        ref: { en: "Sahih al-Bukhari 5970", ja: "サヒーフ・ブハーリー 5970", id: "Shahih al-Bukhari 5970", ar: "صحيح البخاري ٥٩٧٠" },
+        link: "https://sunnah.com/bukhari:5970",
+      },
+      {
+        kind: "hadith",
+        ar: "رَغِمَ أَنْفُ، ثُمَّ رَغِمَ أَنْفُ، ثُمَّ رَغِمَ أَنْفُ. قِيلَ: مَنْ يَا رَسُولَ اللَّهِ؟ قَالَ: «مَنْ أَدْرَكَ أَبَوَيْهِ عِنْدَ الْكِبَرِ أَحَدَهُمَا أَوْ كِلَيْهِمَا فَلَمْ يَدْخُلِ الْجَنَّةَ»",
+        meaning: {
+          en: "The Prophet ﷺ said: “May he be humbled, may he be humbled, may he be humbled!” It was asked: “Who, O Messenger of Allah?” He said: “The one who sees his parents, one or both of them, in their old age, and yet does not enter Paradise (by serving them).”",
+          ja: "預言者ﷺは三度「その者は卑しめられよ」と言いました。「アッラーの使徒よ、誰のことですか」と尋ねられると、「年老いた両親の一方または両方と共にいながら、（両親に尽くすことで）天国に入れなかった者だ」と答えました。",
+          id: "Nabi ﷺ bersabda: “Celakalah, celakalah, celakalah!” Ditanyakan: “Siapa, wahai Rasulullah?” Beliau menjawab: “Orang yang mendapati kedua orang tuanya, salah satu atau keduanya, di usia tua, namun ia tidak masuk surga (karena tidak berbakti kepada mereka).”",
+          ar: "",
+        },
+        ref: { en: "Sahih Muslim 2551", ja: "サヒーフ・ムスリム 2551", id: "Shahih Muslim 2551", ar: "صحيح مسلم ٢٥٥١" },
+        link: "https://sunnah.com/muslim:2551a",
+      },
+    ],
+  },
+  {
+    slug: "elderly",
+    icon: "elderly",
+    title: { en: "Elderly people in Islam", ja: "イスラームにおける高齢者", id: "Lansia dalam Islam", ar: "كبار السن في الإسلام" },
+    summary: {
+      en: "Respect, patience and care for the elderly are part of a Muslim's character.",
+      ja: "高齢者を敬い、忍耐強く接し、大切にすることは、ムスリムの人柄の一部です。",
+      id: "Menghormati, bersabar, dan merawat lansia adalah bagian dari akhlak seorang Muslim.",
+      ar: "توقير الكبير والصبر عليه والعناية به من أخلاق المسلم.",
+    },
+    points: [
+      {
+        en: "Islam teaches the young to respect the old: the young greet the old first, and we listen to them and give them the first place.",
+        ja: "イスラームは、若い人が年長者を敬うことを教えています。若い人から先にあいさつし、年長者の話に耳を傾け、先を譲ります。",
+        id: "Islam mengajarkan yang muda menghormati yang tua: yang muda memberi salam lebih dulu, mendengarkan mereka, dan mendahulukan mereka.",
+        ar: "يعلّم الإسلام الصغير أن يوقّر الكبير: يبدؤه بالسلام، ويستمع إليه، ويقدّمه.",
+      },
+      {
+        en: "The Qur'an speaks of old age with special care: when parents grow old, our gentleness towards them must grow too.",
+        ja: "クルアーンは老年期について特に気遣いをもって述べています。両親が年老いたら、私たちのやさしさも深めなければなりません。",
+        id: "Al-Qur'an menyebut usia lanjut dengan perhatian khusus: ketika orang tua menua, kelembutan kita kepada mereka harus bertambah.",
+        ar: "ذكر القرآن الكِبَر بعناية خاصة؛ فإذا كبر الوالدان وجب أن يزداد لينُنا معهما.",
+      },
+      {
+        en: "Caring for an elderly parent is a great door to Paradise, not a burden to be ashamed of.",
+        ja: "年老いた親の世話をすることは、天国への大きな扉であり、恥ずかしい重荷ではありません。",
+        id: "Merawat orang tua yang lanjut usia adalah pintu besar menuju surga, bukan beban yang memalukan.",
+        ar: "رعاية الوالد المسنّ باب عظيم إلى الجنة، لا عبء يُستحيا منه.",
+      },
+      {
+        en: "In Japan, many neighbours are elderly. Greeting them, helping with heavy bags, and checking on those who live alone is part of our faith.",
+        ja: "日本では近所に高齢の方が多くいます。あいさつをする、重い荷物を運ぶのを手伝う、一人暮らしの方を気にかけることも、私たちの信仰の一部です。",
+        id: "Di Jepang banyak tetangga yang lansia. Menyapa mereka, membantu membawa barang berat, dan menengok yang tinggal sendirian adalah bagian dari iman kita.",
+        ar: "في اليابان كثير من الجيران من كبار السن؛ فإلقاء السلام عليهم، ومساعدتهم في حمل الأثقال، وتفقّد من يعيش وحده منهم، من ديننا.",
+      },
+    ],
+    evidence: [
+      {
+        kind: "hadith",
+        ar: "يُسَلِّمُ الصَّغِيرُ عَلَى الْكَبِيرِ، وَالْمَارُّ عَلَى الْقَاعِدِ، وَالْقَلِيلُ عَلَى الْكَثِيرِ",
+        meaning: {
+          en: "The Prophet ﷺ said: “The young should greet the old, the one passing by should greet the one sitting, and the small group should greet the large group.”",
+          ja: "預言者ﷺは言いました。「若い者は年長者に、通りかかる者は座っている者に、少人数は大人数に、あいさつ（サラーム）をしなさい。」",
+          id: "Nabi ﷺ bersabda: “Yang muda memberi salam kepada yang tua, yang lewat kepada yang duduk, dan yang sedikit kepada yang banyak.”",
+          ar: "",
+        },
+        ref: { en: "Sahih al-Bukhari 6231", ja: "サヒーフ・ブハーリー 6231", id: "Shahih al-Bukhari 6231", ar: "صحيح البخاري ٦٢٣١" },
+        link: "https://sunnah.com/bukhari:6231",
+      },
+      {
+        kind: "quran",
+        ar: "وَقَضَىٰ رَبُّكَ أَلَّا تَعۡبُدُوٓاْ إِلَّآ إِيَّاهُ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنًاۚ إِمَّا يَبۡلُغَنَّ عِندَكَ ٱلۡكِبَرَ أَحَدُهُمَآ أَوۡ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفّٖ وَلَا تَنۡهَرۡهُمَا وَقُل لَّهُمَا قَوۡلٗا كَرِيمٗا",
+        meaning: {
+          en: "And your Lord has decreed that you worship not except Him, and to parents, good treatment. Whether one or both of them reach old age [while] with you, say not to them [so much as], “uff,” and do not repel them but speak to them a noble word.",
+          ja: "（意味）あなたの主は、かれ以外の何ものも崇拝してはならないこと、そして両親に孝行することを定められた。両親のどちらか、または二人ともが、あなたのもとで老年に達しても、「ちぇっ」とも言ってはならず、きつく当たってはならない。敬意のこもった言葉をかけなさい。",
+          id: "Dan Tuhanmu telah memerintahkan agar kamu jangan menyembah selain Dia dan hendaklah berbuat baik kepada ibu bapak. Jika salah seorang di antara keduanya atau kedua-duanya sampai berusia lanjut dalam pemeliharaanmu, maka sekali-kali janganlah engkau mengatakan kepada keduanya perkataan “ah” dan janganlah engkau membentak keduanya, dan ucapkanlah kepada keduanya perkataan yang baik.",
+          ar: "",
+        },
+        ref: { en: "Qur'an, Al-Isra' 17:23", ja: "クルアーン 夜の旅章 17:23", id: "QS Al-Isra' 17:23", ar: "سورة الإسراء ٢٣" },
+        link: "https://quran.com/17/23",
+      },
+      {
+        kind: "hadith",
+        ar: "رَغِمَ أَنْفُ، ثُمَّ رَغِمَ أَنْفُ، ثُمَّ رَغِمَ أَنْفُ. قِيلَ: مَنْ يَا رَسُولَ اللَّهِ؟ قَالَ: «مَنْ أَدْرَكَ أَبَوَيْهِ عِنْدَ الْكِبَرِ أَحَدَهُمَا أَوْ كِلَيْهِمَا فَلَمْ يَدْخُلِ الْجَنَّةَ»",
+        meaning: {
+          en: "The Prophet ﷺ said: “May he be humbled, may he be humbled, may he be humbled!” It was asked: “Who, O Messenger of Allah?” He said: “The one who sees his parents, one or both of them, in their old age, and yet does not enter Paradise (by serving them).”",
+          ja: "預言者ﷺは三度「その者は卑しめられよ」と言いました。「アッラーの使徒よ、誰のことですか」と尋ねられると、「年老いた両親の一方または両方と共にいながら、（両親に尽くすことで）天国に入れなかった者だ」と答えました。",
+          id: "Nabi ﷺ bersabda: “Celakalah, celakalah, celakalah!” Ditanyakan: “Siapa, wahai Rasulullah?” Beliau menjawab: “Orang yang mendapati kedua orang tuanya, salah satu atau keduanya, di usia tua, namun ia tidak masuk surga (karena tidak berbakti kepada mereka).”",
+          ar: "",
+        },
+        ref: { en: "Sahih Muslim 2551", ja: "サヒーフ・ムスリム 2551", id: "Shahih Muslim 2551", ar: "صحيح مسلم ٢٥٥١" },
+        link: "https://sunnah.com/muslim:2551a",
       },
     ],
   },

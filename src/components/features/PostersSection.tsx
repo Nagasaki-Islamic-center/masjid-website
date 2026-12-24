@@ -6,6 +6,7 @@ import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
  * Islamic reminder posters (Arabic, English, Indonesian, Japanese).
  * To add a poster, drop a PNG/JPG into src/assets/posters/ named
  * YYYY-MM-DD-short-title.png. Newest first; the latest 6 are shown.
+ * A poster dated in the future stays hidden until that day (Japan time).
  */
 const files = import.meta.glob("@/assets/posters/*.{png,jpg,jpeg,webp}", {
   eager: true,
@@ -22,14 +23,18 @@ const posters = Object.entries(files)
       .replace(/-/g, " ");
     return { src, date, title, name };
   })
-  .sort((a, b) => b.name.localeCompare(a.name))
-  .slice(0, 6);
+  .sort((a, b) => b.name.localeCompare(a.name));
+
+const todayInJapan = () =>
+  new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tokyo" }).format(new Date());
 
 const PostersSection = () => {
   const { tr } = useLanguage();
   const [open, setOpen] = useState<string | null>(null);
-  if (posters.length === 0) return null;
-  const current = posters.find((p) => p.src === open);
+  const today = todayInJapan();
+  const shown = posters.filter((p) => p.date <= today).slice(0, 6);
+  if (shown.length === 0) return null;
+  const current = shown.find((p) => p.src === open);
 
   return (
     <section className="py-20 px-4 bg-background">
@@ -41,7 +46,7 @@ const PostersSection = () => {
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {posters.map((p) => (
+          {shown.map((p) => (
             <button
               key={p.name}
               type="button"

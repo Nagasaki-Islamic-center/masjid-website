@@ -382,7 +382,7 @@ const Index = () => {
                           <Users className="h-6 w-6 text-primary animate-pulse-slow" />
                         </div>
                         <div className="text-2xl font-bold text-primary">
-                          300+
+                          500+
                         </div>
                         <div className="text-sm text-muted-foreground">
                           {tr("Active Members")}

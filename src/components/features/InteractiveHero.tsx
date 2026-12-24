@@ -122,7 +122,7 @@ const InteractiveHero = () => {
               </Card>
               <Card className="bg-white/10 backdrop-blur-sm border-white/20 hover-lift">
                 <div className="p-4 text-center">
-                  <div className="text-2xl font-bold text-white">300+</div>
+                  <div className="text-2xl font-bold text-white">500+</div>
                   <div className="text-sm text-white/80">{tx({ en: "Community Members", ja: "コミュニティのメンバー", id: "Anggota Komunitas", ar: "عضو في الجالية" })}</div>
                 </div>
               </Card>

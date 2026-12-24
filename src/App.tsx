@@ -6,11 +6,15 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { ThemeProvider } from "@/components/providers/ThemeProvider";
 import Navbar from "@/components/layout/Navbar";
 import ScrollToTopForNav from "@/components/layout/ScrollToTopForNav";
+import PageTitle from "@/components/layout/PageTitle";
 import Footer from "@/components/layout/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
 import React from "react";
 import { LanguageProvider } from "@/i18n/LanguageProvider";
 import LearnAboutIslam from "./pages/LearnAboutIslam";
+import IslamAndPeace from "./pages/IslamAndPeace";
+import Visit from "./pages/Visit";
+import Khutba from "./pages/Khutba";
 import "./Scrollbar.css";
 
 // Pages
@@ -42,6 +46,7 @@ const App = () => (
         <BrowserRouter>
           <div className="min-h-screen flex flex-col">
             <ScrollToTopForNav />
+            <PageTitle />
             <Navbar />
             <main className="flex-1">
               <Routes>
@@ -55,6 +60,9 @@ const App = () => (
                 <Route path="/resources" element={<Resources />} />
                 <Route path="/contact" element={<Contact />} />
                 <Route path="/learn-about-islam" element={<LearnAboutIslam />} />
+                <Route path="/islam-and-peace" element={<IslamAndPeace />} />
+                <Route path="/visit" element={<Visit />} />
+                <Route path="/khutba" element={<Khutba />} />
                 <Route path="*" element={<NotFound />} />
               </Routes>
             </main>

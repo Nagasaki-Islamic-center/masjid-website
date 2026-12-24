@@ -1,3 +1,4 @@
+import { useLanguage } from "@/i18n/LanguageProvider";
 import {
   ArrowRight,
   Clock,
@@ -31,8 +32,10 @@ import WelcomeSection from "@/components/features/WelcomeSection";
 import FreeQuranSection from "@/components/features/FreeQuranSection";
 import QASection from "@/components/features/QASection";
 import LearnTeaser from "@/components/features/LearnTeaser";
+import PeaceBanner from "@/components/features/PeaceBanner";
 
 const Index = () => {
+  const { tr, tx } = useLanguage();
   const galleryImages = [
     "https://github.com/Mazen-mo-10/imgs/blob/main/img1.jpg?raw=true",
     "https://github.com/Mazen-mo-10/imgs/blob/main/img2.jpg?raw=true",
@@ -59,6 +62,9 @@ const Index = () => {
 
       {/* Free Japanese Qur'an */}
       <FreeQuranSection />
+
+      {/* Islam & Peace / Nagasaki, City of Peace */}
+      <PeaceBanner />
 
       {/* Enhanced Community Showcase Section */}
       <Reveal>
@@ -89,7 +95,7 @@ const Index = () => {
                       >
                         <Link to="/about" className="inline-flex items-center">
                           <Play className="mr-2 h-5 w-5" />
-                          Watch Video
+                          {tr("Watch Video")}
                         </Link>
                       </Button>
                     </div>
@@ -98,7 +104,7 @@ const Index = () => {
                     <div className="absolute bottom-6 left-6 bg-white/95 backdrop-blur-sm rounded-lg px-4 py-2 shadow-lg animate-bounce-gentle">
                       <p className="text-sm font-medium text-primary flex items-center">
                         <Sparkles className="h-4 w-4 mr-2 text-secondary" />
-                        Sacred Prayer Space
+                        {tr("Sacred Prayer Space")}
                       </p>
                     </div>
                   </div>
@@ -126,22 +132,19 @@ const Index = () => {
                     <div className="inline-flex items-center space-x-2 bg-primary/10 rounded-full px-4 py-2">
                       <Star className="h-4 w-4 text-primary" />
                       <span className="text-primary text-sm font-medium">
-                        Our Sacred Community
+                        {tr("Our Sacred Community")}
                       </span>
                     </div>
 
                     <h2 className="text-5xl font-bold text-foreground leading-tight">
-                      Where Faith
+                      {tr("Where Faith")}
                       <span className="block text-primary">
-                        Meets Community
+                        {tr("Meets Community")}
                       </span>
                     </h2>
 
                     <p className="text-xl text-muted-foreground leading-relaxed">
-                      Experience the tranquility and spiritual atmosphere where
-                      Muslims from around the world come together in Nagasaki.
-                      Our mosque serves as a bridge between cultures, fostering
-                      understanding and spiritual growth.
+                      {tr("Experience the tranquility and spiritual atmosphere where Muslims from around the world come together in Nagasaki. Our mosque serves as a bridge between cultures, fostering understanding and spiritual growth.")}
                     </p>
                   </div>
 
@@ -156,7 +159,7 @@ const Index = () => {
                           300+
                         </div>
                         <div className="text-sm text-muted-foreground">
-                          Active Members
+                          {tr("Active Members")}
                         </div>
                       </CardContent>
                     </Card>
@@ -170,7 +173,7 @@ const Index = () => {
                           60+
                         </div>
                         <div className="text-sm text-muted-foreground">
-                          Nationalities
+                          {tr("Nationalities")}
                         </div>
                       </CardContent>
                     </Card>
@@ -184,7 +187,7 @@ const Index = () => {
                       className="bg-primary hover:bg-primary-light transition-smooth hover-lift group"
                     >
                       <Link to="/about" className="inline-flex items-center">
-                        Discover Our Story
+                        {tr("Discover Our Story")}
                         <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
                       </Link>
                     </Button>
@@ -195,9 +198,9 @@ const Index = () => {
                       variant="outline"
                       className="hover-lift border-primary/20 text-primary hover:bg-primary hover:text-primary-foreground group"
                     >
-                      <Link to="/contact" className="inline-flex items-center">
+                      <Link to="/visit" className="inline-flex items-center">
                         <MapPin className="mr-2 h-5 w-5 group-hover:bounce transition-all" />
-                        Visit Us
+                        {tr("Visit Us")}
                       </Link>
                     </Button>
                   </div>
@@ -256,26 +259,24 @@ const Index = () => {
                     <div className="lg:col-span-5 text-center lg:text-left space-y-6">
                       <div className="inline-flex items-center space-x-2 bg-gradient-to-r from-emerald-100 to-green-100 dark:from-emerald-900/40 dark:to-green-900/40 text-emerald-700 dark:text-emerald-300 rounded-full px-4 py-2 border border-emerald-200/50 dark:border-emerald-700/30 hover-lift transition-all duration-300 hover:scale-105">
                         <Leaf className="h-4 w-4 animate-pulse-slow" />
-                        <span className="text-sm font-bold">Coming Soon</span>
+                        <span className="text-sm font-bold">{tr("Coming Soon")}</span>
                       </div>
 
                       <div className="space-y-4">
                         <h3 className="text-3xl md:text-4xl font-bold text-foreground leading-tight">
                           Nagasaki{" "}
                           <span className="text-transparent bg-gradient-to-r from-emerald-600 to-green-600 bg-clip-text animate-gradient">
-                            Halal Market
+                            {tr("Halal Market")}
                           </span>
                         </h3>
 
                         <p className="text-muted-foreground leading-relaxed text-lg">
-                          We support our brothers and sisters in Nagasaki by
-                          providing halal food that is not part of any boycott.
+                          {tr("We support our brothers and sisters in Nagasaki by providing halal food that is not part of any boycott.")}
                         </p>
 
                         <div className="bg-gradient-to-r from-emerald-500/10 to-green-500/10 rounded-xl p-4 border border-emerald-200/50 dark:border-emerald-700/30">
                           <p className="text-emerald-700 dark:text-emerald-300 font-semibold text-center">
-                            🕋 100% Halal • 100% Ethical • 100%
-                            Community-Focused 🕋
+                            {tr("🕋 100% Halal • 100% Ethical • 100% Community-Focused 🕋")}
                           </p>
                         </div>
                       </div>
@@ -291,10 +292,10 @@ const Index = () => {
                           </div>
                           <div>
                             <p className="font-bold text-foreground">
-                              Support Muslims
+                              {tr("Support Muslims")}
                             </p>
                             <p className="text-xs text-muted-foreground">
-                              Support Boycott
+                              {tr("Support Boycott")}
                             </p>
                           </div>
                         </div>
@@ -305,10 +306,10 @@ const Index = () => {
                           </div>
                           <div>
                             <p className="font-bold text-foreground">
-                              Halal Certified
+                              {tr("Halal Certified")}
                             </p>
                             <p className="text-xs text-muted-foreground">
-                              Fully compliant
+                              {tr("Fully compliant")}
                             </p>
                           </div>
                         </div>
@@ -319,7 +320,7 @@ const Index = () => {
                         <div className="inline-flex items-center space-x-2 bg-gradient-to-r from-amber-500 to-yellow-500 text-white rounded-full px-6 py-3 shadow-lg hover-lift hover:scale-105 hover:shadow-xl transition-all duration-300 group/soon cursor-pointer">
                           <Sparkles className="h-5 w-5 animate-spin-slow group-hover/soon:animate-bounce" />
                           <span className="font-bold text-sm">
-                            LAUNCHING SOON
+                            {tr("LAUNCHING SOON")}
                           </span>
                           <Sparkles
                             className="h-5 w-5 animate-spin-slow group-hover/soon:animate-bounce"
@@ -335,7 +336,7 @@ const Index = () => {
                     <div className="flex flex-wrap items-center justify-center gap-4 text-sm text-muted-foreground">
                       <div className="flex items-center space-x-2">
                         <div className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></div>
-                        <span>Community Market</span>
+                        <span>{tr("Community Market")}</span>
                       </div>
                       <div className="w-1 h-1 bg-emerald-300 rounded-full"></div>
                       <div className="flex items-center space-x-2">
@@ -343,7 +344,7 @@ const Index = () => {
                           className="w-2 h-2 bg-green-500 rounded-full animate-pulse"
                           style={{ animationDelay: "0.3s" }}
                         ></div>
-                        <span>Ethical Products</span>
+                        <span>{tr("Ethical Products")}</span>
                       </div>
                       <div className="w-1 h-1 bg-emerald-300 rounded-full"></div>
                       <div className="flex items-center space-x-2">
@@ -351,7 +352,7 @@ const Index = () => {
                           className="w-2 h-2 bg-amber-500 rounded-full animate-pulse"
                           style={{ animationDelay: "0.6s" }}
                         ></div>
-                        <span>Support Muslims</span>
+                        <span>{tr("Support Muslims")}</span>
                       </div>
                     </div>
                   </div>
@@ -372,19 +373,18 @@ const Index = () => {
             <div className="text-center mb-16 space-y-6 animate-fade-in">
               <div className="inline-flex items-center space-x-2 bg-primary/10 rounded-full px-6 py-3">
                 <Sparkles className="h-5 w-5 text-primary animate-bounce-gentle" />
-                <span className="text-primary font-medium">Community Hub</span>
+                <span className="text-primary font-medium">{tr("Community Hub")}</span>
               </div>
 
               <h2 className="text-5xl md:text-6xl font-bold text-foreground mb-6">
-                Your Gateway to
+                {tr("Your Gateway to")}
                 <span className="block text-shimmer bg-gradient-to-r from-primary via-secondary to-primary bg-clip-text text-transparent animate-gradient">
-                  Islamic Life
+                  {tr("Islamic Life")}
                 </span>
               </h2>
 
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-                Discover a world of Islamic resources, prayer times, community
-                events, and spiritual growth opportunities
+                {tr("Discover a world of Islamic resources, prayer times, community events, and spiritual growth opportunities")}
               </p>
             </div>
 
@@ -400,10 +400,9 @@ const Index = () => {
                       <div className="bg-primary/20 p-4 rounded-xl w-fit group-hover:bg-primary group-hover:text-white transition-all duration-300 mb-4 hover-rotate">
                         <Clock className="h-8 w-8 text-primary group-hover:text-white" />
                       </div>
-                      <CardTitle className="text-xl">Prayer Times</CardTitle>
+                      <CardTitle className="text-xl">{tr("Prayer Times")}</CardTitle>
                       <CardDescription className="text-sm">
-                        Never miss a prayer with accurate timings and
-                        notifications
+                        {tr("Never miss a prayer with accurate timings and notifications")}
                       </CardDescription>
                     </CardHeader>
                     <CardContent>
@@ -415,7 +414,7 @@ const Index = () => {
                           to="/prayer-times"
                           className="inline-flex items-center justify-center"
                         >
-                          View Schedule
+                          {tr("View Schedule")}
                           <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
                         </Link>
                       </Button>
@@ -432,10 +431,10 @@ const Index = () => {
                         <Users className="h-8 w-8 text-secondary group-hover:text-white" />
                       </div>
                       <CardTitle className="text-xl">
-                        Community Events
+                        {tr("Community Events")}
                       </CardTitle>
                       <CardDescription className="text-sm">
-                        Join cultural celebrations and educational gatherings
+                        {tr("Join cultural celebrations and educational gatherings")}
                       </CardDescription>
                     </CardHeader>
                     <CardContent>
@@ -444,7 +443,7 @@ const Index = () => {
                           to="/events"
                           className="inline-flex items-center justify-center"
                         >
-                          Upcoming Events
+                          {tr("Upcoming Events")}
                           <Calendar className="ml-2 h-4 w-4 group-hover:bounce transition-all" />
                         </Link>
                       </Button>
@@ -460,9 +459,9 @@ const Index = () => {
                       <div className="bg-accent/20 p-4 rounded-xl w-fit group-hover:bg-accent group-hover:text-white transition-all duration-300 mb-4 hover-rotate">
                         <BookOpen className="h-8 w-8 text-accent group-hover:text-white" />
                       </div>
-                      <CardTitle className="text-xl">soon</CardTitle>
+                      <CardTitle className="text-xl">{tr("Islamic Resources")}</CardTitle>
                       <CardDescription className="text-sm">
-                        Access Quran, Hadith, apps, and educational materials
+                        {tr("Access Quran, Hadith, apps, and educational materials")}
                       </CardDescription>
                     </CardHeader>
                     <CardContent>
@@ -475,7 +474,7 @@ const Index = () => {
                           to="/resources"
                           className="inline-flex items-center justify-center"
                         >
-                          Explore Resources
+                          {tr("Explore Resources")}
                           <BookOpen className="ml-2 h-4 w-4 group-hover:scale-110 transition-transform" />
                         </Link>
                       </Button>
@@ -491,9 +490,9 @@ const Index = () => {
                       <div className="bg-gradient-islamic p-4 rounded-xl w-fit text-white transition-all duration-300 mb-4 hover-rotate">
                         <Play className="h-8 w-8" />
                       </div>
-                      <CardTitle className="text-xl">Photo Gallery</CardTitle>
+                      <CardTitle className="text-xl">{tr("Photo Gallery")}</CardTitle>
                       <CardDescription className="text-sm">
-                        Explore beautiful moments from our mosque community
+                        {tr("Explore beautiful moments from our mosque community")}
                       </CardDescription>
                     </CardHeader>
                     <CardContent>
@@ -502,7 +501,7 @@ const Index = () => {
                           to="/gallery"
                           className="inline-flex items-center justify-center"
                         >
-                          View Gallery
+                          {tr("View Gallery")}
                           <Sparkles className="ml-2 h-4 w-4 group-hover:rotate-12 transition-transform" />
                         </Link>
                       </Button>
@@ -520,7 +519,7 @@ const Index = () => {
                     <CardHeader>
                       <CardTitle className="flex items-center space-x-3">
                         <Heart className="h-6 w-6 text-secondary animate-pulse-slow" />
-                        <span>Community Highlights</span>
+                        <span>{tr("Community Highlights")}</span>
                       </CardTitle>
                     </CardHeader>
                     <CardContent>
@@ -531,9 +530,9 @@ const Index = () => {
                               <Users className="h-5 w-5 text-primary" />
                             </div>
                             <div>
-                              <p className="font-medium">Weekly Gatherings</p>
+                              <p className="font-medium">{tr("Weekly Gatherings")}</p>
                               <p className="text-sm text-muted-foreground">
-                                Every Friday after Jummah
+                                {tr("Every Friday after Jummah")}
                               </p>
                             </div>
                           </div>
@@ -546,10 +545,9 @@ const Index = () => {
                               <Star className="h-5 w-5 text-accent" />
                             </div>
                             <div>
-                              <p className="font-medium">Youth Programs</p>
+                              <p className="font-medium">{tr("Youth Programs")}</p>
                               <p className="text-sm text-muted-foreground">
-                                Saturdays 16:00 – 17:30 (please contact us
-                                first)
+                                {tr("Saturdays 16:00 – 17:30 (please contact us first)")}
                               </p>
                             </div>
                           </div>
@@ -559,9 +557,9 @@ const Index = () => {
                               <Heart className="h-5 w-5 text-primary" />
                             </div>
                             <div>
-                              <p className="font-medium">Community Service</p>
+                              <p className="font-medium">{tr("Community Service")}</p>
                               <p className="text-sm text-muted-foreground">
-                                Monthly initiatives
+                                {tr("Monthly initiatives")}
                               </p>
                             </div>
                           </div>
@@ -609,33 +607,31 @@ const Index = () => {
                 <div className="inline-flex items-center space-x-2 bg-white/20 backdrop-blur-sm rounded-full px-6 py-3">
                   <MapPin className="h-5 w-5 text-secondary" />
                   <span className="text-secondary font-medium">
-                    Visit Our Mosque
+                    {tr("Visit Our Mosque")}
                   </span>
                 </div>
 
                 <h2 className="text-5xl md:text-6xl font-bold leading-tight">
-                  Join Our Sacred
+                  {tr("Join Our Sacred")}
                   <span className="block text-secondary animate-text-glow">
-                    Community
+                    {tr("Community")}
                   </span>
                 </h2>
 
                 <p className="text-xl text-white/90 max-w-2xl mx-auto leading-relaxed">
-                  Experience the warmth of Islamic brotherhood and sisterhood in
-                  the heart of Nagasaki. All are welcome to pray, learn, and
-                  grow together.
+                  {tr("Experience the warmth of Islamic brotherhood and sisterhood in the heart of Nagasaki. All are welcome to pray, learn, and grow together.")}
                 </p>
               </div>
 
               <div className="flex items-center justify-center space-x-4 text-white/80 animate-slide-up">
                 <div className="flex items-center space-x-2">
                   <MapPin className="h-5 w-5 text-secondary animate-bounce-gentle" />
-                  <span className="font-medium">Nagasaki City, Japan</span>
+                  <span className="font-medium">{tr("Nagasaki City, Japan")}</span>
                 </div>
                 <div className="w-2 h-2 bg-white/50 rounded-full" />
                 <div className="flex items-center space-x-2">
                   <Clock className="h-5 w-5 text-secondary animate-pulse-slow" />
-                  <span className="font-medium">Open Daily for Prayers</span>
+                  <span className="font-medium">{tr("Open Daily for Prayers")}</span>
                 </div>
               </div>
 
@@ -645,10 +641,8 @@ const Index = () => {
                   size="lg"
                   className="bg-secondary hover:bg-secondary-light text-secondary-foreground font-semibold transition-smooth shadow-gold hover-lift group"
                 >
-                  <Link to="/contact" className="inline-flex items-center">
-                    {" "}
-                    {/* Updated to /contact */}
-                    Get Directions & Contact
+                  <Link to="/visit" className="inline-flex items-center">
+                    {tx({ en: "Plan your visit", ja: "見学案内を見る", id: "Rencanakan kunjungan" })}
                     <MapPin className="ml-2 h-5 w-5 group-hover:bounce transition-all" />
                   </Link>
                 </Button>
@@ -661,7 +655,7 @@ const Index = () => {
                 >
                   <Link to="/about" className="inline-flex items-center">
                     <Heart className="mr-2 h-5 w-5 group-hover:scale-110 transition-transform" />
-                    Our Story & Mission
+                    {tr("Our Story & Mission")}
                   </Link>
                 </Button>
               </div>
@@ -672,18 +666,16 @@ const Index = () => {
                   <div className="flex items-center justify-center space-x-3 mb-4">
                     <Sparkles className="h-6 w-6 text-secondary animate-bounce-gentle" />
                     <span className="text-secondary font-medium text-lg">
-                      Special Welcome
+                      {tr("Special Welcome")}
                     </span>
                     <Sparkles className="h-6 w-6 text-secondary animate-bounce-gentle" />
                   </div>
                   <p className="text-white/90 leading-relaxed">
-                    The Nagasaki Islamic Center took part in this cultural event
-                    to represent the Muslim community, share Islamic traditions,
-                    and promote mutual understanding. Visitors learned about
-                    Islamic beliefs, enjoyed traditional food, and experienced
-                    the beauty of cultural diversity through peaceful dialogue
-                    and hospitality. The event will be held on Monday, December
-                    14, from 11:00 AM to 4:00 PM.
+                    {tx({
+                      en: "Muslims and non-Muslims, students, families and school groups: you are all welcome at the masjid. Come and pray with us, ask your questions, or simply see a mosque for the first time.",
+                      ja: "ムスリムの方もそうでない方も、学生、ご家族、学校のグループも、どなたでもモスクへようこそ。一緒に礼拝したり、質問したり、初めてのモスク見学を楽しんだりしてください。",
+                      id: "Muslim maupun non-Muslim, pelajar, keluarga, dan rombongan sekolah: semuanya disambut di masjid. Datanglah untuk salat bersama kami, bertanya, atau sekadar melihat masjid untuk pertama kalinya.",
+                    })}
                   </p>
                 </div>
               </Reveal>

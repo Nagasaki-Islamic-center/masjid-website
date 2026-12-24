@@ -1,3 +1,4 @@
+import { useLanguage } from "@/i18n/LanguageProvider";
 /**
  * Gallery Page Component
  * Photo gallery of mosque events, architecture, and community
@@ -11,6 +12,7 @@ import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 
 const Gallery = () => {
+  const { tr } = useLanguage();
   const [viewMode, setViewMode] = useState<"grid" | "list">("grid");
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
   const [searchTerm, setSearchTerm] = useState("");
@@ -39,10 +41,10 @@ const Gallery = () => {
       <section className="bg-gradient-hero text-white py-20 px-4 pattern-islamic">
         <div className="container mx-auto text-center space-y-6 relative z-10">
           <h1 className="text-5xl md:text-6xl font-bold animate-fade-in">
-            Photo Gallery
+            {tr("Photo Gallery")}
           </h1>
           <p className="text-xl text-white/90 max-w-3xl mx-auto animate-slide-up">
-            Capturing moments of faith, community, and spiritual growth
+            {tr("Capturing moments of faith, community, and spiritual growth")}
           </p>
         </div>
       </section>
@@ -54,7 +56,7 @@ const Gallery = () => {
             <div className="relative w-full md:w-auto">
               <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-muted-foreground" />
               <Input
-                placeholder="Search photos..."
+                placeholder={tr("Search photos...")}
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
                 className="pl-10 w-full md:w-80"
@@ -104,7 +106,7 @@ const Gallery = () => {
           {/* Results Info */}
           <div className="mb-8 text-center">
             <p className="text-muted-foreground">
-              Showing {filteredImages.length} of {galleryImages.length} photos
+              Showing {tr(filteredImages.length)} of {tr(galleryImages.length)} photos
               {selectedCategory !== "all" && ` in "${selectedCategory}"`}
             </p>
           </div>
@@ -141,25 +143,25 @@ const Gallery = () => {
                           >
                             <path d="M23.498 6.186a2.979 2.979 0 0 0-2.1-2.11C19.505 3.5 12 3.5 12 3.5s-7.505 0-9.398.576a2.979 2.979 0 0 0-2.1 2.11C0 8.095 0 12 0 12s0 3.905.502 5.814a2.979 2.979 0 0 0 2.1 2.11C4.495 20.5 12 20.5 12 20.5s7.505 0 9.398-.576a2.979 2.979 0 0 0 2.1-2.11C24 15.905 24 12 24 12s0-3.905-.502-5.814ZM9.75 15.02V8.98L15.5 12l-5.75 3.02Z" />
                           </svg>
-                          <span>Watch</span>
+                          <span>{tr("Watch")}</span>
                         </a>
                       </div>
                     )}
 
                     <div className="absolute bottom-2 right-2">
                       <Badge variant="secondary" className="text-xs">
-                        {item.category}
+                        {tr(item.category)}
                       </Badge>
                     </div>
                   </div>
 
                   <CardContent className="p-4">
-                    <h3 className="font-semibold text-lg mb-2">{item.title}</h3>
+                    <h3 className="font-semibold text-lg mb-2">{tr(item.title)}</h3>
                     <p className="text-sm text-muted-foreground">
-                      {item.description}
+                      {tr(item.description)}
                     </p>
                     <p className="text-xs text-muted-foreground mt-2">
-                      {item.date}
+                      {tr(item.date)}
                     </p>
                   </CardContent>
                 </Card>
@@ -186,15 +188,15 @@ const Gallery = () => {
                       <div className="flex-1 space-y-2">
                         <div className="flex items-center justify-between">
                           <h3 className="font-semibold text-xl">
-                            {image.title}
+                            {tr(image.title)}
                           </h3>
-                          <Badge variant="outline">{image.category}</Badge>
+                          <Badge variant="outline">{tr(image.category)}</Badge>
                         </div>
                         <p className="text-muted-foreground">
-                          {image.description}
+                          {tr(image.description)}
                         </p>
                         <p className="text-sm text-muted-foreground">
-                          {image.date}
+                          {tr(image.date)}
                         </p>
                       </div>
                     </div>
@@ -209,10 +211,10 @@ const Gallery = () => {
             <div className="text-center py-16">
               <Camera className="h-16 w-16 text-muted-foreground mx-auto mb-4" />
               <h3 className="text-xl font-semibold text-foreground mb-2">
-                No photos found
+                {tr("No photos found")}
               </h3>
               <p className="text-muted-foreground">
-                Try adjusting your search or filter criteria
+                {tr("Try adjusting your search or filter criteria")}
               </p>
             </div>
           )}
@@ -223,10 +225,9 @@ const Gallery = () => {
           <Card className="bg-gradient-islamic text-white">
             <CardContent className="p-8 space-y-4">
               <Camera className="h-12 w-12 mx-auto text-secondary" />
-              <h3 className="text-2xl font-bold">Share Your Memories</h3>
+              <h3 className="text-2xl font-bold">{tr("Share Your Memories")}</h3>
               <p className="text-white/90">
-                Have photos from mosque events or community gatherings? We'd
-                love to feature them in our gallery!
+                {tr("Have photos from mosque events or community gatherings? We'd love to feature them in our gallery!")}
               </p>
             </CardContent>
           </Card>
@@ -252,7 +253,7 @@ const galleryImages = [
     title:
       "Visit of the Kuwaiti Humanitarian Association Delegation to Nagasaki Central Mosque – Japan",
     description:
-      "A delegation from the Kuwaiti Association for Humanitarian Work visited the Nagasaki Central Mosque in Japan to strengthen cultural and humanitarian ties and explore joint initiatives. :contentReference[oaicite:2]{index=2}",
+      "A delegation from the Kuwaiti Association for Humanitarian Work visited the Nagasaki Central Mosque in Japan to strengthen cultural and humanitarian ties and explore joint initiatives.",
     category: "videos",
     date: "2024",
     videoUrl: "https://youtu.be/K047EPySyMA",

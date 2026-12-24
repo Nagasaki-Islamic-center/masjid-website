@@ -1,3 +1,4 @@
+import { useLanguage } from "@/i18n/LanguageProvider";
 import { useState } from "react";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 
@@ -25,6 +26,7 @@ const posters = Object.entries(files)
   .slice(0, 6);
 
 const PostersSection = () => {
+  const { tr } = useLanguage();
   const [open, setOpen] = useState<string | null>(null);
   if (posters.length === 0) return null;
   const current = posters.find((p) => p.src === open);
@@ -33,10 +35,9 @@ const PostersSection = () => {
     <section className="py-20 px-4 bg-background">
       <div className="container mx-auto max-w-6xl">
         <div className="text-center mb-10 space-y-3">
-          <h2 className="text-4xl font-bold text-foreground">Reminders</h2>
+          <h2 className="text-4xl font-bold text-foreground">{tr("Reminders")}</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Short reminders from the Qur'an and the authentic Sunnah, in Arabic,
-            English, Indonesian and Japanese.
+            {tr("Short reminders from the Qur'an and the authentic Sunnah, in Arabic, English, Indonesian and Japanese.")}
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -55,7 +56,7 @@ const PostersSection = () => {
                 className="w-full aspect-square object-cover"
               />
               <div className="p-3 text-sm text-muted-foreground capitalize">
-                {p.title} · {p.date}
+                {tr(p.title)} · {tr(p.date)}
               </div>
             </button>
           ))}

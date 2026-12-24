@@ -1,3 +1,4 @@
+import { useLanguage } from "@/i18n/LanguageProvider";
 import {
   Play,
   Heart,
@@ -34,6 +35,7 @@ import { getIslamicInfo } from "@/utils/hijriDate";
 type IslamicInfo = Awaited<ReturnType<typeof getIslamicInfo>>;
 
 const About = () => {
+  const { tr } = useLanguage();
   const [islamicInfo, setIslamicInfo] = useState<IslamicInfo | null>(null);
 
   useEffect(() => {
@@ -50,11 +52,10 @@ const About = () => {
       <section className="bg-gradient-islamic text-white py-20 px-4 pattern-islamic">
         <div className="container mx-auto text-center space-y-6 relative z-10">
           <h1 className="text-5xl md:text-6xl font-bold animate-fade-in">
-            About Our Mosque
+            {tr("About Our Mosque")}
           </h1>
           <p className="text-xl text-white/90 max-w-3xl mx-auto animate-slide-up">
-            Discover the history, mission, and community spirit of Nagasaki
-            Mosque
+            {tr("Discover the history, mission, and community spirit of Nagasaki Mosque")}
           </p>
         </div>
       </section>
@@ -65,35 +66,29 @@ const About = () => {
           {/* Mosque History */}
           <div className="space-y-8 animate-fade-in">
             <h2 className="text-4xl font-bold text-center text-foreground">
-              Our Story
+              {tr("Our Story")}
             </h2>
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
               <div className="space-y-6">
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  Nagasaki Mosque stands as a beacon of Islamic faith and
-                  community in Japan. Our mosque serves not only as a place of
-                  worship but as a cultural bridge, fostering understanding
-                  between the Muslim community and Japanese society.
+                  {tr("Nagasaki Mosque stands as a beacon of Islamic faith and community in Japan. Our mosque serves not only as a place of worship but as a cultural bridge, fostering understanding between the Muslim community and Japanese society.")}
                 </p>
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  Established to serve the growing Muslim population in
-                  Nagasaki, we provide a welcoming space for prayer, education,
-                  and community gathering. Our doors are open to all who seek to
-                  learn about Islam or find spiritual guidance.
+                  {tr("Established to serve the growing Muslim population in Nagasaki, we provide a welcoming space for prayer, education, and community gathering. Our doors are open to all who seek to learn about Islam or find spiritual guidance.")}
                 </p>
 
                 <div className="grid grid-cols-2 gap-4">
                   <div className="text-center p-4 bg-primary/5 rounded-lg hover-lift card-interactive">
                     <Users className="h-8 w-8 text-primary mx-auto mb-2" />
                     <span className="font-semibold text-foreground">
-                      Active Community
+                      {tr("Active Community")}
                     </span>
                   </div>
                   <div className="text-center p-4 bg-secondary/5 rounded-lg hover-lift card-interactive">
                     <Heart className="h-8 w-8 text-secondary mx-auto mb-2" />
                     <span className="font-semibold text-foreground">
-                      Inclusive Welcome
+                      {tr("Inclusive Welcome")}
                     </span>
                   </div>
                 </div>
@@ -126,11 +121,10 @@ const About = () => {
                         </div>
                         <div className="text-white">
                           <h3 className="text-xl font-bold">
-                            Experience Our Community
+                            {tr("Experience Our Community")}
                           </h3>
                           <p className="text-white/90 text-sm">
-                            Discover the spiritual atmosphere and brotherhood at
-                            Nagasaki Mosque
+                            {tr("Discover the spiritual atmosphere and brotherhood at Nagasaki Mosque")}
                           </p>
                         </div>
                       </div>
@@ -146,7 +140,7 @@ const About = () => {
           {/* Tips and Advice Section */}
           <div className="space-y-8 animate-fade-in">
             <h2 className="text-4xl font-bold text-center text-foreground">
-              Islamic Guidance & Tips
+              {tr("Islamic Guidance & Tips")}
             </h2>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -160,12 +154,12 @@ const About = () => {
                       <div className="bg-primary/10 p-2 rounded-lg">
                         <tip.icon className="h-5 w-5 text-primary" />
                       </div>
-                      <CardTitle className="text-lg">{tip.title}</CardTitle>
+                      <CardTitle className="text-lg">{tr(tip.title)}</CardTitle>
                     </div>
                   </CardHeader>
                   <CardContent>
                     <p className="text-muted-foreground leading-relaxed">
-                      {tip.description}
+                      {tr(tip.description)}
                     </p>
                   </CardContent>
                 </Card>
@@ -185,32 +179,32 @@ const About = () => {
                 <CardHeader className="pb-3">
                   <CardTitle className="flex items-center text-lg">
                     <BookOpen className="h-5 w-5 mr-2 text-secondary" />
-                    About Islamic Months
+                    {tr("About Islamic Months")}
                   </CardTitle>
                 </CardHeader>
                 <CardContent>
                   <div className="space-y-3">
                     <div className="flex justify-between items-center">
-                      <span className="font-medium">Current Month:</span>
-                      <Badge className="font-arabic">Ramadan</Badge>
+                      <span className="font-medium">{tr("Current Month:")}</span>
+                      <Badge className="font-arabic">{tr("Ramadan")}</Badge>
                     </div>
                     <div className="flex justify-between items-center">
-                      <span className="font-medium">Sacred Months:</span>
+                      <span className="font-medium">{tr("Sacred Months:")}</span>
                       <span className="text-sm text-muted-foreground">
-                        Dhul-Qa'dah, Dhul-Hijjah, Muharram, Rajab
+                        {tr("Dhul-Qa'dah, Dhul-Hijjah, Muharram, Rajab")}
                       </span>
                     </div>
                     {islamicInfo?.upcomingEvent ? (
                       <div className="flex justify-between items-center">
-                        <span className="font-medium">Next Occasion:</span>
+                        <span className="font-medium">{tr("Next Occasion:")}</span>
                         <span className="text-sm text-muted-foreground">
                           {islamicInfo.upcomingEvent.name}:{" "}
-                          {islamicInfo.upcomingEvent.inDays} days
+                          {tr(islamicInfo.upcomingEvent.inDays)} days
                         </span>
                       </div>
                     ) : (
                       <div className="text-sm text-muted-foreground">
-                        Loading events...
+                        {tr("Loading events...")}
                       </div>
                     )}
                   </div>
@@ -221,7 +215,7 @@ const About = () => {
                 <CardHeader className="pb-3">
                   <CardTitle className="flex items-center text-lg">
                     <Heart className="h-5 w-5 mr-2 text-primary" />
-                    Virtues of Fasting
+                    {tr("Virtues of Fasting")}
                   </CardTitle>
                 </CardHeader>
                 <CardContent>
@@ -231,8 +225,7 @@ const About = () => {
                         <Star className="h-3 w-3 text-primary" />
                       </div>
                       <p className="text-sm">
-                        The fasting person experiences two joys: a joy when he
-                        breaks his fast and a joy when he meets his Lord
+                        {tr("The fasting person experiences two joys: a joy when he breaks his fast and a joy when he meets his Lord")}
                       </p>
                     </div>
                     <div className="flex items-start space-x-3">
@@ -240,8 +233,7 @@ const About = () => {
                         <Star className="h-3 w-3 text-primary" />
                       </div>
                       <p className="text-sm">
-                        The breath of the fasting person is sweeter to Allah
-                        than the fragrance of musk
+                        {tr("The breath of the fasting person is sweeter to Allah than the fragrance of musk")}
                       </p>
                     </div>
                     <div className="flex items-start space-x-3">
@@ -249,7 +241,7 @@ const About = () => {
                         <Star className="h-3 w-3 text-primary" />
                       </div>
                       <p className="text-sm">
-                        Fasting is a shield from the Hellfire
+                        {tr("Fasting is a shield from the Hellfire")}
                       </p>
                     </div>
                   </div>
@@ -261,7 +253,7 @@ const About = () => {
                 <CardHeader className="pb-3">
                   <CardTitle className="flex items-center text-lg">
                     <BookOpen className="h-5 w-5 mr-2 text-green-600" />
-                    Fasting Duas
+                    {tr("Fasting Duas")}
                   </CardTitle>
                 </CardHeader>
                 <CardContent>
@@ -272,8 +264,7 @@ const About = () => {
                         الأَجْرُ إِنْ شَاءَ اللَّهُ
                       </p>
                       <p className="text-sm text-muted-foreground">
-                        Dua for breaking fast: Thirst is gone, the veins are
-                        moistened, and the reward is confirmed if Allah wills
+                        {tr("Dua for breaking fast: Thirst is gone, the veins are moistened, and the reward is confirmed if Allah wills")}
                       </p>
                     </div>
                     <Separator />
@@ -282,8 +273,7 @@ const About = () => {
                         اللَّهُمَّ لَكَ صُمْتُ، وَعَلَى رِزْقِكَ أَفْطَرْتُ
                       </p>
                       <p className="text-sm text-muted-foreground">
-                        O Allah, for You I have fasted, and with Your provision
-                        I break my fast
+                        {tr("O Allah, for You I have fasted, and with Your provision I break my fast")}
                       </p>
                     </div>
                   </div>
@@ -317,10 +307,10 @@ const About = () => {
           {/* Important Duas Section */}
           <div className="space-y-8 animate-fade-in">
             <h2 className="text-4xl font-bold text-center text-foreground">
-              Essential Duas (Supplications)
+              {tr("Essential Duas (Supplications)")}
             </h2>
             <p className="text-center text-muted-foreground max-w-2xl mx-auto">
-              Beautiful prayers and supplications from the Quran and Sunnah
+              {tr("Beautiful prayers and supplications from the Quran and Sunnah")}
             </p>
 
             <div className="space-y-6">
@@ -334,24 +324,24 @@ const About = () => {
                       <div className="bg-secondary/10 p-2 rounded-lg">
                         <BookOpen className="h-5 w-5 text-secondary" />
                       </div>
-                      <span>{dua.title}</span>
+                      <span>{tr(dua.title)}</span>
                     </CardTitle>
                   </CardHeader>
                   <CardContent className="space-y-4">
                     <div className="bg-white/50 dark:bg-black/20 p-4 rounded-lg">
                       <p className="text-right text-2xl font-arabic text-foreground leading-relaxed">
-                        {dua.arabic}
+                        {tr(dua.arabic)}
                       </p>
                     </div>
                     <div className="space-y-2">
                       <p className="text-sm text-muted-foreground italic">
-                        <strong>Transliteration:</strong> {dua.transliteration}
+                        <strong>{tr("Transliteration:")}</strong> {tr(dua.transliteration)}
                       </p>
                       <p className="text-muted-foreground">
-                        <strong>Translation:</strong> {dua.translation}
+                        <strong>{tr("Translation:")}</strong> {tr(dua.translation)}
                       </p>
                       <p className="text-sm text-primary">
-                        <strong>When to recite:</strong> {dua.when}
+                        <strong>{tr("When to recite:")}</strong> {tr(dua.when)}
                       </p>
                     </div>
                   </CardContent>

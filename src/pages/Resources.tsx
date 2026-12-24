@@ -1,3 +1,4 @@
+import { useLanguage } from "@/i18n/LanguageProvider";
 import {
   BookOpen,
   Download,
@@ -21,16 +22,17 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { link } from "fs";
 
 const Resources = () => {
+  const { tr } = useLanguage();
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
       <section className="bg-gradient-islamic text-white py-20 px-4 pattern-islamic">
         <div className="container mx-auto text-center space-y-6 relative z-10">
           <h1 className="text-5xl md:text-6xl font-bold animate-fade-in">
-            Islamic Resources
+            {tr("Islamic Resources")}
           </h1>
           <p className="text-xl text-white/90 max-w-3xl mx-auto animate-slide-up">
-            Access authentic Islamic knowledge and spiritual guidance
+            {tr("Access authentic Islamic knowledge and spiritual guidance")}
           </p>
         </div>
       </section>
@@ -45,37 +47,37 @@ const Resources = () => {
               <TabsTrigger value="quran" className="text-center p-3">
                 <div className="flex flex-col items-center space-y-1">
                   <BookOpen className="h-4 w-4" />
-                  <span className="text-xs">Quran</span>
+                  <span className="text-xs">{tr("Quran")}</span>
                 </div>
               </TabsTrigger>
               <TabsTrigger value="hadith" className="text-center p-3">
                 <div className="flex flex-col items-center space-y-1">
                   <Heart className="h-4 w-4" />
-                  <span className="text-xs">Hadith</span>
+                  <span className="text-xs">{tr("Hadith")}</span>
                 </div>
               </TabsTrigger>
               <TabsTrigger value="duas" className="text-center p-3">
                 <div className="flex flex-col items-center space-y-1">
                   <Star className="h-4 w-4" />
-                  <span className="text-xs">Duas</span>
+                  <span className="text-xs">{tr("Duas")}</span>
                 </div>
               </TabsTrigger>
               <TabsTrigger value="learning" className="text-center p-3">
                 <div className="flex flex-col items-center space-y-1">
                   <BookOpen className="h-4 w-4" />
-                  <span className="text-xs">Learning</span>
+                  <span className="text-xs">{tr("Learning")}</span>
                 </div>
               </TabsTrigger>
               <TabsTrigger value="audio" className="text-center p-3">
                 <div className="flex flex-col items-center space-y-1">
                   <Globe className="h-4 w-4" />
-                  <span className="text-xs">Audio</span>
+                  <span className="text-xs">{tr("Audio")}</span>
                 </div>
               </TabsTrigger>
               <TabsTrigger value="apps" className="text-center p-3">
                 <div className="flex flex-col items-center space-y-1">
                   <Download className="h-4 w-4" />
-                  <span className="text-xs">Apps</span>
+                  <span className="text-xs">{tr("Apps")}</span>
                 </div>
               </TabsTrigger>
             </TabsList>
@@ -84,11 +86,10 @@ const Resources = () => {
             <TabsContent value="quran" className="space-y-8">
               <div className="text-center space-y-4">
                 <h2 className="text-3xl font-bold text-foreground">
-                  Quran Resources
+                  {tr("Quran Resources")}
                 </h2>
                 <p className="text-muted-foreground max-w-2xl mx-auto">
-                  Access the Holy Quran in Arabic, with translations and
-                  recitations
+                  {tr("Access the Holy Quran in Arabic, with translations and recitations")}
                 </p>
               </div>
 
@@ -103,10 +104,10 @@ const Resources = () => {
                         <div className="bg-primary/10 p-2 rounded-lg">
                           <resource.icon className="h-6 w-6 text-primary" />
                         </div>
-                        <Badge variant="outline">{resource.language}</Badge>
+                        <Badge variant="outline">{tr(resource.language)}</Badge>
                       </div>
-                      <CardTitle>{resource.title}</CardTitle>
-                      <CardDescription>{resource.description}</CardDescription>
+                      <CardTitle>{tr(resource.title)}</CardTitle>
+                      <CardDescription>{tr(resource.description)}</CardDescription>
                     </CardHeader>
                     <CardContent>
                       <Button asChild className="w-full" variant="outline">
@@ -116,7 +117,7 @@ const Resources = () => {
                           rel="noopener noreferrer"
                         >
                           <ExternalLink className="mr-2 h-4 w-4" />
-                          Access Resource
+                          {tr("Access Resource")}
                         </a>
                       </Button>
                     </CardContent>
@@ -129,11 +130,10 @@ const Resources = () => {
             <TabsContent value="hadith" className="space-y-8">
               <div className="text-center space-y-4">
                 <h2 className="text-3xl font-bold text-foreground">
-                  Hadith Collections
+                  {tr("Hadith Collections")}
                 </h2>
                 <p className="text-muted-foreground max-w-2xl mx-auto">
-                  Authentic sayings and traditions of Prophet Muhammad (peace be
-                  upon him)
+                  {tr("Authentic sayings and traditions of Prophet Muhammad (peace be upon him)")}
                 </p>
               </div>
 
@@ -146,23 +146,23 @@ const Resources = () => {
                     <CardHeader>
                       <CardTitle className="flex items-center space-x-3">
                         <Heart className="h-6 w-6 text-secondary" />
-                        <span>{collection.title}</span>
+                        <span>{tr(collection.title)}</span>
                       </CardTitle>
                       <CardDescription>
-                        {collection.description}
+                        {tr(collection.description)}
                       </CardDescription>
                     </CardHeader>
                     <CardContent className="space-y-4">
                       <div className="flex justify-between text-sm">
-                        <span>Compiler:</span>
+                        <span>{tr("Compiler:")}</span>
                         <span className="font-semibold">
-                          {collection.compiler}
+                          {tr(collection.compiler)}
                         </span>
                       </div>
                       <div className="flex justify-between text-sm">
-                        <span>Hadith Count:</span>
+                        <span>{tr("Hadith Count:")}</span>
                         <span className="font-semibold">
-                          {collection.count}
+                          {tr(collection.count)}
                         </span>
                       </div>
                       <Button
@@ -171,7 +171,7 @@ const Resources = () => {
                         onClick={() => window.open(collection.link, "_blank")}
                       >
                         <ExternalLink className="mr-2 h-4 w-4" />
-                        Browse Collection
+                        {tr("Browse Collection")}
                       </Button>
                     </CardContent>
                   </Card>
@@ -183,10 +183,10 @@ const Resources = () => {
             <TabsContent value="duas" className="space-y-8">
               <div className="text-center space-y-4">
                 <h2 className="text-3xl font-bold text-foreground">
-                  Essential Quranic Verses
+                  {tr("Essential Quranic Verses")}
                 </h2>
                 <p className="text-muted-foreground max-w-2xl mx-auto">
-                  Inspiring and profound verses from the Holy Quran
+                  {tr("Inspiring and profound verses from the Holy Quran")}
                 </p>
               </div>
 
@@ -199,25 +199,25 @@ const Resources = () => {
                     <CardHeader>
                       <CardTitle className="flex items-center space-x-3">
                         <Star className="h-6 w-6 text-secondary" />
-                        <span>{verse.title}</span>
+                        <span>{tr(verse.title)}</span>
                       </CardTitle>
                     </CardHeader>
                     <CardContent className="space-y-4">
                       <div className="bg-white/50 dark:bg-black/20 p-4 rounded-lg">
                         <p className="text-right text-xl font-arabic text-foreground leading-relaxed">
-                          {verse.arabic}
+                          {tr(verse.arabic)}
                         </p>
                       </div>
                       <div className="space-y-2">
                         <p className="text-sm text-muted-foreground italic">
-                          <strong>Transliteration:</strong>{" "}
-                          {verse.transliteration}
+                          <strong>{tr("Transliteration:")}</strong>{" "}
+                          {tr(verse.transliteration)}
                         </p>
                         <p className="text-muted-foreground">
-                          <strong>Translation:</strong> {verse.translation}
+                          <strong>{tr("Translation:")}</strong> {tr(verse.translation)}
                         </p>
                         <p className="text-sm text-muted-foreground">
-                          <strong>Reference:</strong> {verse.reference}
+                          <strong>{tr("Reference:")}</strong> {tr(verse.reference)}
                         </p>
                       </div>
                     </CardContent>
@@ -230,11 +230,10 @@ const Resources = () => {
             <TabsContent value="learning" className="space-y-8">
               <div className="text-center space-y-4">
                 <h2 className="text-3xl font-bold text-foreground">
-                  Learning Materials
+                  {tr("Learning Materials")}
                 </h2>
                 <p className="text-muted-foreground max-w-2xl mx-auto">
-                  Educational resources for Islamic knowledge and spiritual
-                  growth
+                  {tr("Educational resources for Islamic knowledge and spiritual growth")}
                 </p>
               </div>
 
@@ -248,8 +247,8 @@ const Resources = () => {
                       <div className="bg-accent/10 p-2 rounded-lg w-fit">
                         <BookOpen className="h-6 w-6 text-accent" />
                       </div>
-                      <CardTitle>{resource.title}</CardTitle>
-                      <CardDescription>{resource.description}</CardDescription>
+                      <CardTitle>{tr(resource.title)}</CardTitle>
+                      <CardDescription>{tr(resource.description)}</CardDescription>
                     </CardHeader>
                     <CardContent className="space-y-4">
                       <div className="flex flex-wrap gap-2 ">
@@ -270,7 +269,7 @@ const Resources = () => {
                           rel="noopener noreferrer"
                         >
                           <ExternalLink className="mr-2 h-4 w-4" />
-                          Start Learning
+                          {tr("Start Learning")}
                         </a>
                       </Button>
                     </CardContent>
@@ -283,10 +282,10 @@ const Resources = () => {
             <TabsContent value="audio" className="space-y-8">
               <div className="text-center space-y-4">
                 <h2 className="text-3xl font-bold text-foreground">
-                  Audio Resources
+                  {tr("Audio Resources")}
                 </h2>
                 <p className="text-muted-foreground max-w-2xl mx-auto">
-                  Quran recitations and Islamic lectures
+                  {tr("Quran recitations and Islamic lectures")}
                 </p>
               </div>
 
@@ -297,8 +296,8 @@ const Resources = () => {
                     className="hover:shadow-islamic transition-smooth"
                   >
                     <CardHeader>
-                      <CardTitle>{audio.title}</CardTitle>
-                      <CardDescription>{audio.description}</CardDescription>
+                      <CardTitle>{tr(audio.title)}</CardTitle>
+                      <CardDescription>{tr(audio.description)}</CardDescription>
                     </CardHeader>
                     <CardContent>
                       <Button asChild className="w-full" variant="outline">
@@ -307,7 +306,7 @@ const Resources = () => {
                           target="_blank"
                           rel="noopener noreferrer"
                         >
-                          Listen
+                          {tr("Listen")}
                         </a>
                       </Button>
                     </CardContent>
@@ -320,10 +319,10 @@ const Resources = () => {
             <TabsContent value="apps" className="space-y-8">
               <div className="text-center space-y-4">
                 <h2 className="text-3xl font-bold text-foreground">
-                  Mobile Apps
+                  {tr("Mobile Apps")}
                 </h2>
                 <p className="text-muted-foreground max-w-2xl mx-auto">
-                  Recommended Islamic apps for daily life
+                  {tr("Recommended Islamic apps for daily life")}
                 </p>
               </div>
 
@@ -334,8 +333,8 @@ const Resources = () => {
                     className="hover:shadow-islamic transition-smooth"
                   >
                     <CardHeader>
-                      <CardTitle>{app.title}</CardTitle>
-                      <CardDescription>{app.description}</CardDescription>
+                      <CardTitle>{tr(app.title)}</CardTitle>
+                      <CardDescription>{tr(app.description)}</CardDescription>
                     </CardHeader>
                     <CardContent>
                       <Button asChild className="w-full" variant="outline">
@@ -344,7 +343,7 @@ const Resources = () => {
                           target="_blank"
                           rel="noopener noreferrer"
                         >
-                          Download
+                          {tr("Download")}
                         </a>
                       </Button>
                     </CardContent>

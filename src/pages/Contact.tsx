@@ -1,3 +1,4 @@
+import { useLanguage } from "@/i18n/LanguageProvider";
 import OpeningTimes from "@/components/features/OpeningTimes";
 import {
   MapPin,
@@ -21,16 +22,17 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 
 const Contact = () => {
+  const { tr } = useLanguage();
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
       <section className="bg-gradient-hero text-white py-20 px-4 pattern-islamic">
         <div className="container mx-auto text-center space-y-6 relative z-10">
           <h1 className="text-5xl md:text-6xl font-bold animate-fade-in">
-            Contact Us
+            {tr("Contact Us")}
           </h1>
           <p className="text-xl text-white/90 max-w-3xl mx-auto animate-slide-up">
-            Get in touch with our mosque community - we're here to help
+            {tr("Get in touch with our mosque community - we're here to help")}
           </p>
         </div>
       </section>
@@ -42,7 +44,7 @@ const Contact = () => {
             {/* Contact Information */}
             <div className="space-y-8 animate-fade-in">
               <h2 className="text-3xl font-bold text-foreground">
-                Get In Touch
+                {tr("Get In Touch")}
               </h2>
 
               {/* Contact Cards */}
@@ -54,16 +56,16 @@ const Contact = () => {
                       <div className="bg-primary/10 p-2 rounded-lg">
                         <MapPin className="h-6 w-6 text-primary" />
                       </div>
-                      <span>Visit Us</span>
+                      <span>{tr("Visit Us")}</span>
                     </CardTitle>
                   </CardHeader>
                   <CardContent className="space-y-2">
                     <p className="text-foreground font-semibold">
-                      Nagasaki Islamic Center
+                      {tr("Nagasaki Islamic Center")}
                     </p>
-                    <p className="text-muted-foreground">Nagasaki City</p>
+                    <p className="text-muted-foreground">{tr("Nagasaki City")}</p>
                     <p className="text-muted-foreground">
-                      Nagasaki Prefecture, Japan
+                      {tr("Nagasaki Prefecture, Japan")}
                     </p>
                     <Button asChild variant="outline" className="mt-3">
                       <a
@@ -73,7 +75,7 @@ const Contact = () => {
                         className="inline-flex items-center"
                       >
                         <MapPin className="mr-2 h-4 w-4" />
-                        Get Directions
+                        {tr("Get Directions")}
                       </a>
                     </Button>
                   </CardContent>
@@ -86,7 +88,7 @@ const Contact = () => {
                       <div className="bg-secondary/10 p-2 rounded-lg">
                         <Phone className="h-6 w-6 text-secondary" />
                       </div>
-                      <span>Phone</span>
+                      <span>{tr("Phone")}</span>
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
@@ -94,7 +96,7 @@ const Contact = () => {
                       080-5216-1966
                     </p>
                     <p className="text-muted-foreground text-sm">
-                      Available during office hours
+                      {tr("Available during office hours")}
                     </p>
                   </CardContent>
                 </Card> */}
@@ -107,7 +109,7 @@ const Contact = () => {
                       <div className="bg-accent/10 p-2 rounded-lg">
                         <Mail className="h-6 w-6 text-accent" />
                       </div>
-                      <span>Email</span>
+                      <span>{tr("Email")}</span>
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
@@ -122,7 +124,7 @@ const Contact = () => {
                       </p>
                     </a>
                     <p className="text-muted-foreground text-sm">
-                      We respond within 24 hours
+                      {tr("We respond within 24 hours")}
                     </p>
                   </CardContent>
                 </Card>
@@ -133,18 +135,17 @@ const Contact = () => {
             {/* Contact Form */}
             <div className="space-y-8 animate-slide-up">
               <h2 className="text-3xl font-bold text-foreground">
-                Send us a Message
+                {tr("Send us a Message")}
               </h2>
 
               <Card className="shadow-islamic">
                 <CardHeader>
                   <CardTitle className="flex items-center space-x-3">
                     <MessageCircle className="h-6 w-6 text-primary" />
-                    <span>Contact Form</span>
+                    <span>{tr("Contact Form")}</span>
                   </CardTitle>
                   <CardDescription>
-                    We'd love to hear from you. Send us a message and we'll
-                    respond as soon as possible.
+                    {tr("We'd love to hear from you. Send us a message and we'll respond as soon as possible.")}
                   </CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-6">
@@ -155,27 +156,27 @@ const Contact = () => {
                   >
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       <div className="space-y-2">
-                        <Label htmlFor="firstName">First Name</Label>
+                        <Label htmlFor="firstName">{tr("First Name")}</Label>
                         <Input
                           id="firstName"
-                          placeholder="Your first name"
+                          placeholder={tr("Your first name")}
                           name="firstName"
                           required
                         />
                       </div>
                       <div className="space-y-2">
-                        <Label htmlFor="lastName">Last Name</Label>
+                        <Label htmlFor="lastName">{tr("Last Name")}</Label>
                         <Input
                           id="lastName"
                           name="lastName"
-                          placeholder="Your last name"
+                          placeholder={tr("Your last name")}
                           required
                         />
                       </div>
                     </div>
 
                     <div className="space-y-2">
-                      <Label htmlFor="email">Email</Label>
+                      <Label htmlFor="email">{tr("Email")}</Label>
                       <Input
                         id="email"
                         type="email"
@@ -186,21 +187,21 @@ const Contact = () => {
                     </div>
 
                     <div className="space-y-2">
-                      <Label htmlFor="subject">Subject</Label>
+                      <Label htmlFor="subject">{tr("Subject")}</Label>
                       <Input
                         id="subject"
                         name="subject"
-                        placeholder="What is this regarding?"
+                        placeholder={tr("What is this regarding?")}
                         required
                       />
                     </div>
 
                     <div className="space-y-2">
-                      <Label htmlFor="message">Message</Label>
+                      <Label htmlFor="message">{tr("Message")}</Label>
                       <Textarea
                         id="message"
                         name="message"
-                        placeholder="Tell us how we can help you..."
+                        placeholder={tr("Tell us how we can help you...")}
                         className="min-h-[120px]"
                         required
                       />
@@ -210,7 +211,7 @@ const Contact = () => {
                       type="submit"
                       className="w-full bg-primary hover:bg-primary-light transition-smooth"
                     >
-                      Send Message
+                      {tr("Send Message")}
                     </Button>
                   </form>
                 </CardContent>
@@ -223,10 +224,9 @@ const Contact = () => {
       {/* Social Media Section */}
       <section className="py-16 px-4 bg-muted">
         <div className="container mx-auto max-w-4xl text-center space-y-8">
-          <h2 className="text-3xl font-bold text-foreground">Follow Us</h2>
+          <h2 className="text-3xl font-bold text-foreground">{tr("Follow Us")}</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Stay connected with our community through social media for updates,
-            events, and Islamic inspiration.
+            {tr("Stay connected with our community through social media for updates, events, and Islamic inspiration.")}
           </p>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
@@ -249,10 +249,10 @@ const Contact = () => {
                       <social.icon className="h-8 w-8 text-white" />
                     </div>
                     <h3 className="font-semibold text-foreground">
-                      {social.name}
+                      {tr(social.name)}
                     </h3>
                     <p className="text-sm text-muted-foreground break-all">
-                      {social.handle}
+                      {tr(social.handle)}
                     </p>
                   </CardContent>
                 </Card>
@@ -261,7 +261,7 @@ const Contact = () => {
           </div>
 
           <p className="text-sm text-muted-foreground">
-            Click on any platform to visit our official page
+            {tr("Click on any platform to visit our official page")}
           </p>
         </div>
       </section>

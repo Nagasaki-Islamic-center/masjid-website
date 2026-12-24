@@ -1,8 +1,15 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Moon, Sun, Clock, Menu, X, Building2, Languages } from "lucide-react";
+import { Moon, Sun, Clock, Menu, X, Languages, ChevronDown, Check } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageProvider";
-import { TranslationKey } from "@/i18n/translations";
+import { TranslationKey, LANGUAGES } from "@/i18n/translations";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuLabel,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 import { Button } from "@/components/ui/button";
 import { useTheme } from "next-themes";
 import PrayerTimesModal from "@/components/features/PrayerTimesModal";
@@ -13,21 +20,27 @@ const Navbar = () => {
   const { theme, setTheme } = useTheme();
   const location = useLocation();
   const { t, lang, setLang } = useLanguage();
-  const toggleLang = () => setLang(lang === "en" ? "ja" : "en");
+  const currentLang = LANGUAGES.find((l) => l.code === lang) ?? LANGUAGES[0];
 
-  // Navigation links
-  const navLinks = [
+  // Main links shown in the bar; the rest go under "More" on wide screens
+  const mainLinks = [
     { path: "/", key: "nav.home" },
     { path: "/about", key: "nav.about" },
+    { path: "/islam-and-peace", key: "nav.peace" },
     { path: "/learn-about-islam", key: "nav.learn" },
     { path: "/prayer-times", key: "nav.prayerTimes" },
     { path: "/events", key: "nav.events" },
-    { path: "/gallery", key: "nav.gallery" },
-    { path: "/boycott", key: "nav.boycott" },
-    { path: "/donations", key: "nav.donations" },
-    { path: "/resources", key: "nav.resources" },
+    { path: "/visit", key: "nav.visit" },
     { path: "/contact", key: "nav.contact" },
   ];
+  const moreLinks = [
+    { path: "/khutba", key: "nav.khutba" },
+    { path: "/gallery", key: "nav.gallery" },
+    { path: "/resources", key: "nav.resources" },
+    { path: "/donations", key: "nav.donations" },
+    { path: "/boycott", key: "nav.boycott" },
+  ];
+  const navLinks = [...mainLinks, ...moreLinks];
 
   const isActiveLink = (path: string) => location.pathname === path;
 
@@ -65,7 +78,7 @@ const Navbar = () => {
 
             {/* Desktop Navigation Links */}
             <div className="hidden 2xl:flex items-center space-x-1">
-              {navLinks.map((link) => (
+              {mainLinks.map((link) => (
                 <Link
                   key={link.path}
                   to={link.path}
@@ -78,6 +91,25 @@ const Navbar = () => {
                   {t(link.key as TranslationKey)}
                 </Link>
               ))}
+              <DropdownMenu>
+                <DropdownMenuTrigger
+                  className={`px-3 py-2 rounded-md text-sm font-medium whitespace-nowrap transition-smooth inline-flex items-center gap-1 ${
+                    moreLinks.some((l) => isActiveLink(l.path))
+                      ? "bg-primary text-primary-foreground shadow-islamic"
+                      : "text-foreground hover:bg-muted hover:text-primary"
+                  }`}
+                >
+                  {t("nav.more")}
+                  <ChevronDown className="h-3 w-3" />
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="end">
+                  {moreLinks.map((link) => (
+                    <DropdownMenuItem key={link.path} asChild>
+                      <Link to={link.path}>{t(link.key as TranslationKey)}</Link>
+                    </DropdownMenuItem>
+                  ))}
+                </DropdownMenuContent>
+              </DropdownMenu>
             </div>
 
             {/* Action Buttons */}
@@ -93,17 +125,34 @@ const Navbar = () => {
                 <span>{t("nav.prayerButton")}</span>
               </Button>
 
-              {/* Language Toggle */}
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={toggleLang}
-                aria-label={t("lang.switchLabel")}
-                className="flex items-center gap-1 hover:bg-secondary hover:text-secondary-foreground transition-smooth"
-              >
-                <Languages className="h-4 w-4" />
-                <span>{t("lang.switchTo")}</span>
-              </Button>
+              {/* Language Menu */}
+              <DropdownMenu>
+                <DropdownMenuTrigger asChild>
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    aria-label={t("lang.label")}
+                    className="flex items-center gap-1 hover:bg-secondary hover:text-secondary-foreground transition-smooth"
+                  >
+                    <Languages className="h-4 w-4" />
+                    <span>{lang === "id" ? "Indonesia" : currentLang.label}</span>
+                    <ChevronDown className="h-3 w-3" />
+                  </Button>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="end">
+                  <DropdownMenuLabel>{t("lang.label")}</DropdownMenuLabel>
+                  {LANGUAGES.map((l) => (
+                    <DropdownMenuItem
+                      key={l.code}
+                      onClick={() => setLang(l.code)}
+                      className="flex items-center justify-between gap-4"
+                    >
+                      <span lang={l.code}>{l.label}</span>
+                      {l.code === lang && <Check className="h-4 w-4" />}
+                    </DropdownMenuItem>
+                  ))}
+                </DropdownMenuContent>
+              </DropdownMenu>
 
               {/* Theme Toggle */}
               <Button
@@ -138,7 +187,7 @@ const Navbar = () => {
           {/* Mobile Navigation Menu */}
           {isMenuOpen && (
             <div className="2xl:hidden py-4 border-t border-border animate-fade-in">
-              <div className="flex flex-col space-y-2">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                 {navLinks.map((link) => (
                   <Link
                     key={link.path}
@@ -164,7 +213,7 @@ const Navbar = () => {
                   className="justify-start mt-2"
                 >
                   <Clock className="h-4 w-4 mr-2" />
-                  Prayer Times
+                  {t("nav.prayerButton")}
                 </Button>
               </div>
             </div>

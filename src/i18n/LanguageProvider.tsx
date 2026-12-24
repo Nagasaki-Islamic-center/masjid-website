@@ -1,10 +1,17 @@
 import { createContext, useContext, useEffect, useState, ReactNode } from "react";
 import { translations, Lang, TranslationKey } from "./translations";
+import { phrases } from "./phrases";
+
+export type Localized = { en: string; ja?: string; id?: string };
 
 interface LanguageContextValue {
   lang: Lang;
   setLang: (lang: Lang) => void;
   t: (key: TranslationKey) => string;
+  /** Pick the current language from an inline {en, ja, id} object (falls back to English). */
+  tx: (text: Localized) => string;
+  /** Translate fixed English text from the phrase list (unknown text stays as it is). */
+  tr: <T>(text: T) => T;
 }
 
 const LanguageContext = createContext<LanguageContextValue | null>(null);
@@ -14,14 +21,15 @@ const STORAGE_KEY = "nic-language";
 const initialLang = (): Lang => {
   try {
     const saved = window.localStorage.getItem(STORAGE_KEY);
-    if (saved === "en" || saved === "ja") return saved;
+    if (saved === "en" || saved === "ja" || saved === "id") return saved;
   } catch {
     /* storage unavailable */
   }
-  return typeof navigator !== "undefined" &&
-    navigator.language?.toLowerCase().startsWith("ja")
-    ? "ja"
-    : "en";
+  const browser =
+    typeof navigator !== "undefined" ? navigator.language?.toLowerCase() ?? "" : "";
+  if (browser.startsWith("ja")) return "ja";
+  if (browser.startsWith("id") || browser.startsWith("in")) return "id";
+  return "en";
 };
 
 export const LanguageProvider = ({ children }: { children: ReactNode }) => {
@@ -43,8 +51,15 @@ export const LanguageProvider = ({ children }: { children: ReactNode }) => {
   const t = (key: TranslationKey) =>
     translations[lang][key] ?? translations.en[key] ?? key;
 
+  const tx = (text: Localized) => text[lang] ?? text.en;
+  const tr = <T,>(text: T): T => {
+    if (lang === "en" || typeof text !== "string") return text;
+    const entry = phrases[text.trim()];
+    return (entry ? entry[lang] : text) as T;
+  };
+
   return (
-    <LanguageContext.Provider value={{ lang, setLang, t }}>
+    <LanguageContext.Provider value={{ lang, setLang, t, tx, tr }}>
       {children}
     </LanguageContext.Provider>
   );

@@ -1,3 +1,4 @@
+import { useLanguage } from "@/i18n/LanguageProvider";
 /**
  * Events Page Component
  * Community events, programs, and Islamic celebrations
@@ -23,17 +24,17 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 
 const Events = () => {
+  const { tr } = useLanguage();
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
       <section className="bg-gradient-hero text-white py-20 px-4 pattern-islamic">
         <div className="container mx-auto text-center space-y-6 relative z-10">
           <h1 className="text-5xl md:text-6xl font-bold animate-fade-in">
-            Community Events
+            {tr("Community Events")}
           </h1>
           <p className="text-xl text-white/90 max-w-3xl mx-auto animate-slide-up">
-            Join our vibrant community in Islamic celebrations and educational
-            programs
+            {tr("Join our vibrant community in Islamic celebrations and educational programs")}
           </p>
         </div>
       </section>
@@ -44,7 +45,7 @@ const Events = () => {
           {/* Upcoming Events */}
           <div className="space-y-8 animate-fade-in">
             <h2 className="text-4xl font-bold text-center text-foreground">
-              Our Events
+              {tr("Our Events")}
             </h2>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -62,9 +63,9 @@ const Events = () => {
                         </div>
                         <div>
                           <CardTitle className="text-lg">
-                            {event.title}
+                            {tr(event.title)}
                           </CardTitle>
-                          <CardDescription>{event.category}</CardDescription>
+                          <CardDescription>{tr(event.category)}</CardDescription>
                         </div>
                       </div>
                       <Badge
@@ -74,27 +75,27 @@ const Events = () => {
                             : "secondary"
                         }
                       >
-                        {event.priority === "high" ? "Premium" : "Basic"}
+                        {tr(event.priority === "high" ? "Premium" : "Basic")}
                       </Badge>
                     </div>
                   </CardHeader>
                   <CardContent className="space-y-4">
                     <p className="text-muted-foreground text-sm">
-                      {event.description}
+                      {tr(event.description)}
                     </p>
 
                     <div className="space-y-2">
                       <div className="flex items-center space-x-2 text-sm text-muted-foreground">
                         <Calendar className="h-4 w-4" />
-                        <span>{event.date}</span>
+                        <span>{tr(event.date)}</span>
                       </div>
                       <div className="flex items-center space-x-2 text-sm text-muted-foreground">
                         <Clock className="h-4 w-4" />
-                        <span>{event.time}</span>
+                        <span>{tr(event.time)}</span>
                       </div>
                       <div className="flex items-center space-x-2 text-sm text-muted-foreground">
                         <MapPin className="h-4 w-4" />
-                        <span>{event.location}</span>
+                        <span>{tr(event.location)}</span>
                       </div>
                     </div>
                   </CardContent>
@@ -106,7 +107,7 @@ const Events = () => {
           {/* Regular Programs */}
           <div className="space-y-8 animate-fade-in">
             <h2 className="text-4xl font-bold text-center text-foreground">
-              Regular Programs
+              {tr("Regular Programs")}
             </h2>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -120,26 +121,26 @@ const Events = () => {
                       <div className="bg-primary p-2 rounded-lg">
                         <program.icon className="h-6 w-6 text-white" />
                       </div>
-                      <span>{program.title}</span>
+                      <span>{tr(program.title)}</span>
                     </CardTitle>
-                    <CardDescription>{program.description}</CardDescription>
+                    <CardDescription>{tr(program.description)}</CardDescription>
                   </CardHeader>
                   <CardContent className="space-y-4">
                     <div className="grid grid-cols-2 gap-4 text-sm">
                       <div>
                         <span className="font-semibold text-primary">
-                          Schedule:
+                          {tr("Schedule:")}
                         </span>
                         <p className="text-muted-foreground">
-                          {program.schedule}
+                          {tr(program.schedule)}
                         </p>
                       </div>
                       <div>
                         <span className="font-semibold text-primary">
-                          Duration:
+                          {tr("Duration:")}
                         </span>
                         <p className="text-muted-foreground">
-                          {program.duration}
+                          {tr(program.duration)}
                         </p>
                       </div>
                     </div>
@@ -150,7 +151,7 @@ const Events = () => {
                           variant="outline"
                           className="transition-transform duration-300 ease-in-out hover:scale-110 hover:bg-primary hover:text-white hover:border-primary cursor-pointer"
                         >
-                          {tag}
+                          {tr(tag)}
                         </Badge>
                       ))}
                     </div>
@@ -163,7 +164,7 @@ const Events = () => {
           {/* Special Highlights */}
           <div className="space-y-6">
             <h2 className="text-4xl font-bold text-center text-foreground">
-              Special Highlights
+              {tr("Special Highlights")}
             </h2>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -186,14 +187,14 @@ const Events = () => {
 
                   <div className="p-4">
                     <h3 className="font-semibold text-lg text-foreground dark:text-white">
-                      {h.title}
+                      {tr(h.title)}
                     </h3>
                     <p className="text-sm text-muted-foreground dark:text-gray-300 mt-2">
-                      {h.summary}
+                      {tr(h.summary)}
                     </p>
                     <div className="mt-4 flex items-center justify-between">
                       <span className="text-xs text-muted-foreground dark:text-gray-400">
-                        {h.date}
+                        {tr(h.date)}
                       </span>
                     </div>
                   </div>
@@ -205,11 +206,9 @@ const Events = () => {
           {/* Contact / Organize */}
           <Card className="bg-gradient-to-r from-emerald-600 to-emerald-700 text-white">
             <CardContent className="text-center p-8 space-y-4">
-              <h3 className="text-2xl font-bold">Want to Organize an Event?</h3>
+              <h3 className="text-2xl font-bold">{tr("Want to Organize an Event?")}</h3>
               <p className="text-white/90 max-w-2xl mx-auto">
-                Propose your event and we'll assist with logistics and
-                promotion. We welcome workshops, cultural sharing, and
-                educational programs.
+                {tr("Propose your event and we'll assist with logistics and promotion. We welcome workshops, cultural sharing, and educational programs.")}
               </p>
               <div className="flex items-center justify-center gap-3 mt-2">
                 <Button
@@ -219,7 +218,7 @@ const Events = () => {
                       "mailto:events@nagasakiislamiccenter.com?subject=Event Proposal")
                   }
                 >
-                  Contact Events Team
+                  {tr("Contact Events Team")}
                 </Button>
               </div>
             </CardContent>

@@ -1,60 +1,98 @@
 import { islamicEvents } from "./islamicEvents";
+import type { Lang } from "@/i18n/translations";
 
-export async function getIslamicInfo() {
-  const today = new Date();
-  const dateStr = today.toLocaleDateString("en-GB").split("/").join("-"); // DD-MM-YYYY
+/*
+ * Hijri date calculated inside the browser (Umm al-Qura calendar, Japan time).
+ * No outside website is needed, so the date always shows.
+ * Umm al-Qura is an estimate: the start of Ramadan, Eid, etc. still follows
+ * the local moon-sighting announcement.
+ */
 
-  const res = await fetch(`https://api.aladhan.com/v1/gToH?date=${dateStr}`);
-  const data = await res.json();
+const TIME_ZONE = "Asia/Tokyo";
 
-  const hijri = data.data.hijri;
-  const day = parseInt(hijri.day);
-  const month = parseInt(hijri.month.number);
-  const year = parseInt(hijri.year);
+export const HIJRI_MONTHS: Record<Lang, string[]> = {
+  en: [
+    "Muharram", "Safar", "Rabi' al-Awwal", "Rabi' al-Thani", "Jumada al-Ula", "Jumada al-Akhirah",
+    "Rajab", "Sha'ban", "Ramadan", "Shawwal", "Dhu al-Qi'dah", "Dhu al-Hijjah",
+  ],
+  ja: [
+    "ムハッラム", "サファル", "ラビーウ・アウワル", "ラビーウ・サーニー", "ジュマーダー・ウーラー", "ジュマーダー・アーヒラ",
+    "ラジャブ", "シャアバーン", "ラマダーン", "シャウワール", "ズー・アルカアダ", "ズー・アルヒッジャ",
+  ],
+  id: [
+    "Muharram", "Safar", "Rabiul Awal", "Rabiul Akhir", "Jumadil Awal", "Jumadil Akhir",
+    "Rajab", "Syakban", "Ramadan", "Syawal", "Zulkaidah", "Zulhijah",
+  ],
+};
 
-  const upcoming =
-    islamicEvents.find(
-      (e) => e.month > month || (e.month === month && e.day > day)
-    ) || islamicEvents[0];
+export const EVENT_NAMES: Record<string, Record<Lang, string>> = {
+  "Eid al-Fitr": { en: "Eid al-Fitr", ja: "イード・アルフィトル（断食明けの祭り）", id: "Idulfitri" },
+  "Eid al-Adha": { en: "Eid al-Adha", ja: "イード・アルアドハー（犠牲祭）", id: "Iduladha" },
+  "Islamic New Year": { en: "Islamic New Year", ja: "イスラーム暦の新年", id: "Tahun Baru Islam" },
+  "Mawlid al-Nabi": { en: "Mawlid al-Nabi", ja: "マウリド", id: "Maulid Nabi" },
+};
 
-  let eventHijriDate = `${upcoming.day}-${upcoming.month}-${year}`;
-  if (
-    upcoming.month < month ||
-    (upcoming.month === month && upcoming.day <= day)
-  ) {
-    eventHijriDate = `${upcoming.day}-${upcoming.month}-${year + 1}`;
+const formatter = new Intl.DateTimeFormat("en-u-ca-islamic-umalqura-nu-latn", {
+  day: "numeric",
+  month: "numeric",
+  year: "numeric",
+  timeZone: TIME_ZONE,
+});
+
+export function toHijri(date: Date) {
+  const parts = formatter.formatToParts(date);
+  const get = (type: string) => parseInt(parts.find((p) => p.type === type)?.value ?? "0", 10);
+  return { day: get("day"), month: get("month"), year: get("year") };
+}
+
+export function hijriMonthName(month: number, lang: Lang = "en") {
+  return HIJRI_MONTHS[lang][month - 1] ?? "";
+}
+
+export function formatHijri(date: Date, lang: Lang = "en") {
+  const h = toHijri(date);
+  const month = hijriMonthName(h.month, lang);
+  if (lang === "ja") return `ヒジュラ暦${h.year}年 ${month}月${h.day}日`;
+  return `${h.day} ${month} ${h.year}`;
+}
+
+const DAY = 24 * 60 * 60 * 1000;
+
+/** Days until the next Hijri day/month (searched day by day, up to about 400 days). */
+function daysUntil(month: number, day: number, from: Date) {
+  for (let i = 1; i <= 400; i++) {
+    const h = toHijri(new Date(from.getTime() + i * DAY));
+    if (h.month === month && h.day === day) return i;
   }
+  return null;
+}
 
-  const res2 = await fetch(
-    `https://api.aladhan.com/v1/hToG?date=${eventHijriDate}`
-  );
-  const data2 = await res2.json();
-  const eventGregorian = new Date(
-    data2.data.gregorian.date.split("-").reverse().join("-")
-  );
+const SACRED = [1, 7, 11, 12];
 
-  const diffDays = Math.ceil(
-    (eventGregorian.getTime() - today.getTime()) / (1000 * 60 * 60 * 24)
-  );
-
-  const sacredMonths = ["Muharram", "Rajab", "Dhu al-Qi'dah", "Dhu al-Hijjah"];
-  const isRamadan = hijri.month.en === "Ramadan";
-  const isHajjSeason = hijri.month.en === "Dhu al-Hijjah";
-  const isSacredMonth = sacredMonths.includes(hijri.month.en);
-
+export function getIslamicInfoSync(now: Date = new Date()) {
+  const h = toHijri(now);
+  let best: { name: string; inDays: number } | null = null;
+  for (const e of islamicEvents) {
+    const d = daysUntil(e.month, e.day, now);
+    if (d !== null && (!best || d < best.inDays)) best = { name: e.name, inDays: d };
+  }
+  const weekday = new Intl.DateTimeFormat("en-US", { weekday: "long", timeZone: TIME_ZONE }).format(now);
   return {
     hijri: {
-      day: hijri.day,
-      month: hijri.month.en,
-      year: hijri.year,
-      weekday: hijri.weekday.en,
+      day: String(h.day),
+      month: hijriMonthName(h.month, "en"),
+      monthNumber: h.month,
+      year: String(h.year),
+      weekday,
     },
-    upcomingEvent: {
-      name: upcoming.name,
-      inDays: diffDays,
-    },
-    isRamadan,
-    isHajjSeason,
-    isSacredMonth,
+    upcomingEvent: best ?? { name: islamicEvents[0].name, inDays: 0 },
+    isRamadan: h.month === 9,
+    isHajjSeason: h.month === 12,
+    isSacredMonth: SACRED.includes(h.month),
   };
+}
+
+/** Kept async so existing components keep working unchanged. */
+export async function getIslamicInfo() {
+  return getIslamicInfoSync();
 }

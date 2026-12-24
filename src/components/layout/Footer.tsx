@@ -1,3 +1,4 @@
+import type { TranslationKey } from "@/i18n/translations";
 /**
  * Footer Component for Nagasaki Mosque
  * Responsive: centered on mobile, left-aligned on md+ (desktop)
@@ -9,7 +10,7 @@ import { getPrayerTimes } from "@/utils/prayerTimes";
 import { useLanguage } from "@/i18n/LanguageProvider";
 
 const Footer = () => {
-  const { t } = useLanguage();
+  const { t, tr } = useLanguage();
   const footerPrayers = getPrayerTimes().prayers.filter(
     (p) => p.name !== "Shuruq"
   );
@@ -44,52 +45,34 @@ const Footer = () => {
               </div>
             </Link>
             <p className="text-sm text-primary-foreground/80 leading-relaxed max-w-md">
-              Serving the Muslim community in Nagasaki, Japan with Islamic
-              guidance, community support, and spiritual enrichment.
+              {tr("Serving the Muslim community in Nagasaki, Japan with Islamic guidance, community support, and spiritual enrichment.")}
             </p>
           </div>
 
           {/* Quick Links */}
           <div className="space-y-4 flex flex-col items-center md:items-start">
             <h3 className="font-bold text-lg text-secondary">{t("footer.quickLinks")}</h3>
-            <nav className="flex flex-col space-y-2 items-center md:items-start">
-              <Link
-                to="/about"
-                className="text-sm hover:text-secondary transition-smooth"
-              >
-                {t("nav.about")}
-              </Link>
-              <Link
-                to="/learn-about-islam"
-                className="text-sm hover:text-secondary transition-smooth"
-              >
-                {t("nav.learn")}
-              </Link>
-              <Link
-                to="/prayer-times"
-                className="text-sm hover:text-secondary transition-smooth"
-              >
-                {t("nav.prayerTimes")}
-              </Link>
-              <Link
-                to="/events"
-                className="text-sm hover:text-secondary transition-smooth"
-              >
-                {t("nav.events")}
-              </Link>
-
-              <Link
-                to="/resources"
-                className="text-sm hover:text-secondary transition-smooth"
-              >
-                {t("nav.resources")}
-              </Link>
-              <Link
-                to="/contact"
-                className="text-sm hover:text-secondary transition-smooth"
-              >
-                {t("nav.contact")}
-              </Link>
+            <nav className="grid grid-cols-2 gap-x-6 gap-y-2 justify-items-center md:justify-items-start">
+              {[
+                ["/about", "nav.about"],
+                ["/islam-and-peace", "nav.peace"],
+                ["/learn-about-islam", "nav.learn"],
+                ["/prayer-times", "nav.prayerTimes"],
+                ["/khutba", "nav.khutba"],
+                ["/events", "nav.events"],
+                ["/visit", "nav.visit"],
+                ["/resources", "nav.resources"],
+                ["/donations", "nav.donations"],
+                ["/contact", "nav.contact"],
+              ].map(([path, key]) => (
+                <Link
+                  key={path}
+                  to={path}
+                  className="text-sm hover:text-secondary transition-smooth"
+                >
+                  {t(key as TranslationKey)}
+                </Link>
+              ))}
             </nav>
           </div>
 
@@ -106,10 +89,10 @@ const Footer = () => {
                     rel="noopener noreferrer"
                     className="inline-flex items-center"
                   >
-                    <p className="text-sm">Nagasaki City</p>
+                    <p className="text-sm">{tr("Nagasaki City")}</p>
                   </a>
                   <p className="text-sm text-primary-foreground/80">
-                    Nagasaki Prefecture, Japan
+                    {tr("Nagasaki Prefecture, Japan")}
                   </p>
                 </div>
               </div>
@@ -146,8 +129,8 @@ const Footer = () => {
                   key={p.name}
                   className="flex justify-between items-center text-sm"
                 >
-                  <span>{p.name}</span>
-                  <span className="text-secondary tabular-nums">{p.time}</span>
+                  <span>{tr(p.name)}</span>
+                  <span className="text-secondary tabular-nums">{tr(p.time)}</span>
                 </div>
               ))}
             </div>
@@ -170,7 +153,7 @@ const Footer = () => {
             <div className="flex items-center space-x-2 text-sm">
               <Heart className="h-4 w-4 text-secondary" />
               <span className="text-primary-foreground/80">
-                Built with love for the Muslim community
+                {tr("Built with love for the Muslim community")}
               </span>
             </div>
           </div>

@@ -1,3 +1,4 @@
+import { useLanguage } from "@/i18n/LanguageProvider";
 /**
  * Azkar (Morning & Evening Remembrances) Component
  * Displays daily Islamic remembrances and supplications
@@ -66,6 +67,7 @@ const eveningAzkar: AzkarItem[] = [
 ];
 
 const AzkarSection = () => {
+  const { tr } = useLanguage();
   const [activeTab, setActiveTab] = useState('morning');
   const currentHour = new Date().getHours();
   const isMorning = currentHour >= 6 && currentHour < 12;
@@ -97,26 +99,26 @@ const AzkarSection = () => {
             {/* Arabic Text */}
             <div className="bg-primary/5 p-4 rounded-lg">
               <p className="text-right text-xl font-arabic text-foreground leading-relaxed">
-                {item.arabic}
+                {tr(item.arabic)}
               </p>
             </div>
             
             {/* Transliteration */}
             <div className="space-y-2">
               <p className="text-sm italic text-muted-foreground">
-                <strong>Pronunciation:</strong> {item.transliteration}
+                <strong>{tr("Pronunciation:")}</strong> {tr(item.transliteration)}
               </p>
               
               {/* Translation */}
               <p className="text-sm text-foreground">
-                <strong>Meaning:</strong> {item.translation}
+                <strong>{tr("Meaning:")}</strong> {tr(item.translation)}
               </p>
               
               {/* Benefits */}
               <div className="flex items-start space-x-2">
                 <Heart className="h-4 w-4 text-secondary mt-0.5 flex-shrink-0" />
                 <p className="text-xs text-secondary">
-                  <strong>Benefits:</strong> {item.benefits}
+                  <strong>{tr("Benefits:")}</strong> {tr(item.benefits)}
                 </p>
               </div>
             </div>
@@ -133,7 +135,7 @@ const AzkarSection = () => {
           <div className="bg-primary/10 p-2 rounded-lg">
             <BookOpen className="h-6 w-6 text-primary" />
           </div>
-          <span>Daily Azkar (Remembrances)</span>
+          <span>{tr("Daily Azkar (Remembrances)")}</span>
           {(isMorning || isEvening) && (
             <Badge variant="secondary" className="animate-pulse-slow">
               {isMorning ? 'Morning Time' : 'Evening Time'}
@@ -147,11 +149,11 @@ const AzkarSection = () => {
           <TabsList className="grid w-full grid-cols-2">
             <TabsTrigger value="morning" className="flex items-center space-x-2">
               <Sunrise className="h-4 w-4" />
-              <span>Morning</span>
+              <span>{tr("Morning")}</span>
             </TabsTrigger>
             <TabsTrigger value="evening" className="flex items-center space-x-2">
               <Sunset className="h-4 w-4" />
-              <span>Evening</span>
+              <span>{tr("Evening")}</span>
             </TabsTrigger>
           </TabsList>
           

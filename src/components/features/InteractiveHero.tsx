@@ -11,20 +11,19 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Link } from "react-router-dom";
 import { getNextPrayer } from "@/utils/prayerTimes";
-import { getIslamicInfo } from "@/utils/hijriDate";
+import { formatHijri } from "@/utils/hijriDate";
+import { useLanguage } from "@/i18n/LanguageProvider";
+import { announcement, isAnnouncementVisible } from "@/config/announcement";
 
 const InteractiveHero = () => {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const [isVisible, setIsVisible] = useState(false);
-  const [islamicInfo, setIslamicInfo] = useState<Awaited<
-    ReturnType<typeof getIslamicInfo>
-  > | null>(null);
+  const { tx, tr, lang } = useLanguage();
   const nextPrayer = getNextPrayer();
 
   useEffect(() => {
     setIsVisible(true);
 
-    getIslamicInfo().then(setIslamicInfo);
 
     const handleMouseMove = (e: MouseEvent) => {
       setMousePosition({
@@ -87,31 +86,28 @@ const InteractiveHero = () => {
             <div className="space-y-3 py-8">
               <div className="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-sm hover-lift card-interactive rounded-full px-4 py-2 animate-glow">
                 <Calendar className="h-4 w-4 text-secondary" />
-                {islamicInfo && islamicInfo.hijri ? (
-                  <span className="text-secondary text-sm font-medium">
-                    {islamicInfo.hijri.day} {islamicInfo.hijri.month}{" "}
-                    {islamicInfo.hijri.year}
-                  </span>
-                ) : (
-                  <span>Loading...</span>
-                )}
+                <span className="text-secondary text-sm font-medium">
+                  {formatHijri(new Date(), lang)}
+                </span>
               </div>
 
               <h1 className="text-6xl md:text-8xl font-bold leading-tight text-white">
-                Welcome to
+                {tx({ en: "Welcome to", ja: "ようこそ", id: "Selamat datang di" })}
                 <span className="block text-shimmer animate-gradient bg-gradient-to-r from-secondary via-white to-secondary bg-clip-text text-transparent">
                   Nagasaki Mosque
                 </span>
               </h1>
 
               <p className="text-2xl md:text-3xl text-white/90 font-medium">
-                長崎モスクへようこそ
+                {lang === "ja" ? "Welcome to Nagasaki Mosque" : "長崎モスクへようこそ"}
               </p>
 
               <p className="text-lg text-white/80 max-w-xl leading-relaxed">
-                A sacred sanctuary where faith meets community in the heart of
-                Nagasaki, Japan. Join us in worship, learning, and spiritual
-                growth.
+                {tx({
+                  en: "A place of worship and community in Nagasaki, the City of Peace. Everyone is welcome: join us in prayer, learning and friendship.",
+                  ja: "平和の街・長崎にある、礼拝と交流の場です。どなたでも歓迎します。礼拝、学び、交流にぜひご参加ください。",
+                  id: "Tempat ibadah dan kebersamaan di Nagasaki, Kota Perdamaian. Semua orang disambut: bergabunglah bersama kami dalam ibadah, belajar, dan persaudaraan.",
+                })}
               </p>
             </div>
 
@@ -120,13 +116,13 @@ const InteractiveHero = () => {
               <Card className="bg-white/10 backdrop-blur-sm border-white/20 hover-lift">
                 <div className="p-4 text-center">
                   <div className="text-2xl font-bold text-white">5</div>
-                  <div className="text-sm text-white/80">Daily Prayers</div>
+                  <div className="text-sm text-white/80">{tx({ en: "Daily Prayers", ja: "毎日の礼拝", id: "Salat Harian" })}</div>
                 </div>
               </Card>
               <Card className="bg-white/10 backdrop-blur-sm border-white/20 hover-lift">
                 <div className="p-4 text-center">
                   <div className="text-2xl font-bold text-white">300+</div>
-                  <div className="text-sm text-white/80">Community Members</div>
+                  <div className="text-sm text-white/80">{tx({ en: "Community Members", ja: "コミュニティのメンバー", id: "Anggota Komunitas" })}</div>
                 </div>
               </Card>
             </div>
@@ -139,7 +135,7 @@ const InteractiveHero = () => {
                 className="bg-secondary hover:bg-secondary-light text-secondary-foreground font-semibold transition-smooth shadow-gold hover-lift group"
               >
                 <Link to="/about" className="inline-flex items-center">
-                  Discover Our Story
+                  {tx({ en: "Discover Our Story", ja: "私たちについて", id: "Kenali Kami" })}
                   <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
                 </Link>
               </Button>
@@ -152,7 +148,7 @@ const InteractiveHero = () => {
               >
                 <Link to="/prayer-times" className="inline-flex items-center">
                   <Clock className="mr-2 h-5 w-5 group-hover:rotate-12 transition-transform" />
-                  Prayer Times
+                  {tx({ en: "Prayer Times", ja: "礼拝時間", id: "Jadwal Salat" })}
                 </Link>
               </Button>
             </div>
@@ -173,9 +169,9 @@ const InteractiveHero = () => {
                       <Clock className="h-6 w-6 text-secondary animate-pulse-slow" />
                     </div>
                     <div>
-                      <h3 className="text-white font-semibold">Next Prayer</h3>
+                      <h3 className="text-white font-semibold">{tx({ en: "Next Prayer", ja: "次の礼拝", id: "Salat Berikutnya" })}</h3>
                       <p className="text-white/80 text-sm">
-                        Stay connected with Allah
+                        {tx({ en: "Stay connected with Allah", ja: "アッラーとのつながりを", id: "Tetap terhubung dengan Allah" })}
                       </p>
                     </div>
                   </div>
@@ -183,7 +179,7 @@ const InteractiveHero = () => {
                   <div className="space-y-2">
                     <div className="flex items-center justify-between">
                       <span className="text-secondary font-medium">
-                        {nextPrayer.name}
+                        {tr(nextPrayer.name)}
                       </span>
                       <span className="text-white text-lg font-bold">
                         {nextPrayer.time}
@@ -201,15 +197,15 @@ const InteractiveHero = () => {
 
             {/* Quick Actions Grid */}
             <div className="grid grid-cols-2 gap-4">
-              <Link to="/contact">
+              <Link to="/visit">
                 <Card className="bg-white/10 backdrop-blur-md border-white/20 hover-lift card-interactive group">
                   <div className="p-4 text-center space-y-2">
                     <div className="bg-primary/20 p-3 rounded-lg mx-auto w-fit group-hover:scale-110 transition-transform">
                       <MapPin className="h-8 w-8 text-primary-dark drop-shadow-md" />
                     </div>
                     <div>
-                      <p className="text-white font-medium">Visit Us</p>
-                      <p className="text-white/70 text-xs">Nagasaki City</p>
+                      <p className="text-white font-medium">{tx({ en: "Visit Us", ja: "見学案内", id: "Kunjungi Kami" })}</p>
+                      <p className="text-white/70 text-xs">{tx({ en: "Nagasaki City", ja: "長崎市", id: "Kota Nagasaki" })}</p>
                     </div>
                   </div>
                 </Card>
@@ -221,45 +217,41 @@ const InteractiveHero = () => {
                       <Play className="h-8 w-8 text-accent-dark drop-shadow-md" />
                     </div>
                     <div>
-                      <p className="text-white font-medium">Watch Video</p>
-                      <p className="text-white/70 text-xs">Our Story</p>
+                      <p className="text-white font-medium">{tx({ en: "Watch Video", ja: "動画を見る", id: "Tonton Video" })}</p>
+                      <p className="text-white/70 text-xs">{tx({ en: "Our Story", ja: "私たちの歩み", id: "Kisah Kami" })}</p>
                     </div>
                   </div>
                 </Card>
               </Link>
             </div>
 
-            {/* Special Announcement */}
-            <Card
-              className="bg-gradient-to-r 
-                 from-secondary/10 to-primary/10 
-                 dark:from-secondary/20 dark:to-primary/20 
-                 backdrop-blur-md 
-                 border border-secondary/20 dark:border-secondary/30 
-                 animate-glow bg-white/10"
-            >
-              <div className="p-6 text-center space-y-3">
-                <div className="flex items-center justify-center space-x-2">
-                  <Sparkles className="h-5 w-5 text-secondary animate-bounce-gentle" />
-                  <span className="text-secondary font-medium">
-                    Special Events
-                  </span>
-                  <Sparkles className="h-5 w-5 text-secondary animate-bounce-gentle" />
+            {/* Announcement (edit in src/config/announcement.ts) */}
+            {isAnnouncementVisible() && (
+              <Card
+                className="bg-gradient-to-r 
+                   from-secondary/10 to-primary/10 
+                   dark:from-secondary/20 dark:to-primary/20 
+                   backdrop-blur-md 
+                   border border-secondary/20 dark:border-secondary/30 
+                   animate-glow bg-white/10"
+              >
+                <div className="p-6 text-center space-y-3">
+                  <div className="flex items-center justify-center space-x-2">
+                    <Sparkles className="h-5 w-5 text-secondary animate-bounce-gentle" />
+                    <span className="text-secondary font-medium">
+                      {tx(announcement.label)}
+                    </span>
+                    <Sparkles className="h-5 w-5 text-secondary animate-bounce-gentle" />
+                  </div>
+                  <p className="text-gray-900 dark:text-white text-lg font-bold">
+                    {tx(announcement.text)}
+                  </p>
+                  <Button asChild size="sm" variant="secondary" className="hover-scale-hover">
+                    <Link to={announcement.link}>{tx(announcement.button)}</Link>
+                  </Button>
                 </div>
-                <p className="text-gray-900 dark:text-white text-lg font-bold">
-                  Participation in the 27th Nagasaki International Festival on
-                  Monday, December 14, from 11:00 AM to 4:00 PM.
-                </p>
-                <Button
-                  asChild
-                  size="sm"
-                  variant="secondary"
-                  className="hover-scale-hover"
-                >
-                  <Link to="/events">Learn More</Link>
-                </Button>
-              </div>
-            </Card>
+              </Card>
+            )}
           </div>
         </div>
       </div>

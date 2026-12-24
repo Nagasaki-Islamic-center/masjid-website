@@ -1,8 +1,10 @@
+import { useLanguage } from "@/i18n/LanguageProvider";
 import { Calendar, Moon, Sun, Clock, Star } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
-import { getIslamicInfo } from "@/utils/hijriDate"; // تأكد من المسار الصحيح
+import { getIslamicInfo } from "@/utils/hijriDate";
+import { getTodayAdhanTimes, formatJapanTime } from "@/utils/prayerTimes";
 import { useEffect, useState } from "react";
 
 interface FastingDay {
@@ -14,6 +16,7 @@ interface FastingDay {
 }
 
 const FastingInfo = () => {
+  const { tr } = useLanguage();
   const [islamicInfo, setIslamicInfo] = useState<Awaited<
     ReturnType<typeof getIslamicInfo>
   > | null>(null);
@@ -104,14 +107,14 @@ const FastingInfo = () => {
           <div className="bg-primary/10 p-2 rounded-lg">
             <Moon className="h-6 w-6 text-primary" />
           </div>
-          <span>Fasting Information</span>
+          <span>{tr("Fasting Information")}</span>
         </CardTitle>
       </CardHeader>
 
       <CardContent className="space-y-6">
         {/* Current Fasting Status */}
         <div className="space-y-4">
-          <h4 className="font-medium text-foreground">Today's Status</h4>
+          <h4 className="font-medium text-foreground">{tr("Today's Status")}</h4>
 
           <Card
             className={`bg-${currentStatus.color}/5 border-${currentStatus.color}/20`}
@@ -126,7 +129,7 @@ const FastingInfo = () => {
                 <div className="flex-1">
                   <div className="flex items-center space-x-2">
                     <span className="font-medium text-foreground">
-                      {currentStatus.status}
+                      {tr(currentStatus.status)}
                     </span>
                     {(isRamadan || isMonday || isThursday || isWhiteDay) && (
                       <Badge
@@ -138,7 +141,7 @@ const FastingInfo = () => {
                     )}
                   </div>
                   <p className="text-sm text-muted-foreground">
-                    {currentStatus.description}
+                    {tr(currentStatus.description)}
                   </p>
                 </div>
               </div>
@@ -151,17 +154,17 @@ const FastingInfo = () => {
         {/* Fasting Times (if applicable) */}
         {(isRamadan || isMonday || isThursday || isWhiteDay) && (
           <div className="space-y-4">
-            <h4 className="font-medium text-foreground">Fasting Times</h4>
+            <h4 className="font-medium text-foreground">{tr("Fasting Times")}</h4>
 
             <div className="grid grid-cols-2 gap-3">
               <Card className="bg-muted/30">
                 <CardContent className="p-3 text-center">
                   <div className="flex items-center justify-center space-x-2 mb-1">
                     <Sun className="h-4 w-4 text-orange-500" />
-                    <span className="text-sm font-medium">Suhur Ends</span>
+                    <span className="text-sm font-medium">{tr("Suhur Ends")}</span>
                   </div>
-                  <div className="text-lg font-bold text-primary">4:42</div>
-                  <div className="text-xs text-muted-foreground">Fajr Time</div>
+                  <div className="text-lg font-bold text-primary">{formatJapanTime(getTodayAdhanTimes().fajr)}</div>
+                  <div className="text-xs text-muted-foreground">{tr("Fajr Time")}</div>
                 </CardContent>
               </Card>
 
@@ -169,11 +172,11 @@ const FastingInfo = () => {
                 <CardContent className="p-3 text-center">
                   <div className="flex items-center justify-center space-x-2 mb-1">
                     <Moon className="h-4 w-4 text-blue-500" />
-                    <span className="text-sm font-medium">Iftar Time</span>
+                    <span className="text-sm font-medium">{tr("Iftar Time")}</span>
                   </div>
-                  <div className="text-lg font-bold text-primary">6:20 PM</div>
+                  <div className="text-lg font-bold text-primary">{formatJapanTime(getTodayAdhanTimes().maghrib)}</div>
                   <div className="text-xs text-muted-foreground">
-                    Maghrib Time
+                    {tr("Maghrib Time")}
                   </div>
                 </CardContent>
               </Card>
@@ -185,7 +188,7 @@ const FastingInfo = () => {
 
         {/* Upcoming Special Fasting Days */}
         <div className="space-y-4">
-          <h4 className="font-medium text-foreground">Upcoming Special Days</h4>
+          <h4 className="font-medium text-foreground">{tr("Upcoming Special Days")}</h4>
 
           <div className="space-y-3">
             {upcomingFastingDays.map((day, index) => (
@@ -198,7 +201,7 @@ const FastingInfo = () => {
                     <div className="space-y-1 flex-1">
                       <div className="flex items-center space-x-2">
                         <span className="font-medium text-foreground">
-                          {day.name}
+                          {tr(day.name)}
                         </span>
                         <Badge
                           variant={
@@ -206,17 +209,17 @@ const FastingInfo = () => {
                           }
                           className="text-xs"
                         >
-                          {day.type}
+                          {tr(day.type)}
                         </Badge>
                       </div>
                       <p className="text-lg text-primary font-arabic">
-                        {day.arabicName}
+                        {tr(day.arabicName)}
                       </p>
                       <p className="text-sm text-muted-foreground">
-                        {day.date}
+                        {tr(day.date)}
                       </p>
                       <p className="text-sm text-muted-foreground">
-                        {day.description}
+                        {tr(day.description)}
                       </p>
                     </div>
                     <Calendar className="h-5 w-5 text-muted-foreground flex-shrink-0 mt-1" />
@@ -233,13 +236,10 @@ const FastingInfo = () => {
             <Star className="h-5 w-5 text-secondary mt-0.5 flex-shrink-0" />
             <div className="space-y-2">
               <p className="text-sm font-medium text-foreground">
-                Fasting Etiquette Reminder
+                {tr("Fasting Etiquette Reminder")}
               </p>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Remember to have the intention (niyyah) for fasting before Fajr,
-                eat suhur (pre-dawn meal), break fast at Maghrib time, and
-                increase in dhikr, Quran recitation, and charitable acts during
-                fasting days.
+                {tr("Remember to have the intention (niyyah) for fasting before Fajr, eat suhur (pre-dawn meal), break fast at Maghrib time, and increase in dhikr, Quran recitation, and charitable acts during fasting days.")}
               </p>
             </div>
           </div>

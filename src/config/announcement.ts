@@ -1,0 +1,31 @@
+import type { Localized } from "@/i18n/LanguageProvider";
+
+/*
+ * The announcement card on the home page (right side of the top banner).
+ * To change it, edit the text below. To hide it, set `show: false`.
+ * `until` (optional, YYYY-MM-DD) hides it automatically after that date.
+ */
+export const announcement: {
+  show: boolean;
+  until?: string;
+  label: Localized;
+  text: Localized;
+  button: Localized;
+  link: string;
+} = {
+  show: true,
+  label: { en: "Islam & Peace", ja: "イスラームと平和", id: "Islam & Perdamaian" },
+  text: {
+    en: "From Nagasaki, the City of Peace: learn what salam means in Islam, and visit us.",
+    ja: "平和の街・長崎から。イスラームの「サラーム（平安）」について知り、モスクを訪れてみませんか。",
+    id: "Dari Nagasaki, Kota Perdamaian: kenali makna salam dalam Islam, dan kunjungi kami.",
+  },
+  button: { en: "Read more", ja: "詳しく見る", id: "Selengkapnya" },
+  link: "/islam-and-peace",
+};
+
+export const isAnnouncementVisible = (now: Date = new Date()) => {
+  if (!announcement.show) return false;
+  if (!announcement.until) return true;
+  return now <= new Date(`${announcement.until}T23:59:59+09:00`);
+};

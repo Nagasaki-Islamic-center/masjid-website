@@ -1,3 +1,4 @@
+import { useLanguage } from "@/i18n/LanguageProvider";
 import React, { useState, useMemo } from "react";
 import {
   AlertTriangle,
@@ -38,6 +39,7 @@ import { Input } from "@/components/ui/input";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 const Boycott = () => {
+  const { tr } = useLanguage();
   const [searchTerm, setSearchTerm] = useState("");
   const [activeCategory, setActiveCategory] = useState("all");
 
@@ -78,15 +80,14 @@ const Boycott = () => {
         <div className="container mx-auto text-center space-y-6 relative z-10">
           <div className="inline-flex items-center space-x-2 bg-white/20 backdrop-blur-sm rounded-full px-6 py-3 mb-6">
             <AlertTriangle className="h-5 w-5 text-amber-300" />
-            <span className="font-medium">Community Awareness</span>
+            <span className="font-medium">{tr("Community Awareness")}</span>
           </div>
 
           <h1 className="text-5xl md:text-6xl font-bold animate-fade-in">
-            Ethical Consumerism
+            {tr("Ethical Consumerism")}
           </h1>
           <p className="text-xl text-white/90 max-w-3xl mx-auto animate-slide-up">
-            Making a difference through our daily choices - A guide to ethical
-            alternatives in Japan
+            {tr("Making a difference through our daily choices - A guide to ethical alternatives in Japan")}
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mt-8 animate-slide-up">
@@ -98,7 +99,7 @@ const Boycott = () => {
               }
             >
               <ShoppingBag className="mr-2 h-5 w-5" />
-              View Companies List
+              {tr("View Companies List")}
             </Button>
             <Button
               size="lg"
@@ -109,7 +110,7 @@ const Boycott = () => {
               }
             >
               <CheckCircle className="mr-2 h-5 w-5" />
-              Ethical Alternatives
+              {tr("Ethical Alternatives")}
             </Button>
           </div>
         </div>
@@ -120,11 +121,10 @@ const Boycott = () => {
         <div className="container mx-auto max-w-4xl">
           <div className="text-center mb-12 animate-fade-in">
             <h2 className="text-4xl font-bold text-foreground mb-4">
-              Why Ethical Consumerism Matters
+              {tr("Why Ethical Consumerism Matters")}
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Our spending choices have power. By supporting ethical companies,
-              we contribute to a more just world.
+              {tr("Our spending choices have power. By supporting ethical companies, we contribute to a more just world.")}
             </p>
           </div>
 
@@ -134,12 +134,11 @@ const Boycott = () => {
                 <div className="bg-rose-100 dark:bg-rose-950/30 p-3 rounded-full w-fit mx-auto">
                   <Heart className="h-8 w-8 text-rose-600 mx-auto" />
                 </div>
-                <CardTitle>Moral Responsibility</CardTitle>
+                <CardTitle>{tr("Moral Responsibility")}</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground">
-                  As Muslims, we have a responsibility to avoid supporting
-                  oppression and injustice with our wealth.
+                  {tr("As Muslims, we have a responsibility to avoid supporting oppression and injustice with our wealth.")}
                 </p>
               </CardContent>
             </Card>
@@ -149,12 +148,11 @@ const Boycott = () => {
                 <div className="bg-amber-100 dark:bg-amber-950/30 p-3 rounded-full w-fit mx-auto">
                   <Globe className="h-8 w-8 text-amber-600 mx-auto" />
                 </div>
-                <CardTitle>Economic Impact</CardTitle>
+                <CardTitle>{tr("Economic Impact")}</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground">
-                  Collective boycotts have historically proven effective in
-                  creating economic pressure for change.
+                  {tr("Collective boycotts have historically proven effective in creating economic pressure for change.")}
                 </p>
               </CardContent>
             </Card>
@@ -164,12 +162,11 @@ const Boycott = () => {
                 <div className="bg-green-100 dark:bg-green-950/30 p-3 rounded-full w-fit mx-auto">
                   <Users className="h-8 w-8 text-green-600 mx-auto" />
                 </div>
-                <CardTitle>Community Empowerment</CardTitle>
+                <CardTitle>{tr("Community Empowerment")}</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground">
-                  Supporting local and ethical businesses strengthens our
-                  community and promotes fair practices.
+                  {tr("Supporting local and ethical businesses strengthens our community and promotes fair practices.")}
                 </p>
               </CardContent>
             </Card>
@@ -179,7 +176,7 @@ const Boycott = () => {
             <CardHeader>
               <CardTitle className="flex items-center">
                 <Info className="h-5 w-5 mr-2 text-rose-600" />
-                Islamic Perspective on Boycott
+                {tr("Islamic Perspective on Boycott")}
               </CardTitle>
             </CardHeader>
             <CardContent>
@@ -200,11 +197,10 @@ const Boycott = () => {
         <div className="container mx-auto max-w-6xl">
           <div className="text-center mb-12 animate-fade-in">
             <h2 className="text-4xl font-bold text-foreground mb-4">
-              Companies to Avoid
+              {tr("Companies to Avoid")}
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              These companies have documented connections to or support for
-              Israeli operations.
+              {tr("These companies have documented connections to or support for Israeli operations.")}
             </p>
           </div>
 
@@ -213,7 +209,7 @@ const Boycott = () => {
             <div className="relative max-w-2xl mx-auto">
               <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-muted-foreground h-4 w-4" />
               <Input
-                placeholder="Search companies or brands..."
+                placeholder={tr("Search companies or brands...")}
                 className="pl-10"
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
@@ -227,28 +223,28 @@ const Boycott = () => {
                 onClick={() => setActiveCategory("all")}
               >
                 <Filter className="h-3 w-3 mr-1" />
-                All Categories
+                {tr("All Categories")}
               </Badge>
               <Badge
                 variant={activeCategory === "direct" ? "default" : "outline"}
                 className="cursor-pointer"
                 onClick={() => setActiveCategory("direct")}
               >
-                Direct Support
+                {tr("Direct Support")}
               </Badge>
               <Badge
                 variant={activeCategory === "parent" ? "default" : "outline"}
                 className="cursor-pointer"
                 onClick={() => setActiveCategory("parent")}
               >
-                Parent Companies
+                {tr("Parent Companies")}
               </Badge>
               <Badge
                 variant={activeCategory === "japan" ? "default" : "outline"}
                 className="cursor-pointer"
                 onClick={() => setActiveCategory("japan")}
               >
-                In Japan
+                {tr("In Japan")}
               </Badge>
             </div>
           </div>
@@ -259,10 +255,10 @@ const Boycott = () => {
             className="animate-fade-in"
           >
             {/* <TabsList className="grid w-full grid-cols-4 mb-8">
-              <TabsTrigger value="all">All Companies</TabsTrigger>
-              <TabsTrigger value="direct">Direct Support</TabsTrigger>
-              <TabsTrigger value="parent">Parent Companies</TabsTrigger>
-              <TabsTrigger value="japan">In Japan</TabsTrigger>
+              <TabsTrigger value="all">{tr("All Companies")}</TabsTrigger>
+              <TabsTrigger value="direct">{tr("Direct Support")}</TabsTrigger>
+              <TabsTrigger value="parent">{tr("Parent Companies")}</TabsTrigger>
+              <TabsTrigger value="japan">{tr("In Japan")}</TabsTrigger>
             </TabsList> */}
 
             <TabsContent value="all" className="space-y-6">
@@ -275,7 +271,7 @@ const Boycott = () => {
               ) : (
                 <div className="text-center py-12">
                   <p className="text-muted-foreground">
-                    No companies found matching your search.
+                    {tr("No companies found matching your search.")}
                   </p>
                 </div>
               )}
@@ -284,12 +280,10 @@ const Boycott = () => {
             <TabsContent value="direct" className="space-y-6">
               <div className="mb-6">
                 <h3 className="text-xl font-semibold mb-2">
-                  Companies Providing Direct Support
+                  {tr("Companies Providing Direct Support")}
                 </h3>
                 <p className="text-muted-foreground">
-                  These companies provide direct financial, material, or
-                  strategic support to Israeli military operations or illegal
-                  settlements.
+                  {tr("These companies provide direct financial, material, or strategic support to Israeli military operations or illegal settlements.")}
                 </p>
               </div>
 
@@ -302,7 +296,7 @@ const Boycott = () => {
               ) : (
                 <div className="text-center py-12">
                   <p className="text-muted-foreground">
-                    No direct support companies found.
+                    {tr("No direct support companies found.")}
                   </p>
                 </div>
               )}
@@ -311,11 +305,10 @@ const Boycott = () => {
             <TabsContent value="parent" className="space-y-6">
               <div className="mb-6">
                 <h3 className="text-xl font-semibold mb-2">
-                  Parent Companies with Israeli Ties
+                  {tr("Parent Companies with Israeli Ties")}
                 </h3>
                 <p className="text-muted-foreground">
-                  These parent companies own subsidiaries that operate in
-                  illegal settlements or have significant investments in Israel.
+                  {tr("These parent companies own subsidiaries that operate in illegal settlements or have significant investments in Israel.")}
                 </p>
               </div>
 
@@ -328,7 +321,7 @@ const Boycott = () => {
               ) : (
                 <div className="text-center py-12">
                   <p className="text-muted-foreground">
-                    No parent companies found.
+                    {tr("No parent companies found.")}
                   </p>
                 </div>
               )}
@@ -337,11 +330,10 @@ const Boycott = () => {
             <TabsContent value="japan" className="space-y-6">
               <div className="mb-6">
                 <h3 className="text-xl font-semibold mb-2">
-                  Companies Widely Available in Japan
+                  {tr("Companies Widely Available in Japan")}
                 </h3>
                 <p className="text-muted-foreground">
-                  These companies have significant presence in Japan, making it
-                  important to be aware of their affiliations.
+                  {tr("These companies have significant presence in Japan, making it important to be aware of their affiliations.")}
                 </p>
               </div>
 
@@ -354,7 +346,7 @@ const Boycott = () => {
               ) : (
                 <div className="text-center py-12">
                   <p className="text-muted-foreground">
-                    No companies with Japan presence found.
+                    {tr("No companies with Japan presence found.")}
                   </p>
                 </div>
               )}
@@ -371,11 +363,10 @@ const Boycott = () => {
         <div className="container mx-auto max-w-6xl">
           <div className="text-center mb-12 animate-fade-in">
             <h2 className="text-4xl font-bold text-foreground mb-4">
-              Ethical Alternatives in Japan
+              {tr("Ethical Alternatives in Japan")}
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Discover local and ethical alternatives available in Japan that
-              align with our values.
+              {tr("Discover local and ethical alternatives available in Japan that align with our values.")}
             </p>
           </div>
 
@@ -388,8 +379,8 @@ const Boycott = () => {
                   >
                     <alternative.icon className="h-6 w-6 text-white" />
                   </div>
-                  <CardTitle>{alternative.category}</CardTitle>
-                  <CardDescription>{alternative.description}</CardDescription>
+                  <CardTitle>{tr(alternative.category)}</CardTitle>
+                  <CardDescription>{tr(alternative.description)}</CardDescription>
                 </CardHeader>
                 <CardContent>
                   <div className="space-y-4">
@@ -399,9 +390,9 @@ const Boycott = () => {
                         className="flex items-center justify-between p-3 bg-muted rounded-lg"
                       >
                         <div>
-                          <p className="font-medium">{option.name}</p>
+                          <p className="font-medium">{tr(option.name)}</p>
                           <p className="text-sm text-muted-foreground">
-                            {option.description}
+                            {tr(option.description)}
                           </p>
                         </div>
                         <CheckCircle className="h-5 w-5 text-green-500 flex-shrink-0" />
@@ -413,7 +404,7 @@ const Boycott = () => {
                     <div className="mt-4 p-3 bg-amber-50 dark:bg-amber-950/20 rounded-lg">
                       <p className="text-sm text-amber-800 dark:text-amber-300 flex items-center">
                         <Star className="h-4 w-4 mr-1" />
-                        <span>{alternative.localTips}</span>
+                        <span>{tr(alternative.localTips)}</span>
                       </p>
                     </div>
                   )}
@@ -426,15 +417,12 @@ const Boycott = () => {
             <CardHeader>
               <CardTitle className="flex items-center text-green-800 dark:text-green-300">
                 <CheckCircle className="h-5 w-5 mr-2" />
-                Supporting Local Japanese Businesses
+                {tr("Supporting Local Japanese Businesses")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <p className="text-muted-foreground mb-4">
-                Japan has many wonderful local businesses that produce
-                high-quality products. By choosing local alternatives, we not
-                only avoid supporting oppression but also contribute to the
-                Japanese economy and foster community relationships.
+                {tr("Japan has many wonderful local businesses that produce high-quality products. By choosing local alternatives, we not only avoid supporting oppression but also contribute to the Japanese economy and foster community relationships.")}
               </p>
             </CardContent>
           </Card>
@@ -445,7 +433,7 @@ const Boycott = () => {
       <section className="py-16 px-4 bg-gradient-to-r from-rose-800 to-rose-600 text-white">
         <div className="container mx-auto max-w-4xl text-center">
           <h2 className="text-4xl font-bold mb-6 animate-fade-in">
-            Take Action Today
+            {tr("Take Action Today")}
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12 animate-fade-in">
@@ -453,10 +441,9 @@ const Boycott = () => {
               <div className="bg-white/20 p-4 rounded-full w-fit mx-auto">
                 <span className="text-2xl font-bold">1</span>
               </div>
-              <h3 className="text-xl font-semibold">Educate Yourself</h3>
+              <h3 className="text-xl font-semibold">{tr("Educate Yourself")}</h3>
               <p className="text-white/90">
-                Learn about companies and their affiliations to make informed
-                choices.
+                {tr("Learn about companies and their affiliations to make informed choices.")}
               </p>
             </div>
 
@@ -464,9 +451,9 @@ const Boycott = () => {
               <div className="bg-white/20 p-4 rounded-full w-fit mx-auto">
                 <span className="text-2xl font-bold">2</span>
               </div>
-              <h3 className="text-xl font-semibold">Choose Alternatives</h3>
+              <h3 className="text-xl font-semibold">{tr("Choose Alternatives")}</h3>
               <p className="text-white/90">
-                Select ethical alternatives for your daily needs and purchases.
+                {tr("Select ethical alternatives for your daily needs and purchases.")}
               </p>
             </div>
 
@@ -474,10 +461,9 @@ const Boycott = () => {
               <div className="bg-white/20 p-4 rounded-full w-fit mx-auto">
                 <span className="text-2xl font-bold">3</span>
               </div>
-              <h3 className="text-xl font-semibold">Spread Awareness</h3>
+              <h3 className="text-xl font-semibold">{tr("Spread Awareness")}</h3>
               <p className="text-white/90">
-                Share this knowledge with family, friends, and community
-                members.
+                {tr("Share this knowledge with family, friends, and community members.")}
               </p>
             </div>
           </div>
@@ -488,15 +474,15 @@ const Boycott = () => {
       <section className="py-16 px-4 bg-muted">
         <div className="container mx-auto max-w-4xl">
           <h2 className="text-4xl font-bold text-center mb-12 animate-fade-in">
-            Additional Resources
+            {tr("Additional Resources")}
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 animate-fade-in">
             <Card className="hover-lift">
               <CardHeader>
-                <CardTitle>Community Initiatives</CardTitle>
+                <CardTitle>{tr("Community Initiatives")}</CardTitle>
                 <CardDescription>
-                  Local programs and activities in Nagasaki
+                  {tr("Local programs and activities in Nagasaki")}
                 </CardDescription>
               </CardHeader>
               <CardContent>
@@ -504,27 +490,27 @@ const Boycott = () => {
                   <li className="flex items-start">
                     <Users className="h-5 w-5 mr-3 mt-0.5 text-muted-foreground" />
                     <div>
-                      <p className="font-medium">Ethical Consumer Workshop</p>
+                      <p className="font-medium">{tr("Ethical Consumer Workshop")}</p>
                       <p className="text-sm text-muted-foreground">
-                        Every first Saturday of the month at Nagasaki Mosque
+                        {tr("Every first Saturday of the month at Nagasaki Mosque")}
                       </p>
                     </div>
                   </li>
                   <li className="flex items-start">
                     <Calendar className="h-5 w-5 mr-3 mt-0.5 text-muted-foreground" />
                     <div>
-                      <p className="font-medium">Local Market Tours</p>
+                      <p className="font-medium">{tr("Local Market Tours")}</p>
                       <p className="text-sm text-muted-foreground">
-                        Guided tours to discover ethical Japanese brands
+                        {tr("Guided tours to discover ethical Japanese brands")}
                       </p>
                     </div>
                   </li>
                   <li className="flex items-start">
                     <BookOpen className="h-5 w-5 mr-3 mt-0.5 text-muted-foreground" />
                     <div>
-                      <p className="font-medium">Educational Seminars</p>
+                      <p className="font-medium">{tr("Educational Seminars")}</p>
                       <p className="text-sm text-muted-foreground">
-                        Learn about Islamic principles of ethical consumption
+                        {tr("Learn about Islamic principles of ethical consumption")}
                       </p>
                     </div>
                   </li>
@@ -534,9 +520,9 @@ const Boycott = () => {
 
             <Card className="hover-lift">
               <CardHeader>
-                <CardTitle>Community Support</CardTitle>
+                <CardTitle>{tr("Community Support")}</CardTitle>
                 <CardDescription>
-                  Get involved with local initiatives
+                  {tr("Get involved with local initiatives")}
                 </CardDescription>
               </CardHeader>
               <CardContent>
@@ -545,10 +531,10 @@ const Boycott = () => {
                     <MapPin className="h-5 w-5 mr-3 mt-0.5 text-muted-foreground" />
                     <div>
                       <p className="font-medium">
-                        Nagasaki Muslim Community Group
+                        {tr("Nagasaki Muslim Community Group")}
                       </p>
                       <p className="text-sm text-muted-foreground">
-                        Weekly meetings at the mosque community center
+                        {tr("Weekly meetings at the mosque community center")}
                       </p>
                     </div>
                   </li>
@@ -556,19 +542,19 @@ const Boycott = () => {
                     <Heart className="h-5 w-5 mr-3 mt-0.5 text-muted-foreground" />
                     <div>
                       <p className="font-medium">
-                        Local Halal Business Directory
+                        {tr("Local Halal Business Directory")}
                       </p>
                       <p className="text-sm text-muted-foreground">
-                        Updated directory available at mosque reception
+                        {tr("Updated directory available at mosque reception")}
                       </p>
                     </div>
                   </li>
                   <li className="flex items-start">
                     <Phone className="h-5 w-5 mr-3 mt-0.5 text-muted-foreground" />
                     <div>
-                      <p className="font-medium">Contact for Assistance</p>
+                      <p className="font-medium">{tr("Contact for Assistance")}</p>
                       <p className="text-sm text-muted-foreground">
-                        Reach out to mosque administration for guidance
+                        {tr("Reach out to mosque administration for guidance")}
                       </p>
                     </div>
                   </li>
@@ -583,7 +569,9 @@ const Boycott = () => {
 };
 
 // Component for company card
-const CompanyCard = ({ company }) => (
+const CompanyCard = ({ company }) => {
+  const { tr } = useLanguage();
+  return (
   <Card
     className={`hover-lift ${
       company.highProfile ? "border-rose-300 dark:border-rose-700" : ""
@@ -593,13 +581,13 @@ const CompanyCard = ({ company }) => (
       <div className="flex justify-between items-start">
         <div>
           <CardTitle className="flex items-center">
-            {company.name}
+            {tr(company.name)}
             {company.highProfile && (
               <AlertTriangle className="h-4 w-4 text-rose-500 ml-2" />
             )}
           </CardTitle>
           <CardDescription>
-            {company.category} •{" "}
+            {tr(company.category)} •{" "}
             {company.parentCompany
               ? `Owned by: ${company.parentCompany}`
               : "Independent"}
@@ -609,7 +597,7 @@ const CompanyCard = ({ company }) => (
       </div>
     </CardHeader>
     <CardContent>
-      <p className="text-sm text-muted-foreground mb-3">{company.reason}</p>
+      <p className="text-sm text-muted-foreground mb-3">{tr(company.reason)}</p>
       <div className="flex flex-wrap gap-2">
         {company.popularBrands.map((brand, i) => (
           <Badge
@@ -624,14 +612,15 @@ const CompanyCard = ({ company }) => (
       {company.japanPresence && (
         <div className="flex items-center mt-3 text-sm text-amber-600">
           <AlertTriangle className="h-4 w-4 mr-1" />
-          <span>Widely available in Japan</span>
+          <span>{tr("Widely available in Japan")}</span>
         </div>
       )}
     </CardContent>
   </Card>
 );
+};
 
-// Sample data with additional properties for filtering
+
 const companiesData = [
   {
     name: "McDonald's",

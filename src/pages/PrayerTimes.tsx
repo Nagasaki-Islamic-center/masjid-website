@@ -15,7 +15,7 @@ import { useLanguage } from "@/i18n/LanguageProvider";
 const PrayerTimes = () => {
   const prayerTimes = getPrayerTimes();
   const nextPrayer = getNextPrayer();
-  const { t } = useLanguage();
+  const { t, tr, lang } = useLanguage();
   const qibla = Math.round(
     Qibla(new Coordinates(NAGASAKI.latitude, NAGASAKI.longitude))
   );
@@ -33,7 +33,7 @@ const PrayerTimes = () => {
           </p>
           <div className="flex items-center justify-center space-x-2 text-secondary">
             <MapPin className="h-5 w-5" />
-            <span className="text-lg">Nagasaki, Japan</span>
+            <span className="text-lg">{tr("Nagasaki, Japan")}</span>
           </div>
         </div>
       </section>
@@ -45,12 +45,12 @@ const PrayerTimes = () => {
           <div className="text-center space-y-6 animate-fade-in">
             <div className="bg-muted p-6 rounded-lg">
               <h2 className="text-2xl font-bold text-foreground mb-2">
-                {prayerTimes.date}
+                {new Intl.DateTimeFormat(lang === "ja" ? "ja-JP" : lang === "id" ? "id-ID" : "en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric", timeZone: "Asia/Tokyo" }).format(new Date())}
               </h2>
               {nextPrayer && (
                 <div className="flex items-center justify-center space-x-4">
                   <Badge variant="secondary" className="text-lg px-4 py-2">
-                    {t("prayer.next")}: {nextPrayer.name} {nextPrayer.time}
+                    {t("prayer.next")}: {tr(nextPrayer.name)} {tr(nextPrayer.time)}
                   </Badge>
                 </div>
               )}
@@ -81,9 +81,9 @@ const PrayerTimes = () => {
                       <Clock className="h-6 w-6" />
                     </div>
                   </div>
-                  <CardTitle className="text-xl">{prayer.name}</CardTitle>
+                  <CardTitle className="text-xl">{tr(prayer.name)}</CardTitle>
                   <CardDescription className="text-lg font-arabic">
-                    {prayer.arabic}
+                    {tr(prayer.arabic)}
                   </CardDescription>
                 </CardHeader>
                 <CardContent className="text-center">
@@ -94,7 +94,7 @@ const PrayerTimes = () => {
                         : "text-foreground"
                     }`}
                   >
-                    {prayer.time}
+                    {tr(prayer.time)}
                   </div>
                 </CardContent>
               </Card>
@@ -114,17 +114,17 @@ const PrayerTimes = () => {
               <CardHeader>
                 <CardTitle className="flex items-center space-x-3">
                   <Compass className="h-6 w-6 text-accent" />
-                  <span>Qibla Direction</span>
+                  <span>{tr("Qibla Direction")}</span>
                 </CardTitle>
               </CardHeader>
               <CardContent className="space-y-4">
                 <p className="text-muted-foreground">
-                  From Nagasaki, Japan, the Qibla direction (towards Mecca) is:
+                  {tr("From Nagasaki, Japan, the Qibla direction (towards Mecca) is:")}
                 </p>
                 <div className="text-center">
                   <div className="text-4xl font-bold text-accent">{qibla}°</div>
                   <p className="text-sm text-muted-foreground">
-                    West-Northwest
+                    {tr("West-Northwest")}
                   </p>
                 </div>
               </CardContent>
@@ -135,39 +135,39 @@ const PrayerTimes = () => {
               <CardHeader>
                 <CardTitle className="flex items-center space-x-3">
                   <Calendar className="h-6 w-6 text-secondary" />
-                  <span>Prayer Guidelines</span>
+                  <span>{tr("Prayer Guidelines")}</span>
                 </CardTitle>
               </CardHeader>
               <CardContent className="space-y-4">
                 <div className="space-y-3">
                   <div className="flex justify-between items-center">
-                    <span className="text-sm">Fajr</span>
+                    <span className="text-sm">{tr("Fajr")}</span>
                     <span className="text-xs text-muted-foreground">
-                      Before sunrise
+                      {tr("Before sunrise")}
                     </span>
                   </div>
                   <div className="flex justify-between items-center">
-                    <span className="text-sm">Dhuhr</span>
+                    <span className="text-sm">{tr("Dhuhr")}</span>
                     <span className="text-xs text-muted-foreground">
-                      After midday
+                      {tr("After midday")}
                     </span>
                   </div>
                   <div className="flex justify-between items-center">
-                    <span className="text-sm">Asr</span>
+                    <span className="text-sm">{tr("Asr")}</span>
                     <span className="text-xs text-muted-foreground">
-                      Late afternoon
+                      {tr("Late afternoon")}
                     </span>
                   </div>
                   <div className="flex justify-between items-center">
-                    <span className="text-sm">Maghrib</span>
+                    <span className="text-sm">{tr("Maghrib")}</span>
                     <span className="text-xs text-muted-foreground">
-                      After sunset
+                      {tr("After sunset")}
                     </span>
                   </div>
                   <div className="flex justify-between items-center">
-                    <span className="text-sm">Isha</span>
+                    <span className="text-sm">{tr("Isha")}</span>
                     <span className="text-xs text-muted-foreground">
-                      Night prayer
+                      {tr("Night prayer")}
                     </span>
                   </div>
                 </div>
@@ -187,15 +187,13 @@ const PrayerTimes = () => {
 
               {/* English Translation */}
               <p className="text-lg italic mb-4">
-                "And establish prayer at the two ends of the day and at the
-                approach of the night. Indeed, good deeds do away with
-                misdeeds."
+                {tr("\"And establish prayer at the two ends of the day and at the approach of the night. Indeed, good deeds do away with misdeeds.\"")}
               </p>
 
               {/* Reference */}
               <div className="flex flex-col items-center">
                 <p className="text-secondary font-semibold">- هود 114</p>
-                <p className="text-secondary font-semibold">- Hood 114</p>
+                <p className="text-secondary font-semibold">{tr("- Hood 114")}</p>
               </div>
             </CardContent>
           </Card>

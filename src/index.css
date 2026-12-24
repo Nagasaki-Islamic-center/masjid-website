@@ -416,8 +416,15 @@
 }
 
 .font-arabic {
-  font-family: "Traditional Arabic", "Scheherazade New", "Lateef", "Amiri",
+  font-family: "Amiri", "Traditional Arabic", "Scheherazade New", "Lateef",
     serif;
   line-height: 2;
+  direction: rtl;
+}
+
+/* Qur'an text (Uthmani script) */
+.font-quran {
+  font-family: "Amiri Quran", "Amiri", serif;
+  line-height: 2.2;
   direction: rtl;
 }

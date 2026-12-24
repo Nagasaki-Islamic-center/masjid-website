@@ -1,3 +1,4 @@
+import { useLanguage } from "@/i18n/LanguageProvider";
 import { Clock, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
@@ -14,6 +15,7 @@ interface PrayerTimesModalProps {
 }
 
 const PrayerTimesModal = ({ isOpen, onClose }: PrayerTimesModalProps) => {
+  const { tr, lang } = useLanguage();
   const prayerTimes = getPrayerTimes();
   const nextPrayer = getNextPrayer();
 
@@ -31,7 +33,7 @@ const PrayerTimesModal = ({ isOpen, onClose }: PrayerTimesModalProps) => {
         <DialogHeader className="pt-2">
           <DialogTitle className="flex items-center justify-center space-x-2 text-lg sm:text-xl font-bold text-center">
             <Clock className="h-5 w-5 sm:h-6 sm:w-6 text-secondary" />
-            <span>Prayer Times</span>
+            <span>{tr("Prayer Times")}</span>
           </DialogTitle>
         </DialogHeader>
 
@@ -39,10 +41,10 @@ const PrayerTimesModal = ({ isOpen, onClose }: PrayerTimesModalProps) => {
           {/* Date */}
           <div className="text-center">
             <p className="text-primary-foreground/80 text-xs sm:text-sm">
-              {prayerTimes.date}
+              {new Intl.DateTimeFormat(lang === "ja" ? "ja-JP" : lang === "id" ? "id-ID" : "en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric", timeZone: "Asia/Tokyo" }).format(new Date())}
             </p>
             <p className="text-secondary font-semibold text-sm sm:text-base">
-              Nagasaki, Japan
+              {tr("Nagasaki, Japan")}
             </p>
           </div>
 
@@ -50,19 +52,19 @@ const PrayerTimesModal = ({ isOpen, onClose }: PrayerTimesModalProps) => {
           {nextPrayer && (
             <div className="bg-secondary/20 rounded-lg p-3 sm:p-4 border border-secondary/30">
               <h3 className="text-secondary font-semibold text-xs sm:text-sm mb-2">
-                Next Prayer:
+                {tr("Next Prayer:")}
               </h3>
               <div className="flex justify-between items-center">
                 <div>
                   <span className="font-bold text-base sm:text-lg">
-                    {nextPrayer.name}
+                    {tr(nextPrayer.name)}
                   </span>
                   <span className="block text-secondary text-xs sm:text-sm">
-                    {nextPrayer.arabic}
+                    {tr(nextPrayer.arabic)}
                   </span>
                 </div>
                 <span className="text-xl sm:text-2xl font-bold text-secondary">
-                  {nextPrayer.time}
+                  {tr(nextPrayer.time)}
                 </span>
               </div>
             </div>
@@ -71,7 +73,7 @@ const PrayerTimesModal = ({ isOpen, onClose }: PrayerTimesModalProps) => {
           {/* All Prayer Times */}
           <div className="space-y-2 sm:space-y-3">
             <h3 className="font-semibold text-secondary border-b border-secondary/30 pb-2 text-sm sm:text-base">
-              Today's Prayer Times
+              {tr("Today's Prayer Times")}
             </h3>
 
             {prayerTimes.prayers.map((prayer, index) => (
@@ -85,14 +87,14 @@ const PrayerTimesModal = ({ isOpen, onClose }: PrayerTimesModalProps) => {
               >
                 <div className="flex flex-col">
                   <span className="font-medium text-sm sm:text-base">
-                    {prayer.name}
+                    {tr(prayer.name)}
                   </span>
                   <span className="text-xs text-primary-foreground/70">
-                    {prayer.arabic}
+                    {tr(prayer.arabic)}
                   </span>
                 </div>
                 <span className="font-bold text-base sm:text-lg">
-                  {prayer.time}
+                  {tr(prayer.time)}
                 </span>
               </div>
             ))}
@@ -101,10 +103,9 @@ const PrayerTimesModal = ({ isOpen, onClose }: PrayerTimesModalProps) => {
           {/* Islamic Quote */}
           <div className="text-center p-3 sm:p-4 bg-primary-foreground/10 rounded-lg">
             <p className="text-xs sm:text-sm text-primary-foreground/80 italic">
-              "And establish prayer at the two ends of the day and at the
-              approach of the night."
+              {tr("\"And establish prayer at the two ends of the day and at the approach of the night.\"")}
             </p>
-            <p className="text-xs text-secondary mt-1">- Quran 11:114</p>
+            <p className="text-xs text-secondary mt-1">{tr("- Quran 11:114")}</p>
           </div>
 
           <div className="sticky bottom-0 bg-gradient-islamic pt-2 pb-1">
@@ -114,7 +115,7 @@ const PrayerTimesModal = ({ isOpen, onClose }: PrayerTimesModalProps) => {
               className="w-full font-semibold py-2.5"
               size="sm"
             >
-              Close
+              {tr("Close")}
             </Button>
           </div>
         </div>

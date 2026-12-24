@@ -1,3 +1,4 @@
+import { useLanguage } from "@/i18n/LanguageProvider";
 /**
  * Islamic Resources Component
  * Displays recommended apps, books, and resources
@@ -141,12 +142,13 @@ const islamicBooks: IslamicBook[] = [
 ];
 
 const IslamicResources = () => {
+  const { tr } = useLanguage();
   const AppCard = ({ app }: { app: IslamicApp }) => (
     <Card className="hover-lift card-interactive">
       <CardHeader className="pb-3">
         <div className="flex items-start justify-between">
           <div className="space-y-1">
-            <CardTitle className="text-lg">{app.name}</CardTitle>
+            <CardTitle className="text-lg">{tr(app.name)}</CardTitle>
             <div className="flex items-center space-x-2">
               <div className="flex items-center">
                 {[...Array(5)].map((_, i) => (
@@ -160,11 +162,11 @@ const IslamicResources = () => {
                   />
                 ))}
                 <span className="text-xs text-muted-foreground ml-1">
-                  {app.rating}
+                  {tr(app.rating)}
                 </span>
               </div>
               <Badge variant="outline" className="text-xs">
-                {app.platform}
+                {tr(app.platform)}
               </Badge>
             </div>
           </div>
@@ -173,10 +175,10 @@ const IslamicResources = () => {
       </CardHeader>
 
       <CardContent className="space-y-4">
-        <p className="text-sm text-muted-foreground">{app.description}</p>
+        <p className="text-sm text-muted-foreground">{tr(app.description)}</p>
 
         <div className="space-y-2">
-          <p className="text-xs font-medium text-foreground">Features:</p>
+          <p className="text-xs font-medium text-foreground">{tr("Features:")}</p>
           <div className="flex flex-wrap gap-1">
             {app.features.map((feature, index) => (
               <Badge key={index} variant="secondary" className="text-xs">
@@ -194,7 +196,7 @@ const IslamicResources = () => {
             className="inline-flex items-center"
           >
             <Download className="h-4 w-4 mr-2" />
-            Download App
+            {tr("Download App")}
             <ExternalLink className="h-3 w-3 ml-2" />
           </a>
         </Button>
@@ -213,25 +215,25 @@ const IslamicResources = () => {
           <div className="space-y-1 flex-1">
             <div className="flex items-center space-x-2">
               <CardTitle className="text-base leading-tight">
-                {book.title}
+                {tr(book.title)}
               </CardTitle>
               {book.recommended && (
                 <Badge
                   variant="secondary"
                   className="text-xs animate-pulse-slow"
                 >
-                  Recommended
+                  {tr("Recommended")}
                 </Badge>
               )}
             </div>
             {book.arabicTitle && (
               <p className="text-sm text-right text-primary font-arabic">
-                {book.arabicTitle}
+                {tr(book.arabicTitle)}
               </p>
             )}
-            <p className="text-sm text-muted-foreground">{book.author}</p>
+            <p className="text-sm text-muted-foreground">{tr(book.author)}</p>
             <Badge variant="outline" className="text-xs w-fit">
-              {book.category}
+              {tr(book.category)}
             </Badge>
           </div>
           <Book className="h-6 w-6 text-primary flex-shrink-0" />
@@ -240,7 +242,7 @@ const IslamicResources = () => {
 
       <CardContent>
         <p className="text-sm text-muted-foreground leading-relaxed">
-          {book.description}
+          {tr(book.description)}
         </p>
       </CardContent>
     </Card>
@@ -253,7 +255,7 @@ const IslamicResources = () => {
           <div className="bg-accent/10 p-2 rounded-lg">
             <Book className="h-6 w-6 text-accent" />
           </div>
-          <span>Islamic Resources</span>
+          <span>{tr("Islamic Resources")}</span>
         </CardTitle>
       </CardHeader>
 
@@ -262,11 +264,11 @@ const IslamicResources = () => {
           <TabsList className="grid w-full grid-cols-2">
             <TabsTrigger value="apps" className="flex items-center space-x-2">
               <Smartphone className="h-4 w-4" />
-              <span>Islamic Apps</span>
+              <span>{tr("Islamic Apps")}</span>
             </TabsTrigger>
             <TabsTrigger value="books" className="flex items-center space-x-2">
               <Book className="h-4 w-4" />
-              <span>Recommended Books</span>
+              <span>{tr("Recommended Books")}</span>
             </TabsTrigger>
           </TabsList>
 
@@ -290,7 +292,7 @@ const IslamicResources = () => {
 
               <div className="border-t pt-4">
                 <h4 className="font-medium text-foreground mb-4">
-                  Additional Reading
+                  {tr("Additional Reading")}
                 </h4>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {islamicBooks

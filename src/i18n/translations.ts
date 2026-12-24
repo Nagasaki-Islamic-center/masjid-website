@@ -1,4 +1,10 @@
-export type Lang = "en" | "ja";
+export type Lang = "en" | "ja" | "id";
+
+export const LANGUAGES: { code: Lang; label: string }[] = [
+  { code: "en", label: "English" },
+  { code: "ja", label: "日本語" },
+  { code: "id", label: "Bahasa Indonesia" },
+];
 
 const en = {
   // Navigation
@@ -13,6 +19,11 @@ const en = {
   "nav.contact": "Contact",
   "nav.learn": "About Islam",
   "nav.prayerButton": "Prayer Times",
+  "nav.peace": "Islam & Peace",
+  "nav.visit": "Visit Us",
+  "nav.khutba": "Friday Khutba",
+  "nav.more": "More",
+  "lang.label": "Language",
   "lang.switchTo": "日本語",
   "lang.switchLabel": "Switch to Japanese",
 
@@ -112,6 +123,11 @@ const ja: Record<TranslationKey, string> = {
   "nav.contact": "お問い合わせ",
   "nav.learn": "イスラームについて",
   "nav.prayerButton": "礼拝時間",
+  "nav.peace": "イスラームと平和",
+  "nav.visit": "見学案内",
+  "nav.khutba": "金曜説教",
+  "nav.more": "その他",
+  "lang.label": "言語",
   "lang.switchTo": "English",
   "lang.switchLabel": "英語に切り替える",
 
@@ -188,7 +204,102 @@ const ja: Record<TranslationKey, string> = {
   "learn.homeBtn": "イスラームについて",
 };
 
+
+const id: Record<TranslationKey, string> = {
+  "nav.home": "Beranda",
+  "nav.about": "Tentang Kami",
+  "nav.prayerTimes": "Jadwal Salat",
+  "nav.events": "Kegiatan",
+  "nav.gallery": "Galeri",
+  "nav.boycott": "Boikot",
+  "nav.donations": "Donasi",
+  "nav.resources": "Sumber Belajar",
+  "nav.contact": "Kontak",
+  "nav.learn": "Tentang Islam",
+  "nav.prayerButton": "Jadwal Salat",
+  "nav.peace": "Islam & Perdamaian",
+  "nav.visit": "Kunjungan",
+  "nav.khutba": "Khutbah Jumat",
+  "nav.more": "Lainnya",
+  "lang.label": "Bahasa",
+  "lang.switchTo": "English",
+  "lang.switchLabel": "Ganti bahasa",
+
+  "footer.quickLinks": "Tautan",
+  "footer.contactInfo": "Kontak",
+  "footer.todaysPrayers": "Jadwal Salat Hari Ini",
+
+  "prayer.title": "Jadwal Salat",
+  "prayer.subtitle": "Tetap terhubung dengan Allah melalui salat tepat waktu",
+  "prayer.next": "Salat Berikutnya",
+  "prayer.calcNote":
+    "Dihitung setiap hari untuk Nagasaki (metode Liga Muslim Dunia). Waktu dalam waktu Jepang.",
+
+  "opening.title": "Jam Buka Masjid",
+  "opening.tz": "Waktu Jepang (Nagasaki)",
+  "opening.fajr": "Subuh (setiap hari)",
+  "opening.fajrNote": "Buka saat waktu Subuh selama 30 menit; waktunya berubah setiap hari",
+  "opening.isha": "Isya (setiap hari)",
+  "opening.ishaNote": "Waktu tetap",
+  "opening.jumuah": "Salat Jumat",
+  "opening.jumuahNote": "Khutbah dan salat Jumat",
+  "opening.notice":
+    "Saat ini kami belum memiliki imam tetap, sehingga masjid ditutup di luar waktu-waktu ini. Mohon maaf atas ketidaknyamanannya.",
+
+  "welcome.title": "Semua Orang Disambut",
+  "welcome.body":
+    "Masjid kami terbuka untuk semua orang, Muslim maupun non-Muslim. Baik Anda ingin salat, belajar tentang Islam, atau sekadar melihat masjid untuk pertama kalinya, Anda disambut dengan hangat.",
+  "welcome.schools":
+    "Sekolah dan rombongan dipersilakan berkunjung. Silakan hubungi kami terlebih dahulu dan kami akan mengatur waktunya.",
+  "welcome.programs":
+    "Anda juga dipersilakan mengikuti program kami mana pun. Jangan ragu untuk bertanya apa saja.",
+  "welcome.contactBtn": "Atur kunjungan",
+
+  "quran.title": "Al-Qur'an Terjemahan Jepang Gratis",
+  "quran.body":
+    "Ingin membaca Al-Qur'an dalam bahasa Jepang? Mintalah salinan Anda sendiri kepada kami. Gratis.",
+  "quran.donate":
+    "Jika berkenan, Anda dapat mendukung kami dengan donasi agar kami bisa memberikan salinan kepada lebih banyak orang.",
+  "quran.requestBtn": "Minta salinan",
+  "quran.donateBtn": "Donasi (opsional)",
+
+  "programs.title": "Program Remaja",
+  "programs.youth": "Setiap Sabtu 16.00 – 17.30",
+  "programs.contactFirst": "Mohon hubungi kami sebelum kunjungan pertama Anda.",
+
+  "qa.title": "Tanya Jawab",
+  "qa.subtitle":
+    "Silakan ajukan pertanyaan apa pun. Berikut beberapa pertanyaan yang sering kami terima.",
+  "qa.askBtn": "Ajukan pertanyaan",
+  "qa.emailBtn": "Kirim email",
+  "qa.q1": "Apakah non-Muslim boleh mengunjungi masjid?",
+  "qa.a1":
+    "Ya, semua orang disambut. Silakan datang pada jam buka, atau hubungi kami terlebih dahulu agar ada yang menyambut Anda.",
+  "qa.q2": "Apakah ada biaya masuk?",
+  "qa.a2": "Tidak. Berkunjung ke masjid gratis.",
+  "qa.q3": "Pakaian apa yang sebaiknya saya kenakan?",
+  "qa.a3":
+    "Mohon kenakan pakaian sopan yang menutupi bahu dan lutut. Perempuan dimohon menutup rambut di ruang salat. Alas kaki dilepas sebelum memasuki area salat.",
+  "qa.q4": "Apakah sekolah atau rombongan boleh berkunjung?",
+  "qa.a4":
+    "Ya. Mohon hubungi kami terlebih dahulu melalui email atau pesan Facebook agar kami bisa mengatur tanggal dan waktunya.",
+  "qa.q5": "Bolehkah saya mengambil foto?",
+  "qa.a5":
+    "Mohon minta izin terlebih dahulu, dan hindari memotret orang yang sedang salat.",
+
+  "learn.title": "Ingin Mengenal Islam?",
+  "learn.subtitle": "Pengantar sederhana bagi siapa saja yang ingin tahu tentang Islam.",
+  "learn.body":
+    "Kami sedang menyiapkan bagian ini dengan penjelasan yang jelas dan sederhana tentang apa yang diyakini umat Islam dan bagaimana mereka hidup. Sampai bagian ini siap, Anda dipersilakan berkunjung atau mengirimkan pertanyaan kepada kami.",
+  "learn.soon": "Konten lainnya segera hadir.",
+  "learn.homeTitle": "Penasaran tentang Islam?",
+  "learn.homeBody":
+    "Temukan jawaban sederhana tentang keyakinan dan kehidupan umat Islam, atau tanyakan langsung kepada kami.",
+  "learn.homeBtn": "Mengenal Islam",
+};
+
 export const translations: Record<Lang, Record<TranslationKey, string>> = {
   en,
   ja,
+  id,
 };

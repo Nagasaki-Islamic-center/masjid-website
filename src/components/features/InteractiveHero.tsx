@@ -92,9 +92,9 @@ const InteractiveHero = () => {
               </div>
 
               <h1 className="text-5xl md:text-7xl font-bold leading-tight text-white">
-                {tx({ en: "Welcome to", ja: "ようこそ", id: "Selamat datang di", ar: "مرحبًا بكم في" })}
+                {tx({ en: "Welcome to", bn: "স্বাগতম", ja: "ようこそ", id: "Selamat datang di", ar: "مرحبًا بكم في" })}
                 <span className="block text-shimmer animate-gradient bg-gradient-to-r from-secondary via-white to-secondary bg-clip-text text-transparent">
-                  {tx({ en: "Nagasaki Islamic Center", ja: "長崎イスラミックセンター", id: "Nagasaki Islamic Center", ar: "المركز الإسلامي في ناغاساكي" })}
+                  {tx({ en: "Nagasaki Islamic Center", bn: "নাগাসাকি ইসলামিক সেন্টার", ja: "長崎イスラミックセンター", id: "Nagasaki Islamic Center", ar: "المركز الإسلامي في ناغاساكي" })}
                 </span>
               </h1>
 
@@ -104,7 +104,7 @@ const InteractiveHero = () => {
 
               <p className="text-lg text-white/80 max-w-xl leading-relaxed">
                 {tx({
-                  en: "A place of worship and community in Nagasaki, the City of Peace. Everyone is welcome: join us in prayer, learning and friendship.",
+                  en: "A place of worship and community in Nagasaki, the City of Peace. Everyone is welcome: join us in prayer, learning and friendship.", bn: "শান্তির শহর নাগাসাকিতে ইবাদত ও সম্প্রদায়ের একটি স্থান। সবাইকে স্বাগতম: নামাজ, শিক্ষা ও বন্ধুত্বে আমাদের সাথে যোগ দিন।",
                   ja: "平和の街・長崎にある、礼拝と交流の場です。どなたでも歓迎します。礼拝、学び、交流にぜひご参加ください。",
                   id: "Tempat ibadah dan kebersamaan di Nagasaki, Kota Perdamaian. Semua orang disambut: bergabunglah bersama kami dalam ibadah, belajar, dan persaudaraan.",
       ar: "بيت للعبادة والأخوّة في ناغاساكي، مدينة السلام. الجميع مرحَّب بهم: شاركونا الصلاة والتعلّم والأخوّة.",
@@ -117,13 +117,13 @@ const InteractiveHero = () => {
               <Card className="bg-white/10 backdrop-blur-sm border-white/20 hover-lift">
                 <div className="p-4 text-center">
                   <div className="text-2xl font-bold text-white">5</div>
-                  <div className="text-sm text-white/80">{tx({ en: "Daily Prayers", ja: "毎日の礼拝", id: "Salat Harian", ar: "صلوات يومية" })}</div>
+                  <div className="text-sm text-white/80">{tx({ en: "Daily Prayers", bn: "দৈনিক নামাজ", ja: "毎日の礼拝", id: "Salat Harian", ar: "صلوات يومية" })}</div>
                 </div>
               </Card>
               <Card className="bg-white/10 backdrop-blur-sm border-white/20 hover-lift">
                 <div className="p-4 text-center">
                   <div className="text-2xl font-bold text-white">500+</div>
-                  <div className="text-sm text-white/80">{tx({ en: "Community Members", ja: "コミュニティのメンバー", id: "Anggota Komunitas", ar: "عضو في الجالية" })}</div>
+                  <div className="text-sm text-white/80">{tx({ en: "Community Members", bn: "সম্প্রদায়ের সদস্য", ja: "コミュニティのメンバー", id: "Anggota Komunitas", ar: "عضو في الجالية" })}</div>
                 </div>
               </Card>
             </div>
@@ -136,7 +136,7 @@ const InteractiveHero = () => {
                 className="bg-secondary hover:bg-secondary-light text-secondary-foreground font-semibold transition-smooth shadow-gold hover-lift group"
               >
                 <Link to="/about" className="inline-flex items-center">
-                  {tx({ en: "Discover Our Story", ja: "私たちについて", id: "Kenali Kami", ar: "تعرّف علينا" })}
+                  {tx({ en: "Discover Our Story", bn: "আমাদের গল্প জানুন", ja: "私たちについて", id: "Kenali Kami", ar: "تعرّف علينا" })}
                   <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
                 </Link>
               </Button>
@@ -149,7 +149,7 @@ const InteractiveHero = () => {
               >
                 <Link to="/prayer-times" className="inline-flex items-center">
                   <Clock className="mr-2 h-5 w-5 group-hover:rotate-12 transition-transform" />
-                  {tx({ en: "Prayer Times", ja: "礼拝時間", id: "Jadwal Salat", ar: "مواقيت الصلاة" })}
+                  {tx({ en: "Prayer Times", bn: "নামাজের সময়", ja: "礼拝時間", id: "Jadwal Salat", ar: "مواقيت الصلاة" })}
                 </Link>
               </Button>
             </div>
@@ -170,9 +170,9 @@ const InteractiveHero = () => {
                       <Clock className="h-6 w-6 text-secondary animate-pulse-slow" />
                     </div>
                     <div>
-                      <h3 className="text-white font-semibold">{tx({ en: "Next Prayer", ja: "次の礼拝", id: "Salat Berikutnya", ar: "الصلاة القادمة" })}</h3>
+                      <h3 className="text-white font-semibold">{tx({ en: "Next Prayer", bn: "পরবর্তী নামাজ", ja: "次の礼拝", id: "Salat Berikutnya", ar: "الصلاة القادمة" })}</h3>
                       <p className="text-white/80 text-sm">
-                        {tx({ en: "Stay connected with Allah", ja: "アッラーとのつながりを", id: "Tetap terhubung dengan Allah", ar: "حافظ على صلتك بالله" })}
+                        {tx({ en: "Stay connected with Allah", bn: "আল্লাহর সাথে সংযুক্ত থাকুন", ja: "アッラーとのつながりを", id: "Tetap terhubung dengan Allah", ar: "حافظ على صلتك بالله" })}
                       </p>
                     </div>
                   </div>
@@ -205,8 +205,8 @@ const InteractiveHero = () => {
                       <MapPin className="h-8 w-8 text-primary-dark drop-shadow-md" />
                     </div>
                     <div>
-                      <p className="text-white font-medium">{tx({ en: "Visit Us", ja: "見学案内", id: "Kunjungi Kami", ar: "زورونا" })}</p>
-                      <p className="text-white/70 text-xs">{tx({ en: "Nagasaki City", ja: "長崎市", id: "Kota Nagasaki", ar: "مدينة ناغاساكي" })}</p>
+                      <p className="text-white font-medium">{tx({ en: "Visit Us", bn: "আমাদের কাছে আসুন", ja: "見学案内", id: "Kunjungi Kami", ar: "زورونا" })}</p>
+                      <p className="text-white/70 text-xs">{tx({ en: "Nagasaki City", bn: "নাগাসাকি শহর", ja: "長崎市", id: "Kota Nagasaki", ar: "مدينة ناغاساكي" })}</p>
                     </div>
                   </div>
                 </Card>
@@ -218,8 +218,8 @@ const InteractiveHero = () => {
                       <Play className="h-8 w-8 text-accent-dark drop-shadow-md" />
                     </div>
                     <div>
-                      <p className="text-white font-medium">{tx({ en: "Watch Video", ja: "動画を見る", id: "Tonton Video", ar: "شاهد الفيديو" })}</p>
-                      <p className="text-white/70 text-xs">{tx({ en: "Our Story", ja: "私たちの歩み", id: "Kisah Kami", ar: "قصتنا" })}</p>
+                      <p className="text-white font-medium">{tx({ en: "Watch Video", bn: "ভিডিও দেখুন", ja: "動画を見る", id: "Tonton Video", ar: "شاهد الفيديو" })}</p>
+                      <p className="text-white/70 text-xs">{tx({ en: "Our Story", bn: "আমাদের গল্প", ja: "私たちの歩み", id: "Kisah Kami", ar: "قصتنا" })}</p>
                     </div>
                   </div>
                 </Card>

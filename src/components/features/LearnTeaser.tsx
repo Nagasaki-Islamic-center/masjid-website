@@ -35,7 +35,7 @@ const LearnTeaser = () => {
                 className="inline-flex items-center gap-2 px-4 py-3 rounded-full bg-card border hover:border-primary hover:text-primary transition-smooth"
               >
                 <span className="font-quran text-secondary" dir="rtl">أسماء الله الحسنى</span>
-                {tx({ en: "Names of Allah", ja: "アッラーの御名", id: "Asmaul Husna", ar: "" })}
+                {tx({ en: "Names of Allah", bn: "আল্লাহর নামসমূহ", ja: "アッラーの御名", id: "Asmaul Husna", ar: "" })}
               </Link>,
             ];
           })}

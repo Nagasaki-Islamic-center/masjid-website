@@ -433,3 +433,8 @@
 html[lang="ar"] body {
   font-family: "Noto Sans Arabic", ui-sans-serif, system-ui, sans-serif;
 }
+
+/* Bengali interface (Bengali letters use Noto Sans Bengali, Latin falls back) */
+html[lang="bn"] body {
+  font-family: "Noto Sans Bengali", ui-sans-serif, system-ui, sans-serif;
+}

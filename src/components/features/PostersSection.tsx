@@ -31,7 +31,7 @@ const posters = Object.entries(files)
 const todayInJapan = () =>
   new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tokyo" }).format(new Date());
 
-const LOCALE = { en: "en-GB", ja: "ja-JP", id: "id-ID", ar: "ar" } as const;
+const LOCALE = { en: "en-GB", bn: "bn-BD", ja: "ja-JP", id: "id-ID", ar: "ar" } as const;
 
 interface PostersSectionProps {
   /** How many posters to show (default 3 on the home page). */
@@ -86,7 +86,7 @@ const PostersSection = ({ limit = 3, showAllLink = true, hideHeading = false }: 
           <div className="text-center mt-8">
             <Button asChild size="lg" variant="outline">
               <Link to="/reminders" className="inline-flex items-center">
-                {tx({ en: "See all reminders", ja: "すべてのリマインダーを見る", id: "Lihat semua pengingat", ar: "عرض كل التذكيرات" })}
+                {tx({ en: "See all reminders", bn: "সব স্মরণিকা দেখুন", ja: "すべてのリマインダーを見る", id: "Lihat semua pengingat", ar: "عرض كل التذكيرات" })}
                 <ArrowRight className="ms-2 h-4 w-4 rtl:rotate-180" />
               </Link>
             </Button>
@@ -104,7 +104,7 @@ const PostersSection = ({ limit = 3, showAllLink = true, hideHeading = false }: 
                 <Button asChild size="sm" variant="outline">
                   <a href={current.src} download={current.name}>
                     <Download className="me-2 h-4 w-4" />
-                    {tx({ en: "Download", ja: "ダウンロード", id: "Unduh", ar: "تحميل" })}
+                    {tx({ en: "Download", bn: "ডাউনলোড", ja: "ダウンロード", id: "Unduh", ar: "تحميل" })}
                   </a>
                 </Button>
               </div>

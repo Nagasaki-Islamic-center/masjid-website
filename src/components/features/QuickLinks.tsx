@@ -14,11 +14,11 @@ const QuickLinks = () => {
       label: t("nav.prayerTimes"),
       sub: next ? `${tr(next.name)} ${next.time}` : "",
     },
-    { to: "/visit", icon: MapPin, label: t("nav.visit"), sub: tx({ en: "Map & opening times", ja: "地図・開館時間", id: "Peta & jam buka", ar: "الخريطة ومواعيد الفتح" }) },
-    { to: "/khutba", icon: Mic, label: t("nav.khutba"), sub: tx({ en: "Weekly summary", ja: "毎週の要約", id: "Ringkasan mingguan", ar: "ملخص أسبوعي" }) },
-    { to: "/reminders", icon: Sparkles, label: tr("Reminders"), sub: tx({ en: "Posters", ja: "ポスター", id: "Poster", ar: "ملصقات" }) },
-    { to: "/learn-about-islam", icon: BookOpen, label: t("nav.learn"), sub: tx({ en: "Simple topics", ja: "やさしい解説", id: "Topik sederhana", ar: "موضوعات مبسطة" }) },
-    { to: "/contact", icon: MessageCircle, label: t("nav.contact"), sub: tx({ en: "Questions & requests", ja: "質問・ご依頼", id: "Pertanyaan & permintaan", ar: "أسئلة وطلبات" }) },
+    { to: "/visit", icon: MapPin, label: t("nav.visit"), sub: tx({ en: "Map & opening times", bn: "মানচিত্র ও খোলার সময়", ja: "地図・開館時間", id: "Peta & jam buka", ar: "الخريطة ومواعيد الفتح" }) },
+    { to: "/khutba", icon: Mic, label: t("nav.khutba"), sub: tx({ en: "Weekly summary", bn: "সাপ্তাহিক সারাংশ", ja: "毎週の要約", id: "Ringkasan mingguan", ar: "ملخص أسبوعي" }) },
+    { to: "/reminders", icon: Sparkles, label: tr("Reminders"), sub: tx({ en: "Posters", bn: "পোস্টার", ja: "ポスター", id: "Poster", ar: "ملصقات" }) },
+    { to: "/learn-about-islam", icon: BookOpen, label: t("nav.learn"), sub: tx({ en: "Simple topics", bn: "সহজ বিষয়সমূহ", ja: "やさしい解説", id: "Topik sederhana", ar: "موضوعات مبسطة" }) },
+    { to: "/contact", icon: MessageCircle, label: t("nav.contact"), sub: tx({ en: "Questions & requests", bn: "প্রশ্ন ও অনুরোধ", ja: "質問・ご依頼", id: "Pertanyaan & permintaan", ar: "أسئلة وطلبات" }) },
   ];
   return (
     <section className="px-4 -mt-10 relative z-20">

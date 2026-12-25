@@ -42,7 +42,7 @@ const LearnTopic = () => {
 
           <div className="space-y-5">
             <h2 className="text-2xl font-bold">
-              {tx({ en: "From the Qur'an and the Sunnah", ja: "クルアーンとスンナより", id: "Dari Al-Qur'an dan Sunnah", ar: "من القرآن والسنة" })}
+              {tx({ en: "From the Qur'an and the Sunnah", bn: "কুরআন ও সুন্নাহ থেকে", ja: "クルアーンとスンナより", id: "Dari Al-Qur'an dan Sunnah", ar: "من القرآن والسنة" })}
             </h2>
             {topic.evidence.map((e) => (
               <EvidenceCard key={e.link + e.ar.slice(0, 10)} item={e} />
@@ -67,7 +67,7 @@ const LearnTopic = () => {
 
           <div className="space-y-3">
             <h2 className="text-xl font-bold">
-              {tx({ en: "More topics", ja: "ほかのテーマ", id: "Topik lainnya", ar: "موضوعات أخرى" })}
+              {tx({ en: "More topics", bn: "আরও বিষয়", ja: "ほかのテーマ", id: "Topik lainnya", ar: "موضوعات أخرى" })}
             </h2>
             <div className="flex flex-wrap gap-2">
               {others.map((o) => (

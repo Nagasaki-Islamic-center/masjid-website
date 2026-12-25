@@ -16,7 +16,7 @@ const Reminders = () => {
           </p>
           <p className="text-white/80">
             {tx({
-              en: "A new reminder every few days. Tap a poster to see it full size or download it, and feel free to share it.",
+              en: "A new reminder every few days. Tap a poster to see it full size or download it, and feel free to share it.", bn: "প্রতি কয়েক দিনে একটি নতুন স্মরণিকা। পূর্ণ আকারে দেখতে বা ডাউনলোড করতে পোস্টারে ট্যাপ করুন, এবং নির্দ্বিধায় শেয়ার করুন।",
               ja: "数日ごとに新しいリマインダーを掲載します。ポスターをタップすると拡大・ダウンロードできます。ご自由にシェアしてください。",
               id: "Pengingat baru setiap beberapa hari. Ketuk poster untuk melihat ukuran penuh atau mengunduhnya, dan silakan bagikan.",
               ar: "تذكير جديد كل بضعة أيام. اضغط على الملصق لعرضه بالحجم الكامل أو تحميله، وشاركه إن شئت.",

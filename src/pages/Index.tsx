@@ -495,7 +495,7 @@ const Index = () => {
                   className="bg-secondary hover:bg-secondary-light text-secondary-foreground font-semibold transition-smooth shadow-gold hover-lift group"
                 >
                   <Link to="/visit" className="inline-flex items-center">
-                    {tx({ en: "Plan your visit", ja: "見学案内を見る", id: "Rencanakan kunjungan", ar: "خطط لزيارتك" })}
+                    {tx({ en: "Plan your visit", bn: "আপনার সফরের পরিকল্পনা করুন", ja: "見学案内を見る", id: "Rencanakan kunjungan", ar: "خطط لزيارتك" })}
                     <MapPin className="ml-2 h-5 w-5 group-hover:bounce transition-all" />
                   </Link>
                 </Button>
@@ -525,7 +525,7 @@ const Index = () => {
                   </div>
                   <p className="text-white/90 leading-relaxed">
                     {tx({
-                      en: "Muslims and non-Muslims, students, families and school groups: you are all welcome at the masjid. Come and pray with us, ask your questions, or simply see a mosque for the first time.",
+                      en: "Muslims and non-Muslims, students, families and school groups: you are all welcome at the masjid. Come and pray with us, ask your questions, or simply see a mosque for the first time.", bn: "মুসলিম ও অমুসলিম, ছাত্রছাত্রী, পরিবার ও স্কুলের দল: মসজিদে সবাইকে স্বাগতম। আমাদের সাথে নামাজ পড়ুন, প্রশ্ন করুন, অথবা প্রথমবার একটি মসজিদ দেখে যান।",
                       ja: "ムスリムの方もそうでない方も、学生、ご家族、学校のグループも、どなたでもモスクへようこそ。一緒に礼拝したり、質問したり、初めてのモスク見学を楽しんだりしてください。",
                       id: "Muslim maupun non-Muslim, pelajar, keluarga, dan rombongan sekolah: semuanya disambut di masjid. Datanglah untuk salat bersama kami, bertanya, atau sekadar melihat masjid untuk pertama kalinya.",
       ar: "مسلمين وغير مسلمين، طلابًا وعائلات ومجموعات مدرسية: أنتم جميعًا مرحَّب بكم في المسجد. صلّوا معنا، واسألوا ما شئتم، أو تعرّفوا على المسجد لأول مرة.",

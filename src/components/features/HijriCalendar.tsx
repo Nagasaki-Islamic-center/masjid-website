@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { useLanguage } from "@/i18n/LanguageProvider";
 import { formatHijri, getIslamicInfoSync } from "@/utils/hijriDate";
 
-const LOCALE = { en: "en-GB", ja: "ja-JP", id: "id-ID", ar: "ar" } as const;
+const LOCALE = { en: "en-GB", bn: "bn-BD", ja: "ja-JP", id: "id-ID", ar: "ar" } as const;
 
 const HijriCalendar = () => {
   const { lang, tx } = useLanguage();
@@ -19,9 +19,9 @@ const HijriCalendar = () => {
   }).format(now);
 
   const specialNote = info.isRamadan
-    ? tx({ en: "Month of Fasting", ja: "断食の月", id: "Bulan Puasa", ar: "شهر الصيام" })
+    ? tx({ en: "Month of Fasting", bn: "রোজার মাস", ja: "断食の月", id: "Bulan Puasa", ar: "شهر الصيام" })
     : info.isHajjSeason
-      ? tx({ en: "Month of Hajj", ja: "巡礼の月", id: "Bulan Haji", ar: "شهر الحج" })
+      ? tx({ en: "Month of Hajj", bn: "হজের মাস", ja: "巡礼の月", id: "Bulan Haji", ar: "شهر الحج" })
       : null;
 
   return (
@@ -31,7 +31,7 @@ const HijriCalendar = () => {
           <div className="bg-primary/10 p-2 rounded-lg">
             <Calendar className="h-5 w-5 text-primary" />
           </div>
-          <span>{tx({ en: "Islamic Calendar", ja: "イスラーム暦", id: "Kalender Hijriah", ar: "التقويم الهجري" })}</span>
+          <span>{tx({ en: "Islamic Calendar", bn: "ইসলামি ক্যালেন্ডার", ja: "イスラーム暦", id: "Kalender Hijriah", ar: "التقويم الهجري" })}</span>
           {(info.isRamadan || info.isHajjSeason) && (
             <div className="animate-pulse-slow">
               <Star className="h-5 w-5 text-secondary" />
@@ -59,13 +59,13 @@ const HijriCalendar = () => {
 
         {info.isSacredMonth && (
           <div className="text-center text-xs text-primary font-medium">
-            ✦ {tx({ en: "Sacred Month", ja: "聖なる月", id: "Bulan Haram", ar: "شهر حرام" })} ✦
+            ✦ {tx({ en: "Sacred Month", bn: "পবিত্র মাস", ja: "聖なる月", id: "Bulan Haram", ar: "شهر حرام" })} ✦
           </div>
         )}
 
         <p className="text-center text-[11px] text-muted-foreground">
           {tx({
-            en: "Umm al-Qura estimate. Ramadan and Eid follow the local announcement.",
+            en: "Umm al-Qura estimate. Ramadan and Eid follow the local announcement.", bn: "উম্মুল কুরা অনুযায়ী আনুমানিক। রমজান ও ঈদ স্থানীয় ঘোষণা অনুযায়ী।",
             ja: "ウンム・アルクラー暦による目安です。ラマダーンとイードは地元の発表に従います。",
             id: "Perkiraan kalender Ummul Qura. Ramadan dan Id mengikuti pengumuman setempat.",
       ar: "تقدير حسب تقويم أم القرى. بداية رمضان والعيد تتبع الإعلان المحلي.",

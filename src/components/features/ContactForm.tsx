@@ -14,11 +14,11 @@ import { site } from "@/config/site";
  * The matching hidden form in index.html lets Netlify detect the fields at deploy time.
  */
 export const TOPICS = {
-  question: { en: "A question about Islam", ja: "イスラームについての質問", id: "Pertanyaan tentang Islam", ar: "سؤال عن الإسلام" },
-  visit: { en: "Visiting the masjid (individual or group / school)", ja: "モスク見学（個人・団体・学校）", id: "Kunjungan ke masjid (pribadi atau rombongan / sekolah)", ar: "زيارة المسجد (فرد أو مجموعة / مدرسة)" },
-  quran: { en: "Free copy of the Qur'an (Japanese meaning)", ja: "クルアーン（日本語訳）の無料配布", id: "Mushaf Al-Qur'an gratis (terjemahan Jepang)", ar: "نسخة مجانية من القرآن (ترجمة يابانية)" },
-  classes: { en: "Saturday classes", ja: "土曜日のクラス", id: "Kelas hari Sabtu", ar: "دروس يوم السبت" },
-  other: { en: "Something else", ja: "その他", id: "Lainnya", ar: "أمر آخر" },
+  question: { en: "A question about Islam", bn: "ইসলাম সম্পর্কে একটি প্রশ্ন", ja: "イスラームについての質問", id: "Pertanyaan tentang Islam", ar: "سؤال عن الإسلام" },
+  visit: { en: "Visiting the masjid (individual or group / school)", bn: "মসজিদ পরিদর্শন (ব্যক্তিগত বা দল / স্কুল)", ja: "モスク見学（個人・団体・学校）", id: "Kunjungan ke masjid (pribadi atau rombongan / sekolah)", ar: "زيارة المسجد (فرد أو مجموعة / مدرسة)" },
+  quran: { en: "Free copy of the Qur'an (Japanese meaning)", bn: "বিনামূল্যে কুরআনের কপি (জাপানি অর্থসহ)", ja: "クルアーン（日本語訳）の無料配布", id: "Mushaf Al-Qur'an gratis (terjemahan Jepang)", ar: "نسخة مجانية من القرآن (ترجمة يابانية)" },
+  classes: { en: "Saturday classes", bn: "শনিবারের ক্লাস", ja: "土曜日のクラス", id: "Kelas hari Sabtu", ar: "دروس يوم السبت" },
+  other: { en: "Something else", bn: "অন্য কিছু", ja: "その他", id: "Lainnya", ar: "أمر آخر" },
 } as const;
 type TopicKey = keyof typeof TOPICS;
 
@@ -63,10 +63,10 @@ const ContactForm = () => {
       <div className="text-center space-y-3 py-8">
         <CheckCircle2 className="h-12 w-12 text-primary mx-auto" />
         <p className="text-lg font-semibold">
-          {tx({ en: "Thank you! Your message was sent.", ja: "ありがとうございます。メッセージを送信しました。", id: "Terima kasih! Pesan Anda telah terkirim.", ar: "شكرًا لك! تم إرسال رسالتك." })}
+          {tx({ en: "Thank you! Your message was sent.", bn: "ধন্যবাদ! আপনার বার্তা পাঠানো হয়েছে।", ja: "ありがとうございます。メッセージを送信しました。", id: "Terima kasih! Pesan Anda telah terkirim.", ar: "شكرًا لك! تم إرسال رسالتك." })}
         </p>
         <p className="text-muted-foreground">
-          {tx({ en: "We will reply by email as soon as we can.", ja: "できるだけ早くメールでお返事します。", id: "Kami akan membalas lewat email secepatnya.", ar: "سنرد عليك بالبريد الإلكتروني في أقرب وقت." })}
+          {tx({ en: "We will reply by email as soon as we can.", bn: "আমরা যত দ্রুত সম্ভব ইমেইলে উত্তর দেব।", ja: "できるだけ早くメールでお返事します。", id: "Kami akan membalas lewat email secepatnya.", ar: "سنرد عليك بالبريد الإلكتروني في أقرب وقت." })}
         </p>
       </div>
     );
@@ -82,7 +82,7 @@ const ContactForm = () => {
       </p>
 
       <div className="space-y-2">
-        <Label htmlFor="topic">{tx({ en: "What is it about?", ja: "ご用件", id: "Tentang apa?", ar: "ما موضوع رسالتك؟" })}</Label>
+        <Label htmlFor="topic">{tx({ en: "What is it about?", bn: "কোন বিষয়ে?", ja: "ご用件", id: "Tentang apa?", ar: "ما موضوع رسالتك؟" })}</Label>
         <select
           id="topic"
           value={topic}
@@ -99,7 +99,7 @@ const ContactForm = () => {
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div className="space-y-2">
-          <Label htmlFor="name">{tx({ en: "Name", ja: "お名前", id: "Nama", ar: "الاسم" })}</Label>
+          <Label htmlFor="name">{tx({ en: "Name", bn: "নাম", ja: "お名前", id: "Nama", ar: "الاسم" })}</Label>
           <Input id="name" name="name" autoComplete="name" required />
         </div>
         <div className="space-y-2">
@@ -111,11 +111,11 @@ const ContactForm = () => {
       {topic === "visit" && (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="space-y-2">
-            <Label htmlFor="date">{tx({ en: "Preferred date and time", ja: "ご希望の日時", id: "Tanggal dan jam yang diinginkan", ar: "الموعد المفضل" })}</Label>
+            <Label htmlFor="date">{tx({ en: "Preferred date and time", bn: "পছন্দের তারিখ ও সময়", ja: "ご希望の日時", id: "Tanggal dan jam yang diinginkan", ar: "الموعد المفضل" })}</Label>
             <Input id="date" name="preferred_date" />
           </div>
           <div className="space-y-2">
-            <Label htmlFor="people">{tx({ en: "Number of people", ja: "人数", id: "Jumlah orang", ar: "عدد الأشخاص" })}</Label>
+            <Label htmlFor="people">{tx({ en: "Number of people", bn: "মানুষের সংখ্যা", ja: "人数", id: "Jumlah orang", ar: "عدد الأشخاص" })}</Label>
             <Input id="people" name="people" inputMode="numeric" />
           </div>
         </div>
@@ -124,7 +124,7 @@ const ContactForm = () => {
       {topic === "quran" && (
         <div className="space-y-2">
           <Label htmlFor="address">
-            {tx({ en: "Postal address (if you want it posted), or write that you will pick it up", ja: "郵送をご希望の場合はご住所、または受け取りに来られる旨をご記入ください", id: "Alamat pos (bila ingin dikirim), atau tulis bahwa Anda akan mengambilnya", ar: "العنوان البريدي (إن أردت الإرسال)، أو اكتب أنك ستستلمه بنفسك" })}
+            {tx({ en: "Postal address (if you want it posted), or write that you will pick it up", bn: "ডাকযোগে চাইলে আপনার ঠিকানা লিখুন, অথবা লিখুন যে আপনি নিজে এসে নেবেন", ja: "郵送をご希望の場合はご住所、または受け取りに来られる旨をご記入ください", id: "Alamat pos (bila ingin dikirim), atau tulis bahwa Anda akan mengambilnya", ar: "العنوان البريدي (إن أردت الإرسال)، أو اكتب أنك ستستلمه بنفسك" })}
           </Label>
           <Textarea id="address" name="address" className="min-h-[70px]" />
         </div>
@@ -142,7 +142,7 @@ const ContactForm = () => {
       {state === "error" && (
         <p className="text-sm text-destructive flex items-center gap-2">
           <Mail className="h-4 w-4" />
-          {tx({ en: "Sorry, the message could not be sent. Please email us at", ja: "送信できませんでした。こちらへメールしてください：", id: "Maaf, pesan tidak terkirim. Silakan email kami di", ar: "عذرًا، لم تُرسل الرسالة. راسلنا على" })}{" "}
+          {tx({ en: "Sorry, the message could not be sent. Please email us at", bn: "দুঃখিত, বার্তাটি পাঠানো যায়নি। অনুগ্রহ করে এই ঠিকানায় ইমেইল করুন", ja: "送信できませんでした。こちらへメールしてください：", id: "Maaf, pesan tidak terkirim. Silakan email kami di", ar: "عذرًا، لم تُرسل الرسالة. راسلنا على" })}{" "}
           <a className="underline" href={`mailto:${site.email}`}>{site.email}</a>
         </p>
       )}

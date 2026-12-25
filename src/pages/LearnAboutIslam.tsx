@@ -14,7 +14,7 @@ const SOURCES = [
     name: "Quran.com",
     url: "https://quran.com",
     what: {
-      en: "The Qur'an in Arabic, with the English translation of the meaning (Saheeh International).",
+      en: "The Qur'an in Arabic, with the English translation of the meaning (Saheeh International).", bn: "আরবিতে কুরআন, অর্থের ইংরেজি অনুবাদসহ (Saheeh International)।",
       ja: "アラビア語のクルアーンと、英語の意味の翻訳（Saheeh International）。",
       id: "Al-Qur'an berbahasa Arab, dengan terjemahan makna bahasa Inggris (Saheeh International).",
       ar: "القرآن الكريم بالعربية مع ترجمة معانيه بالإنجليزية (صحيح إنترناشونال).",
@@ -24,17 +24,28 @@ const SOURCES = [
     name: "Qur'an Kemenag RI",
     url: "https://quran.kemenag.go.id",
     what: {
-      en: "The Indonesian translation of the meaning of the Qur'an by the Ministry of Religious Affairs of Indonesia.",
+      en: "The Indonesian translation of the meaning of the Qur'an by the Ministry of Religious Affairs of Indonesia.", bn: "ইন্দোনেশিয়ার ধর্ম মন্ত্রণালয়ের করা কুরআনের অর্থের ইন্দোনেশীয় অনুবাদ।",
       ja: "インドネシア宗教省によるクルアーンの意味のインドネシア語訳。",
       id: "Terjemahan makna Al-Qur'an dalam bahasa Indonesia dari Kementerian Agama Republik Indonesia.",
       ar: "ترجمة معاني القرآن بالإندونيسية من وزارة الشؤون الدينية الإندونيسية.",
     },
   },
   {
+    name: "Tanzil.net (বাংলা)",
+    url: "https://tanzil.net/trans/bn.bengali",
+    what: {
+      en: "The Bengali translation of the meaning of the Qur'an by Muhiuddin Khan.",
+      bn: "মুহিউদ্দীন খানের করা কুরআনের অর্থের বাংলা অনুবাদ।",
+      ja: "ムヒウッディーン・ハーンによるクルアーンの意味のベンガル語訳。",
+      id: "Terjemahan makna Al-Qur'an dalam bahasa Bengali oleh Muhiuddin Khan.",
+      ar: "ترجمة معاني القرآن إلى البنغالية لمحيي الدين خان.",
+    },
+  },
+  {
     name: "Sunnah.com",
     url: "https://sunnah.com",
     what: {
-      en: "The hadith collections (al-Bukhari, Muslim and others) in Arabic and English. We use only sahih (authentic) hadith.",
+      en: "The hadith collections (al-Bukhari, Muslim and others) in Arabic and English. We use only sahih (authentic) hadith.", bn: "হাদিস সংকলন (বুখারি, মুসলিম ও অন্যান্য) আরবি ও ইংরেজিতে। আমরা শুধু সহিহ হাদিস ব্যবহার করি।",
       ja: "ハディース集（ブハーリー、ムスリムなど）のアラビア語と英語。当サイトでは真正（サヒーフ）なハディースのみを使っています。",
       id: "Kitab-kitab hadis (al-Bukhari, Muslim, dan lainnya) dalam bahasa Arab dan Inggris. Kami hanya memakai hadis sahih.",
       ar: "كتب الحديث (البخاري ومسلم وغيرهما) بالعربية والإنجليزية، ولا نستعمل إلا الحديث الصحيح.",
@@ -44,7 +55,7 @@ const SOURCES = [
     name: "Dorar.net (الدرر السنية)",
     url: "https://dorar.net/hadith",
     what: {
-      en: "Arabic hadith encyclopedia, used to check the grading of every hadith.",
+      en: "Arabic hadith encyclopedia, used to check the grading of every hadith.", bn: "আরবি হাদিস বিশ্বকোষ, প্রতিটি হাদিসের মান যাচাই করতে ব্যবহৃত।",
       ja: "アラビア語のハディース百科。各ハディースの真正さの確認に使っています。",
       id: "Ensiklopedia hadis berbahasa Arab, untuk memeriksa derajat setiap hadis.",
       ar: "الموسوعة الحديثية، نتحقق بها من درجة كل حديث.",
@@ -67,7 +78,7 @@ const LearnAboutIslam = () => {
         <div className="container mx-auto max-w-5xl space-y-8">
           <p className="text-center text-lg text-muted-foreground max-w-3xl mx-auto">
             {tx({
-              en: "Short, simple pages with evidence from the Qur'an and the authentic Sunnah. Choose a topic.",
+              en: "Short, simple pages with evidence from the Qur'an and the authentic Sunnah. Choose a topic.", bn: "কুরআন ও সহিহ সুন্নাহর দলিলসহ সংক্ষিপ্ত ও সহজ পৃষ্ঠা। একটি বিষয় বেছে নিন।",
               ja: "クルアーンと真正なスンナを根拠にした、短くやさしい解説です。テーマを選んでください。",
               id: "Halaman singkat dan sederhana dengan dalil dari Al-Qur'an dan Sunnah yang sahih. Pilih topik.",
               ar: "صفحات قصيرة وبسيطة بأدلة من القرآن والسنة الصحيحة. اختر موضوعًا.",
@@ -82,7 +93,7 @@ const LearnAboutIslam = () => {
                     <h2 className="text-xl font-bold">{tx(topic.title)}</h2>
                     <p className="text-muted-foreground">{tx(topic.summary)}</p>
                     <span className="inline-flex items-center gap-1 text-primary font-medium">
-                      {tx({ en: "Read", ja: "読む", id: "Baca", ar: "اقرأ" })}
+                      {tx({ en: "Read", bn: "পড়ুন", ja: "読む", id: "Baca", ar: "اقرأ" })}
                       <ArrowRight className="h-4 w-4 rtl:rotate-180" />
                     </span>
                   </CardContent>
@@ -93,12 +104,12 @@ const LearnAboutIslam = () => {
               <Card className="h-full hover-lift group-hover:border-primary/50 transition-smooth">
                 <CardContent className="p-6 space-y-3">
                   <p className="font-quran text-2xl text-secondary" dir="rtl">أسماء الله الحسنى</p>
-                  <h2 className="text-xl font-bold">{tx({ en: "The Beautiful Names of Allah", ja: "アッラーの美しい御名", id: "Asmaul Husna", ar: "أسماء الله الحسنى" })}</h2>
+                  <h2 className="text-xl font-bold">{tx({ en: "The Beautiful Names of Allah", bn: "আল্লাহর সুন্দর নামসমূহ", ja: "アッラーの美しい御名", id: "Asmaul Husna", ar: "أسماء الله الحسنى" })}</h2>
                   <p className="text-muted-foreground">
-                    {tx({ en: "99 Names, each with a short meaning and its source in the Qur'an or Sunnah.", ja: "99の御名と、その意味と出典（クルアーン・スンナ）。", id: "99 nama, masing-masing dengan makna singkat dan sumbernya dari Al-Qur'an atau Sunnah.", ar: "٩٩ اسمًا، لكل اسم معنى مختصر ومصدره من القرآن أو السنة." })}
+                    {tx({ en: "99 Names, each with a short meaning and its source in the Qur'an or Sunnah.", bn: "৯৯টি নাম, প্রতিটির সংক্ষিপ্ত অর্থ ও কুরআন বা সুন্নাহ থেকে উৎসসহ।", ja: "99の御名と、その意味と出典（クルアーン・スンナ）。", id: "99 nama, masing-masing dengan makna singkat dan sumbernya dari Al-Qur'an atau Sunnah.", ar: "٩٩ اسمًا، لكل اسم معنى مختصر ومصدره من القرآن أو السنة." })}
                   </p>
                   <span className="inline-flex items-center gap-1 text-primary font-medium">
-                    {tx({ en: "Read", ja: "読む", id: "Baca", ar: "اقرأ" })}
+                    {tx({ en: "Read", bn: "পড়ুন", ja: "読む", id: "Baca", ar: "اقرأ" })}
                     <ArrowRight className="h-4 w-4 rtl:rotate-180" />
                   </span>
                 </CardContent>
@@ -112,7 +123,7 @@ const LearnAboutIslam = () => {
                     <h2 className="text-xl font-bold">{tx(topic.title)}</h2>
                     <p className="text-muted-foreground">{tx(topic.summary)}</p>
                     <span className="inline-flex items-center gap-1 text-primary font-medium">
-                      {tx({ en: "Read", ja: "読む", id: "Baca", ar: "اقرأ" })}
+                      {tx({ en: "Read", bn: "পড়ুন", ja: "読む", id: "Baca", ar: "اقرأ" })}
                       <ArrowRight className="h-4 w-4 rtl:rotate-180" />
                     </span>
                   </CardContent>
@@ -126,14 +137,14 @@ const LearnAboutIslam = () => {
                   <h2 className="text-xl font-bold">{t("nav.peace")}</h2>
                   <p className="text-muted-foreground">
                     {tx({
-                      en: "What salam means, and Nagasaki, the City of Peace.",
+                      en: "What salam means, and Nagasaki, the City of Peace.", bn: "সালামের অর্থ, এবং শান্তির শহর নাগাসাকি।",
                       ja: "「サラーム」の意味と、平和の街・長崎。",
                       id: "Makna salam, dan Nagasaki, Kota Perdamaian.",
                       ar: "معنى السلام، وناغاساكي مدينة السلام.",
                     })}
                   </p>
                   <span className="inline-flex items-center gap-1 text-primary font-medium">
-                    {tx({ en: "Read", ja: "読む", id: "Baca", ar: "اقرأ" })}
+                    {tx({ en: "Read", bn: "পড়ুন", ja: "読む", id: "Baca", ar: "اقرأ" })}
                     <ArrowRight className="h-4 w-4 rtl:rotate-180" />
                   </span>
                 </CardContent>
@@ -145,7 +156,7 @@ const LearnAboutIslam = () => {
             <CardContent className="p-6 flex flex-col md:flex-row items-center gap-4 justify-between text-center md:text-start">
               <p className="text-lg">
                 {tx({
-                  en: "Have a question that is not answered here? We are happy to help.",
+                  en: "Have a question that is not answered here? We are happy to help.", bn: "এখানে আপনার প্রশ্নের উত্তর নেই? আমরা সাহায্য করতে পেরে খুশি।",
                   ja: "ここにない質問はありますか？お気軽にどうぞ。",
                   id: "Punya pertanyaan yang belum terjawab di sini? Kami senang membantu.",
                   ar: "هل لديك سؤال لم تجد جوابه هنا؟ يسعدنا مساعدتك.",
@@ -175,11 +186,11 @@ const LearnAboutIslam = () => {
           <div className="text-center space-y-2">
             <Library className="h-8 w-8 mx-auto text-secondary" />
             <h2 className="text-3xl font-bold">
-              {tx({ en: "Our sources", ja: "当サイトの出典", id: "Sumber kami", ar: "مصادرنا" })}
+              {tx({ en: "Our sources", bn: "আমাদের উৎস", ja: "当サイトの出典", id: "Sumber kami", ar: "مصادرنا" })}
             </h2>
             <p className="text-muted-foreground max-w-3xl mx-auto">
               {tx({
-                en: "Everything on this website comes from the Qur'an and the authentic (sahih) Sunnah, checked on these trusted websites.",
+                en: "Everything on this website comes from the Qur'an and the authentic (sahih) Sunnah, checked on these trusted websites.", bn: "এই ওয়েবসাইটের সবকিছু কুরআন ও সহিহ সুন্নাহ থেকে নেওয়া, এবং এই নির্ভরযোগ্য ওয়েবসাইটগুলোতে যাচাই করা।",
                 ja: "このサイトの内容はすべて、クルアーンと真正（サヒーフ）なスンナに基づき、以下の信頼できるサイトで確認しています。",
                 id: "Semua isi situs ini berasal dari Al-Qur'an dan Sunnah yang sahih, diperiksa di situs-situs tepercaya berikut.",
                 ar: "كل ما في هذا الموقع مأخوذ من القرآن الكريم والسنة الصحيحة، ومُراجَع على هذه المواقع الموثوقة.",

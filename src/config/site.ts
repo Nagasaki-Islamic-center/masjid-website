@@ -12,13 +12,13 @@ export const site = {
   url: "https://nagasakiislamiccenter.com",
 
   address: {
-    en: "7-9 Kawaguchi-machi, Nagasaki 852-8108",
+    en: "7-9 Kawaguchi-machi, Nagasaki 852-8108", bn: "7-9 Kawaguchi-machi, Nagasaki 852-8108, জাপান",
     ja: "〒852-8108 長崎県長崎市川口町7-9",
     id: "7-9 Kawaguchi-machi, Nagasaki 852-8108",
     ar: "7-9 كاواغوتشي-ماتشي، ناغاساكي 852-8108",
   },
   nearestStop: {
-    en: "Nearest tram stop: Daigaku-byoin (University Hospital)",
+    en: "Nearest tram stop: Daigaku-byoin (University Hospital)", bn: "নিকটতম ট্রাম স্টপ: দাইগাকু-বিয়োইন (বিশ্ববিদ্যালয় হাসপাতাল)",
     ja: "最寄りの電停：大学病院",
     id: "Halte trem terdekat: Daigaku-byoin (Rumah Sakit Universitas)",
     ar: "أقرب محطة ترام: دايغاكو-بيوئين (مستشفى الجامعة)",

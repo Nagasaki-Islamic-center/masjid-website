@@ -17,6 +17,7 @@ import Visit from "./pages/Visit";
 import Khutba from "./pages/Khutba";
 import LearnTopic from "./pages/LearnTopic";
 import Reminders from "./pages/Reminders";
+import NamesOfAllah from "./pages/NamesOfAllah";
 import "./Scrollbar.css";
 
 // Pages
@@ -62,6 +63,7 @@ const App = () => (
                 <Route path="/learn-about-islam" element={<LearnAboutIslam />} />
                 <Route path="/learn-about-islam/:slug" element={<LearnTopic />} />
                 <Route path="/reminders" element={<Reminders />} />
+                <Route path="/names-of-allah" element={<NamesOfAllah />} />
                 <Route path="/islam-and-peace" element={<IslamAndPeace />} />
                 <Route path="/visit" element={<Visit />} />
                 <Route path="/khutba" element={<Khutba />} />

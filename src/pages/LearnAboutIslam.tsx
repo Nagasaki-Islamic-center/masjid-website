@@ -89,6 +89,21 @@ const LearnAboutIslam = () => {
                 </Card>
               </Link>
             ))}
+            <Link to="/names-of-allah" className="group">
+              <Card className="h-full hover-lift group-hover:border-primary/50 transition-smooth">
+                <CardContent className="p-6 space-y-3">
+                  <p className="font-quran text-2xl text-secondary" dir="rtl">أسماء الله الحسنى</p>
+                  <h2 className="text-xl font-bold">{tx({ en: "The Beautiful Names of Allah", ja: "アッラーの美しい御名", id: "Asmaul Husna", ar: "أسماء الله الحسنى" })}</h2>
+                  <p className="text-muted-foreground">
+                    {tx({ en: "81 Names from the Qur'an, each with a short meaning and its verse.", ja: "クルアーンに出てくる81の御名と、その意味と節。", id: "81 nama dari Al-Qur'an, masing-masing dengan makna singkat dan ayatnya.", ar: "٨١ اسمًا من القرآن، لكل اسم معنى مختصر وآيته." })}
+                  </p>
+                  <span className="inline-flex items-center gap-1 text-primary font-medium">
+                    {tx({ en: "Read", ja: "読む", id: "Baca", ar: "اقرأ" })}
+                    <ArrowRight className="h-4 w-4 rtl:rotate-180" />
+                  </span>
+                </CardContent>
+              </Card>
+            </Link>
             <Link to="/islam-and-peace" className="group">
               <Card className="h-full hover-lift group-hover:border-primary/50 transition-smooth">
                 <CardContent className="p-6 space-y-3">

@@ -27,10 +27,10 @@ const NamesOfAllah = () => {
           </h1>
           <p className="text-lg text-white/90">
             {tx({
-              en: "Each Name with a short meaning and a verse of the Qur'an where it appears.",
-              ja: "それぞれの御名に、短い意味と、その御名が出てくるクルアーンの節を添えました。",
-              id: "Setiap nama dengan makna singkat dan ayat Al-Qur'an tempat nama itu disebut.",
-              ar: "كل اسم مع معنى مختصر وآية من القرآن ورد فيها.",
+              en: "99 Names, each with a short meaning and its source: a verse of the Qur'an or an authentic hadith.",
+              ja: "99の御名に、短い意味と出典（クルアーンの節または真正なハディース）を添えました。",
+              id: "99 nama, masing-masing dengan makna singkat dan sumbernya: ayat Al-Qur'an atau hadis sahih.",
+              ar: "تسعة وتسعون اسمًا، لكل اسم معنى مختصر ومصدره من القرآن أو السنة الصحيحة.",
             })}
           </p>
         </div>
@@ -72,6 +72,11 @@ const NamesOfAllah = () => {
                     <p dir="rtl" lang="ar" className="font-quran text-3xl text-primary">{n.ar}</p>
                     <p className="font-semibold text-secondary">{n.tr}</p>
                     <p className="text-sm leading-relaxed">{tx(n.meaning)}</p>
+{n.hadith ? (
+                      <a href={n.hadith.link} target="_blank" rel="noopener noreferrer" className="inline-block text-xs text-muted-foreground underline underline-offset-4 hover:text-primary">
+                        {n.hadith.label}
+                      </a>
+                    ) : (
                     <a
                       href={`https://quran.com/${s}/${a}`}
                       target="_blank"
@@ -80,6 +85,7 @@ const NamesOfAllah = () => {
                     >
                       {tx({ en: `Qur'an ${n.ref} (${n.surah})`, ja: `クルアーン ${n.ref}`, id: `QS ${n.surah} ${n.ref}`, ar: `القرآن ${n.ref}` })}
                     </a>
+                    )}
                   </CardContent>
                 </Card>
               );
@@ -88,10 +94,10 @@ const NamesOfAllah = () => {
 
           <p className="text-xs text-center text-muted-foreground max-w-3xl mx-auto">
             {tx({
-              en: "The 81 Names found in the Qur'an, following Shaykh Ibn 'Uthaymin's list (al-Qawa'id al-Muthla); he adds 18 more from the Sunnah, and Allah's Names are not limited to any list. Meanings are short summaries after al-Sa'di's explanation (Az-Zahir and Al-Batin from Sahih Muslim 2713). Qur'an 7:180: Saheeh International (English), Kemenag (Indonesian). Hadith: sunnah.com (English adapted). Other translations of the meanings: Nagasaki Islamic Center.",
-              ja: "クルアーンに出てくる81の御名を、イブン・ウサイミーン師の一覧（『アル＝カワーイド・アル＝ムスラー』）に従って掲載しています。師はスンナからさらに18の御名を加えており、アッラーの御名はどの一覧にも限られません。意味はサアディーの解説を短くまとめたものです（ザーヒルとバーティンはサヒーフ・ムスリム2713より）。その他の意味の翻訳：長崎イスラミックセンター。",
-              id: "81 nama yang terdapat dalam Al-Qur'an, mengikuti daftar Syaikh Ibnu 'Utsaimin (al-Qawa'id al-Mutsla); beliau menambahkan 18 nama dari Sunnah, dan nama-nama Allah tidak terbatas pada daftar mana pun. Makna diringkas dari penjelasan as-Sa'di (az-Zhahir dan al-Bathin dari Shahih Muslim 2713). QS 7:180: terjemahan Kemenag. Hadis: sunnah.com. Terjemahan makna lainnya: Nagasaki Islamic Center.",
-              ar: "الأسماء الواردة في القرآن (٨١ اسمًا) على قائمة الشيخ ابن عثيمين في القواعد المثلى، وأضاف ١٨ اسمًا من السنة، وأسماء الله لا تنحصر في عدد. والمعاني مختصرة من شرح السعدي، وتفسير الظاهر والباطن من صحيح مسلم ٢٧١٣.",
+              en: "99 Names following Shaykh Ibn 'Uthaymin's list (al-Qawa'id al-Muthla): 81 from the Qur'an and 18 from the authentic Sunnah (Al-Jawad and Al-Muhsin are graded sahih by al-Albani; some earlier scholars weakened them). Allah's Names are not limited to this number; the hadith of the 99 Names does not say which they are. Meanings are short summaries drawn mainly from al-Sa'di and Ibn 'Uthaymin (Az-Zahir and Al-Batin from Sahih Muslim 2713). Qur'an 7:180: Saheeh International (English), Kemenag (Indonesian). Hadith: sunnah.com (English adapted). Other translations of the meanings: Nagasaki Islamic Center.",
+              ja: "イブン・ウサイミーン師の一覧（『アル＝カワーイド・アル＝ムスラー』）に従った99の御名です（クルアーンから81、真正なスンナから18。アル＝ジャワードとアル＝ムフスィンはアルバーニーが真正と判定し、一部の古い学者は弱いとしています）。アッラーの御名はこの数に限られず、99の御名のハディースもどの御名かを特定していません。意味は主にサアディーとイブン・ウサイミーンの解説を短くまとめたものです（ザーヒルとバーティンはサヒーフ・ムスリム2713より）。その他の意味の翻訳：長崎イスラミックセンター。",
+              id: "99 nama mengikuti daftar Syaikh Ibnu 'Utsaimin (al-Qawa'id al-Mutsla): 81 dari Al-Qur'an dan 18 dari Sunnah yang sahih (al-Jawad dan al-Muhsin dinilai sahih oleh al-Albani; sebagian ulama terdahulu melemahkannya). Nama-nama Allah tidak terbatas pada jumlah ini; hadis 99 nama tidak menyebutkan nama-nama tersebut satu per satu. Makna diringkas terutama dari penjelasan as-Sa'di dan Ibnu 'Utsaimin (az-Zhahir dan al-Bathin dari Shahih Muslim 2713). QS 7:180: terjemahan Kemenag. Hadis: sunnah.com. Terjemahan makna lainnya: Nagasaki Islamic Center.",
+              ar: "تسعة وتسعون اسمًا على قائمة الشيخ ابن عثيمين في القواعد المثلى: ٨١ من القرآن و١٨ من السنة الصحيحة (الجواد والمحسن صححهما الألباني، وضعّفهما بعض المتقدمين). وأسماء الله لا تنحصر في عدد، وحديث التسعة والتسعين لم يعيّنها. والمعاني مختصرة أساسًا من شرح السعدي وابن عثيمين، وتفسير الظاهر والباطن من صحيح مسلم ٢٧١٣.",
             })}
           </p>
         </div>

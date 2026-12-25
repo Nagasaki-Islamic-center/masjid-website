@@ -95,7 +95,7 @@ const LearnAboutIslam = () => {
                   <p className="font-quran text-2xl text-secondary" dir="rtl">أسماء الله الحسنى</p>
                   <h2 className="text-xl font-bold">{tx({ en: "The Beautiful Names of Allah", ja: "アッラーの美しい御名", id: "Asmaul Husna", ar: "أسماء الله الحسنى" })}</h2>
                   <p className="text-muted-foreground">
-                    {tx({ en: "81 Names from the Qur'an, each with a short meaning and its verse.", ja: "クルアーンに出てくる81の御名と、その意味と節。", id: "81 nama dari Al-Qur'an, masing-masing dengan makna singkat dan ayatnya.", ar: "٨١ اسمًا من القرآن، لكل اسم معنى مختصر وآيته." })}
+                    {tx({ en: "99 Names, each with a short meaning and its source in the Qur'an or Sunnah.", ja: "99の御名と、その意味と出典（クルアーン・スンナ）。", id: "99 nama, masing-masing dengan makna singkat dan sumbernya dari Al-Qur'an atau Sunnah.", ar: "٩٩ اسمًا، لكل اسم معنى مختصر ومصدره من القرآن أو السنة." })}
                   </p>
                   <span className="inline-flex items-center gap-1 text-primary font-medium">
                     {tx({ en: "Read", ja: "読む", id: "Baca", ar: "اقرأ" })}

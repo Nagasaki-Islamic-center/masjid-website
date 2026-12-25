@@ -74,7 +74,7 @@ const LearnAboutIslam = () => {
             })}
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {topics.map((topic) => (
+            {topics.slice(0, 1).map((topic) => (
               <Link key={topic.slug} to={`/learn-about-islam/${topic.slug}`} className="group">
                 <Card className="h-full hover-lift group-hover:border-primary/50 transition-smooth">
                   <CardContent className="p-6 space-y-3">
@@ -104,6 +104,21 @@ const LearnAboutIslam = () => {
                 </CardContent>
               </Card>
             </Link>
+            {topics.slice(1).map((topic) => (
+              <Link key={topic.slug} to={`/learn-about-islam/${topic.slug}`} className="group">
+                <Card className="h-full hover-lift group-hover:border-primary/50 transition-smooth">
+                  <CardContent className="p-6 space-y-3">
+                    <TopicIcon icon={topic.icon} className="h-8 w-8 text-secondary" />
+                    <h2 className="text-xl font-bold">{tx(topic.title)}</h2>
+                    <p className="text-muted-foreground">{tx(topic.summary)}</p>
+                    <span className="inline-flex items-center gap-1 text-primary font-medium">
+                      {tx({ en: "Read", ja: "読む", id: "Baca", ar: "اقرأ" })}
+                      <ArrowRight className="h-4 w-4 rtl:rotate-180" />
+                    </span>
+                  </CardContent>
+                </Card>
+              </Link>
+            ))}
             <Link to="/islam-and-peace" className="group">
               <Card className="h-full hover-lift group-hover:border-primary/50 transition-smooth">
                 <CardContent className="p-6 space-y-3">

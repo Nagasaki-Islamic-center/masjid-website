@@ -15,7 +15,8 @@ const LearnTeaser = () => {
         <h2 className="text-3xl font-bold text-foreground">{t("learn.homeTitle")}</h2>
         <p className="text-lg text-muted-foreground">{t("learn.homeBody")}</p>
         <div className="flex flex-wrap justify-center gap-3">
-          {topics.map((topic) => (
+          {topics.flatMap((topic, i) => {
+            const chip = (
             <Link
               key={topic.slug}
               to={`/learn-about-islam/${topic.slug}`}
@@ -24,7 +25,20 @@ const LearnTeaser = () => {
               <TopicIcon icon={topic.icon} className="h-5 w-5 text-secondary" />
               {tx(topic.title)}
             </Link>
-          ))}
+            );
+            if (i !== 0) return [chip];
+            return [
+              chip,
+              <Link
+                key="names-of-allah"
+                to="/names-of-allah"
+                className="inline-flex items-center gap-2 px-4 py-3 rounded-full bg-card border hover:border-primary hover:text-primary transition-smooth"
+              >
+                <span className="font-quran text-secondary" dir="rtl">أسماء الله الحسنى</span>
+                {tx({ en: "Names of Allah", ja: "アッラーの御名", id: "Asmaul Husna", ar: "" })}
+              </Link>,
+            ];
+          })}
         </div>
         <Button asChild size="lg">
           <Link to="/learn-about-islam" className="inline-flex items-center">

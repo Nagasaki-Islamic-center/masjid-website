@@ -7,7 +7,6 @@ import type { Localized } from "@/i18n/LanguageProvider";
  * Hadith: Sahih al-Bukhari / Sahih Muslim only, Arabic from sunnah.com; English is a plain,
  * faithful wording based on sunnah.com.
  * Japanese verse text is word for word from 『クルアーン やさしい和訳』 (from Mohamed's page photos).
- * Verses still marked （意味） (112:1–4, 2:173) are an explanation of the meaning until their page photo arrives.
  * To add a topic, copy one object and give it a new slug.
  */
 
@@ -72,11 +71,11 @@ export const topics: Topic[] = [
         ar: "قُلْ هُوَ ٱللَّهُ أَحَدٌ ۝ ٱللَّهُ ٱلصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
         meaning: {
           en: "Say, “He is Allah, [who is] One, Allah, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent.”", bn: "বল, ‘তিনিই আল্লাহ্, এক-অদ্বিতীয়, আল্লাহ্ কাহারও মুখাপেক্ষী নন, সকলেই তাঁহার মুখাপেক্ষী; তিনি কাহাকেও জন্ম দেন নাই এবং তাঁহাকেও জন্ম দেওয়া হয় নাই, এবং তাঁহার সমতুল্য কেহই নাই।’",
-          ja: "（意味）言いなさい。「かれはアッラー、唯一なるお方。アッラーは、すべてのものが頼るお方。産みもせず、産まれもしない。かれに並ぶものは何一つない。」",
+          ja: "（ムハンマドよ）言いなさい、かれ、アッラーは、唯一な方。アッラーは永遠で、産むこともなければ、産んでもらったわけでもない。かれに対等なものは、何もないのです。",
           id: "Katakanlah (Muhammad), “Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. (Allah) tidak beranak dan tidak pula diperanakkan. Dan tidak ada sesuatu yang setara dengan Dia.”",
           ar: "",
         },
-        ref: { en: "Qur'an, Al-Ikhlas 112:1–4", bn: "কুরআন, সূরা আল-ইখলাস ১১২:১–৪", ja: "クルアーン 純正章 112:1〜4", id: "QS Al-Ikhlas 112:1–4", ar: "سورة الإخلاص ١–٤" },
+        ref: { en: "Qur'an, Al-Ikhlas 112:1–4", bn: "কুরআন, সূরা আল-ইখলাস ১১২:১–৪", ja: "クルアーン 純正章 112:1〜4（『クルアーン やさしい和訳』より）", id: "QS Al-Ikhlas 112:1–4", ar: "سورة الإخلاص ١–٤" },
         link: "https://quran.com/112",
       },
       {
@@ -159,11 +158,11 @@ export const topics: Topic[] = [
         ar: "إِنَّمَا حَرَّمَ عَلَيْكُمُ ٱلْمَيْتَةَ وَٱلدَّمَ وَلَحْمَ ٱلْخِنزِيرِ وَمَآ أُهِلَّ بِهِۦ لِغَيْرِ ٱللَّهِ ۖ فَمَنِ ٱضْطُرَّ غَيْرَ بَاغٍ وَلَا عَادٍ فَلَآ إِثْمَ عَلَيْهِ ۚ إِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
         meaning: {
           en: "“He has only forbidden to you dead animals, blood, the flesh of swine, and that which has been dedicated to other than Allah. But whoever is forced [by necessity], neither desiring [it] nor transgressing [its limit], there is no sin upon him. Indeed, Allah is Forgiving and Merciful.”", bn: "নিশ্চয় আল্লাহ্ মৃত জন্তু, রক্ত, শূকর-মাংস এবং যাহার উপর আল্লাহ্র নাম ব্যতীত অন্যের নাম উচ্চারিত হইয়াছে তাহা তোমাদের জন্য হারাম করিয়াছেন। কিন্তু যে অনন্যোপায় অথচ নাফরমান কিংবা সীমালংঘনকারী নয় তাহার কোন পাপ হইবে না। নিশ্চয়ই আল্লাহ্ অতি ক্ষমাশীল, পরম দয়ালু।",
-          ja: "（意味）アッラーがあなたがたに禁じたのは、死んだ動物、血、豚の肉、そしてアッラー以外の名を唱えて捧げられたものだけである。しかし、望んだり限度を越えたりすることなく、やむを得ず食べた者には罪はない。まことにアッラーは寛容で慈悲深いお方である。",
+          ja: "かれは、あなた方に死肉、血、豚肉、そしてアッラー以外の名を唱えられ（屠畜された）ものだけを禁忌としました。ただし（生存の）必要に迫られ、（また）故意でもなく過剰でもない場合は、罪にはなりません。アッラーはよく赦すお方で、慈愛深いお方なのです。",
           id: "“Sesungguhnya Dia hanya mengharamkan atasmu bangkai, darah, daging babi, dan (daging) hewan yang disembelih dengan (menyebut nama) selain Allah. Tetapi barang siapa terpaksa (memakannya), bukan karena menginginkannya dan tidak (pula) melampaui batas, maka tidak ada dosa baginya. Sungguh, Allah Maha Pengampun, Maha Penyayang.”",
           ar: "",
         },
-        ref: { en: "Qur'an, Al-Baqarah 2:173", bn: "কুরআন, সূরা আল-বাকারা ২:১৭৩", ja: "クルアーン 雌牛章 2:173", id: "QS Al-Baqarah 2:173", ar: "سورة البقرة ١٧٣" },
+        ref: { en: "Qur'an, Al-Baqarah 2:173", bn: "কুরআন, সূরা আল-বাকারা ২:১৭৩", ja: "クルアーン 雌牛章 2:173（『クルアーン やさしい和訳』より）", id: "QS Al-Baqarah 2:173", ar: "سورة البقرة ١٧٣" },
         link: "https://quran.com/2/173",
       },
       {

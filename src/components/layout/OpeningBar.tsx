@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { DoorOpen } from "lucide-react";
+import { DoorOpen, HandHeart } from "lucide-react";
 import { getFajrOpening } from "@/utils/prayerTimes";
 import { useLanguage } from "@/i18n/LanguageProvider";
 
@@ -30,31 +30,39 @@ const OpeningBar = () => {
   });
 
   const sorry = tx({
-    en: "Sorry: no imam right now. We are collecting donations to hire one",
-    ja: "イマーム不在のため申し訳ありません。招へいのためのご寄付を募っています",
-    id: "Mohon maaf: belum ada imam. Kami mengumpulkan donasi untuk merekrut imam",
-    ar: "نعتذر: لا يوجد إمام حاليًا، ونحن نجمع التبرعات لتعيين إمام",
-    bn: "দুঃখিত: এখন ইমাম নেই। ইমাম নিয়োগের জন্য অনুদান সংগ্রহ চলছে",
+    en: "Sorry, no imam yet: help us hire one",
+    ja: "イマーム不在：招へいへのご寄付を",
+    id: "Maaf, belum ada imam: bantu kami",
+    ar: "نعتذر، لا يوجد إمام: ساعدونا في تعيينه",
+    bn: "দুঃখিত, ইমাম নেই: নিয়োগে সাহায্য করুন",
   });
 
+  const donate = tx({ en: "Donate", ja: "寄付する", id: "Donasi", ar: "تبرّع", bn: "অনুদান দিন" });
+
   return (
-    <Link
-      to="/visit#opening-times"
-      className="block bg-secondary text-secondary-foreground text-xs sm:text-sm font-medium hover:brightness-95 transition-smooth"
-    >
-      <div className="container mx-auto px-4 py-1.5 flex flex-wrap items-center justify-center gap-x-3 gap-y-0.5 text-center">
-        <span className="inline-flex items-center gap-1.5 font-bold">
-          <DoorOpen className="h-4 w-4" />
-          {label}
-        </span>
-        <span className="tabular-nums">
-          {fajrL} <bdi dir="ltr">{fajr.start}–{fajr.end}</bdi> · {ishaL} <bdi dir="ltr">20:00–20:30</bdi> · {friL}{" "}
-          <bdi dir="ltr">12:00–13:30</bdi>
-        </span>
-        <span className="font-semibold underline underline-offset-2">{closed}</span>
-        <span className="hidden sm:inline opacity-90">({sorry})</span>
+    <div className="bg-secondary text-secondary-foreground text-xs sm:text-sm font-medium">
+      <div className="container mx-auto px-4 py-1.5 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-center">
+        <Link to="/visit#opening-times" className="flex flex-wrap items-center justify-center gap-x-3 gap-y-0.5 hover:opacity-80 transition-smooth">
+          <span className="inline-flex items-center gap-1.5 font-bold">
+            <DoorOpen className="h-4 w-4" />
+            {label}
+          </span>
+          <span className="tabular-nums">
+            {fajrL} <bdi dir="ltr">{fajr.start}–{fajr.end}</bdi> · {ishaL} <bdi dir="ltr">20:00–20:30</bdi> · {friL}{" "}
+            <bdi dir="ltr">12:00–13:30</bdi>
+          </span>
+          <span className="font-semibold underline underline-offset-2">{closed}</span>
+          <span className="hidden lg:inline opacity-90">({sorry})</span>
+        </Link>
+        <Link
+          to="/donations"
+          className="inline-flex items-center gap-1 rounded-full bg-primary text-primary-foreground px-3 py-0.5 font-bold hover:opacity-90 transition-smooth"
+        >
+          <HandHeart className="h-3.5 w-3.5" />
+          {donate}
+        </Link>
       </div>
-    </Link>
+    </div>
   );
 };
 

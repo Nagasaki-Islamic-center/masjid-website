@@ -62,13 +62,14 @@ const Index = () => {
       <QuickLinks />
 
       {/* Islam & Peace / Nagasaki, City of Peace */}
-      <PeaceBanner />
 
       {/* Welcome everyone */}
       <WelcomeSection />
 
       {/* Reminder posters */}
       <PostersSection />
+
+      <PeaceBanner />
 
 
       {/* About Islam */}

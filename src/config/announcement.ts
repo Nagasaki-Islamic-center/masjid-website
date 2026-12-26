@@ -13,7 +13,7 @@ export const announcement: {
   button: Localized;
   link: string;
 } = {
-  show: true,
+  show: false,
   label: { en: "Islam & Peace", bn: "ইসলাম ও শান্তি", ja: "イスラームと平和", id: "Islam & Perdamaian", ar: "الإسلام والسلام" },
   text: {
     en: "From Nagasaki, the City of Peace: learn what salam means in Islam, and visit us.", bn: "শান্তির শহর নাগাসাকি থেকে: ইসলামে সালামের অর্থ জানুন, এবং আমাদের কাছে আসুন।",

@@ -5,7 +5,7 @@ import {
   MapPin,
   Play,
   Sparkles,
-  Calendar,
+  Calendar, Bird,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -101,6 +101,29 @@ const InteractiveHero = () => {
               <p className="text-2xl md:text-3xl text-white/90 font-medium">
                 {lang === "ja" || lang === "ar" ? "Nagasaki Islamic Center" : "長崎イスラミックセンター"}
               </p>
+
+              {/* Peace message: Islam, a religion of peace, in Nagasaki, the City of Peace */}
+              <Link
+                to="/islam-and-peace"
+                className="group inline-flex items-center gap-3 rounded-2xl border border-secondary/50 bg-secondary/15 backdrop-blur-sm px-5 py-3 hover:bg-secondary/25 transition-smooth max-w-xl"
+              >
+                <Bird className="h-8 w-8 text-secondary shrink-0" />
+                <span className="flex flex-col text-start">
+                  <span className="text-lg md:text-xl font-bold text-white leading-snug">
+                    {tx({
+                      en: "Islam, a religion of peace, in Nagasaki, the City of Peace",
+                      bn: "শান্তির শহর নাগাসাকিতে শান্তির ধর্ম ইসলাম",
+                      ja: "平和の街・長崎で、平和の教えイスラームを",
+                      id: "Islam, agama perdamaian, di Nagasaki, Kota Perdamaian",
+                      ar: "الإسلام دين السلام، في ناغاساكي مدينة السلام",
+                    })}
+                  </span>
+                  <span className="text-sm text-secondary inline-flex items-center gap-1">
+                    {tx({ en: "Learn more", bn: "আরও জানুন", ja: "詳しく見る", id: "Selengkapnya", ar: "اعرف المزيد" })}
+                    <ArrowRight className="h-4 w-4 rtl:rotate-180 group-hover:translate-x-1 transition-transform" />
+                  </span>
+                </span>
+              </Link>
 
               <p className="text-lg text-white/80 max-w-xl leading-relaxed">
                 {tx({

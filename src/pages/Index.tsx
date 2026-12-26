@@ -61,14 +61,15 @@ const Index = () => {
       {/* Most used links */}
       <QuickLinks />
 
+      {/* Islam & Peace / Nagasaki, City of Peace */}
+      <PeaceBanner />
+
       {/* Welcome everyone */}
       <WelcomeSection />
 
       {/* Reminder posters */}
       <PostersSection />
 
-      {/* Islam & Peace / Nagasaki, City of Peace */}
-      <PeaceBanner />
 
       {/* About Islam */}
       <LearnTeaser />

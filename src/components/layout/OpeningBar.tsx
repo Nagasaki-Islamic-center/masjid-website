@@ -30,11 +30,11 @@ const OpeningBar = () => {
   });
 
   const sorry = tx({
-    en: "Sorry: no imam right now, we are hiring a new imam",
-    ja: "現在イマーム不在のため申し訳ありません（新しいイマームを募集中）",
-    id: "Mohon maaf: belum ada imam, kami sedang merekrut imam baru",
-    ar: "نعتذر: لا يوجد إمام حاليًا، ونحن بصدد تعيين إمام جديد",
-    bn: "দুঃখিত: এখন ইমাম নেই, নতুন ইমাম নিয়োগ চলছে",
+    en: "Sorry: no imam right now. We are collecting donations to hire one",
+    ja: "イマーム不在のため申し訳ありません。招へいのためのご寄付を募っています",
+    id: "Mohon maaf: belum ada imam. Kami mengumpulkan donasi untuk merekrut imam",
+    ar: "نعتذر: لا يوجد إمام حاليًا، ونحن نجمع التبرعات لتعيين إمام",
+    bn: "দুঃখিত: এখন ইমাম নেই। ইমাম নিয়োগের জন্য অনুদান সংগ্রহ চলছে",
   });
 
   return (

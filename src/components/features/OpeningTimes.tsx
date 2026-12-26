@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { DoorOpen, Info } from "lucide-react";
 import {
   Card,
@@ -15,7 +16,7 @@ interface OpeningTimesProps {
 
 const OpeningTimes = ({ className = "" }: OpeningTimesProps) => {
   const fajr = getFajrOpening();
-  const { t } = useLanguage();
+  const { t, tx } = useLanguage();
 
   const rows = [
     {
@@ -63,7 +64,12 @@ const OpeningTimes = ({ className = "" }: OpeningTimesProps) => {
         ))}
         <div className="flex items-start gap-3 rounded-lg bg-muted p-4 text-sm text-muted-foreground">
           <Info className="h-5 w-5 shrink-0 text-secondary mt-0.5" />
-          <p>{t("opening.notice")}</p>
+          <div className="space-y-2">
+            <p>{t("opening.notice")}</p>
+            <Link to="/donations" className="inline-flex items-center gap-1 font-semibold text-primary underline underline-offset-4">
+              {tx({ en: "Help us hire an imam", ja: "イマーム招へいのご寄付はこちら", id: "Bantu kami merekrut imam", ar: "ساعدنا في تعيين إمام", bn: "ইমাম নিয়োগে আমাদের সাহায্য করুন" })} →
+            </Link>
+          </div>
         </div>
       </CardContent>
     </Card>

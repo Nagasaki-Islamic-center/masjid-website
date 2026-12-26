@@ -113,7 +113,7 @@ const Visit = () => {
       {/* Opening times + getting here */}
       <section className="pb-12 px-4">
         <div className="container mx-auto max-w-5xl grid lg:grid-cols-2 gap-6 items-start">
-          <OpeningTimes />
+          <div id="opening-times" className="scroll-mt-28"><OpeningTimes /></div>
           <Card>
             <CardContent className="p-6 space-y-4">
               <h2 className="text-xl font-bold flex items-center gap-2">

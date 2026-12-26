@@ -13,6 +13,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { useTheme } from "next-themes";
 import PrayerTimesModal from "@/components/features/PrayerTimesModal";
+import OpeningBar from "@/components/layout/OpeningBar";
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -52,6 +53,7 @@ const Navbar = () => {
     <>
       {/* Navigation Bar */}
       <nav className="sticky top-0 z-50 bg-background/95 backdrop-blur-md border-b border-border shadow-islamic">
+        <OpeningBar />
         <div className="container mx-auto px-4">
           <div className="flex items-center justify-between h-16">
             {/* Logo and Brand */}

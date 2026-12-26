@@ -52,7 +52,7 @@ const en = {
   "opening.jumuah": "Jumu'ah (Friday)",
   "opening.jumuahNote": "Friday khutba and prayer",
   "opening.notice":
-    "We don't have a regular imam at the moment, so the masjid is closed outside these times. We are sorry for the inconvenience.",
+    "We apologize that the masjid is not open all day: we don't have an imam right now. We are in the process of hiring a new imam, in sha' Allah. Until then, the masjid is closed outside these times.",
 
   // Welcome
   "welcome.title": "Everyone Is Welcome",
@@ -155,7 +155,7 @@ const ja: Record<TranslationKey, string> = {
   "opening.jumuah": "金曜礼拝（ジュムア）",
   "opening.jumuahNote": "金曜日の説教と礼拝",
   "opening.notice":
-    "現在、常駐のイマームがいないため、上記以外の時間はモスクを閉めております。ご不便をおかけして申し訳ありません。",
+    "現在イマームが不在のため、終日開館できず申し訳ありません。新しいイマームを迎える準備を進めております（インシャーアッラー）。それまでの間、上記以外の時間はモスクを閉めております。",
 
   "welcome.title": "どなたでも歓迎します",
   "welcome.body":
@@ -251,7 +251,7 @@ const id: Record<TranslationKey, string> = {
   "opening.jumuah": "Salat Jumat",
   "opening.jumuahNote": "Khutbah dan salat Jumat",
   "opening.notice":
-    "Saat ini kami belum memiliki imam tetap, sehingga masjid ditutup di luar waktu-waktu ini. Mohon maaf atas ketidaknyamanannya.",
+    "Mohon maaf, masjid belum dapat buka sepanjang hari karena saat ini kami belum memiliki imam. Kami sedang dalam proses merekrut imam baru, insya Allah. Sampai saat itu, masjid ditutup di luar waktu-waktu ini.",
 
   "welcome.title": "Semua Orang Disambut",
   "welcome.body":
@@ -341,7 +341,7 @@ const ar: Record<TranslationKey, string> = {
   "opening.ishaNote": "وقت ثابت",
   "opening.jumuah": "الجمعة",
   "opening.jumuahNote": "خطبة الجمعة والصلاة",
-  "opening.notice": "لا يوجد لدينا إمام راتب حاليًا، لذلك يكون المسجد مغلقًا في غير هذه الأوقات. نعتذر عن ذلك.",
+  "opening.notice": "نعتذر لأن المسجد لا يُفتح طوال اليوم، فليس لدينا إمام حاليًا، ونحن بصدد تعيين إمام جديد إن شاء الله. وحتى ذلك الحين يكون المسجد مغلقًا في غير هذه الأوقات.",
   "welcome.title": "الجميع مرحَّب بهم",
   "welcome.body": "مسجدنا مفتوح للجميع، مسلمين وغير مسلمين. سواء أردت الصلاة، أو التعرف على الإسلام، أو رؤية مسجد لأول مرة، فأنت على الرحب والسعة.",
   "welcome.schools": "نرحب بزيارة المدارس والمجموعات. يُرجى التواصل معنا مسبقًا لنرتب لكم موعدًا.",
@@ -414,7 +414,7 @@ const bn: Partial<Record<TranslationKey, string>> = {
   "opening.ishaNote": "নির্দিষ্ট সময়",
   "opening.jumuah": "জুমা (শুক্রবার)",
   "opening.jumuahNote": "জুমার খুতবা ও নামাজ",
-  "opening.notice": "এই মুহূর্তে আমাদের কোনো নিয়মিত ইমাম নেই, তাই এই সময়গুলোর বাইরে মসজিদ বন্ধ থাকে। অসুবিধার জন্য আমরা দুঃখিত।",
+  "opening.notice": "আমরা দুঃখিত যে মসজিদ সারাদিন খোলা রাখা যাচ্ছে না, কারণ এই মুহূর্তে আমাদের কোনো ইমাম নেই। ইনশাআল্লাহ, আমরা একজন নতুন ইমাম নিয়োগের প্রক্রিয়ায় আছি। ততদিন পর্যন্ত এই সময়গুলোর বাইরে মসজিদ বন্ধ থাকবে।",
   "welcome.title": "সবাইকে স্বাগতম",
   "welcome.body": "আমাদের মসজিদ মুসলিম ও অমুসলিম সবার জন্য খোলা। আপনি নামাজ পড়তে চান, ইসলাম সম্পর্কে জানতে চান, কিংবা প্রথমবার একটি মসজিদ দেখতে চান — আপনাকে আন্তরিক স্বাগতম।",
   "welcome.schools": "স্কুল ও দলগুলোকে পরিদর্শনে স্বাগতম। অনুগ্রহ করে আগে থেকে যোগাযোগ করুন, আমরা আপনার জন্য সময় ঠিক করে দেব।",

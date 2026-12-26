@@ -29,6 +29,14 @@ const OpeningBar = () => {
     bn: "অন্য সময় বন্ধ",
   });
 
+  const sorry = tx({
+    en: "Sorry: no imam right now, we are hiring a new imam",
+    ja: "現在イマーム不在のため申し訳ありません（新しいイマームを募集中）",
+    id: "Mohon maaf: belum ada imam, kami sedang merekrut imam baru",
+    ar: "نعتذر: لا يوجد إمام حاليًا، ونحن بصدد تعيين إمام جديد",
+    bn: "দুঃখিত: এখন ইমাম নেই, নতুন ইমাম নিয়োগ চলছে",
+  });
+
   return (
     <Link
       to="/visit#opening-times"
@@ -44,6 +52,7 @@ const OpeningBar = () => {
           <bdi dir="ltr">12:00–13:30</bdi>
         </span>
         <span className="font-semibold underline underline-offset-2">{closed}</span>
+        <span className="hidden sm:inline opacity-90">({sorry})</span>
       </div>
     </Link>
   );

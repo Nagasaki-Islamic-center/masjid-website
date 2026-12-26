@@ -40,7 +40,7 @@ const NamesOfAllah = () => {
         <div className="container mx-auto max-w-5xl space-y-8">
           <div className="grid md:grid-cols-2 gap-4">
             {[
-              { item: VERSE_7_180, ref: tx({ en: "Qur'an, Al-A'raf 7:180", bn: "কুরআন, সূরা আল-আরাফ ৭:১৮০", ja: "クルアーン 高壁章 7:180", id: "QS Al-A'raf 7:180", ar: "سورة الأعراف ١٨٠" }), link: "https://quran.com/7/180", quran: true },
+              { item: VERSE_7_180, ref: tx({ en: "Qur'an, Al-A'raf 7:180", bn: "কুরআন, সূরা আল-আরাফ ৭:১৮০", ja: "クルアーン 高壁章 7:180（『クルアーン やさしい和訳』より）", id: "QS Al-A'raf 7:180", ar: "سورة الأعراف ١٨٠" }), link: "https://quran.com/7/180", quran: true },
               { item: HADITH_99, ref: tx({ en: "Sahih al-Bukhari 2736", bn: "সহিহ বুখারি ২৭৩৬", ja: "サヒーフ・ブハーリー 2736", id: "Shahih al-Bukhari 2736", ar: "صحيح البخاري ٢٧٣٦" }), link: "https://sunnah.com/bukhari:2736", quran: false },
             ].map(({ item, ref, link, quran }) => (
               <Card key={link}>

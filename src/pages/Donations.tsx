@@ -1,7 +1,10 @@
 import { useLanguage } from "@/i18n/LanguageProvider";
+import { site } from "@/config/site";
 import React, { useState, useEffect } from "react";
 import {
   Heart,
+  MessageCircle,
+  Instagram,
   Building,
   Users,
   BookOpen,
@@ -32,7 +35,7 @@ import {
 import { Separator } from "@/components/ui/separator";
 import { Link } from "react-router-dom";
 const Donations = () => {
-  const { tr } = useLanguage();
+  const { tr, tx } = useLanguage();
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
@@ -62,16 +65,16 @@ const Donations = () => {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mt-8 animate-slide-up">
-            {/* <Button
+            <Button
               size="lg"
               className="bg-amber-500 hover:bg-amber-400 text-emerald-900 font-semibold"
               onClick={() =>
-                document.getElementById("contact-section").scrollIntoView()
+                document.getElementById("contact-section")?.scrollIntoView({ behavior: "smooth" })
               }
             >
               <Heart className="mr-2 h-5 w-5" />
               {tr("Donate Now")}
-            </Button> */}
+            </Button>
             <Button
               size="lg"
               variant="outline"
@@ -187,12 +190,12 @@ const Donations = () => {
               <CardContent>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                   <div className="text-center p-4 bg-white/10 rounded-lg">
-                    <div className="text-3xl font-bold mb-2">280+</div>
+                    <div className="text-3xl font-bold mb-2">500+</div>
                     <p>{tr("Muslims currently benefiting from our mosque")}</p>
                   </div>
                   <div className="text-center p-4 bg-white/10 rounded-lg">
-                    <div className="text-3xl font-bold mb-2">2+</div>
-                    <p>{tr("New Muslims guided to Islam in the past year")}</p>
+                    <div className="text-3xl font-bold mb-2">4</div>
+                    <p>{tx({ en: "People who embraced Islam at our masjid", ja: "当モスクでイスラームに入信した方", id: "Orang yang memeluk Islam di masjid kami", ar: "أشخاص أسلموا في مسجدنا", bn: "আমাদের মসজিদে ইসলাম গ্রহণকারী মানুষ" })}</p>
                   </div>
                   <div className="text-center p-4 bg-white/10 rounded-lg">
                     <div className="text-3xl font-bold mb-2">8+</div>
@@ -380,19 +383,36 @@ const Donations = () => {
                 </CardDescription>
               </CardHeader>
 
-              <CardContent className="w-full space-y-4">
-                <Button
-                  className="w-full bg-emerald-600 hover:bg-emerald-700 h-12 text-lg"
-                  asChild // <-- 2. دي هي الإضافة السحرية
-                >
-                  <Link to="/contact">
-                    {" "}
-                    {/* 3. استخدم Link هنا وشيل الـ onClick */}
+              <CardContent className="w-full space-y-3">
+                <p className="text-sm font-semibold text-foreground">
+                  {tx({ en: "Contact us in the way that is easiest for you:", ja: "ご都合のよい方法でご連絡ください：", id: "Hubungi kami dengan cara yang paling mudah bagi Anda:", ar: "تواصل معنا بالطريقة الأسهل لك:", bn: "আপনার জন্য সবচেয়ে সহজ উপায়ে আমাদের সাথে যোগাযোগ করুন:" })}
+                </p>
+                <Button className="w-full bg-emerald-600 hover:bg-emerald-700 h-12 text-base" asChild>
+                  <Link to="/contact?topic=donation#form">
                     <Mail className="mr-2 h-5 w-5" />
-                    {tr("Contact Us to Donate")}
+                    {tx({ en: "Send us a message (donation form)", ja: "メッセージを送る（寄付フォーム）", id: "Kirim pesan (formulir donasi)", ar: "أرسل لنا رسالة (نموذج التبرع)", bn: "আমাদের বার্তা পাঠান (অনুদান ফর্ম)" })}
                   </Link>
                 </Button>
-
+                <Button variant="outline" className="w-full h-12 text-base" asChild>
+                  <a href={`mailto:${site.email}?subject=${encodeURIComponent("Donation to Nagasaki Islamic Center")}`}>
+                    <Mail className="mr-2 h-5 w-5" />
+                    {site.email}
+                  </a>
+                </Button>
+                <div className="grid grid-cols-2 gap-3">
+                  <Button variant="outline" className="h-12" asChild>
+                    <a href="https://m.me/61597775413844" target="_blank" rel="noopener noreferrer">
+                      <MessageCircle className="mr-2 h-5 w-5" />
+                      Messenger
+                    </a>
+                  </Button>
+                  <Button variant="outline" className="h-12" asChild>
+                    <a href="https://ig.me/m/nagasakiislamiccenter" target="_blank" rel="noopener noreferrer">
+                      <Instagram className="mr-2 h-5 w-5" />
+                      Instagram
+                    </a>
+                  </Button>
+                </div>
                 <p className="text-xs text-muted-foreground">
                   {tr("We'll be happy to guide you through the available donation methods to support our mosque")}
                 </p>
@@ -514,16 +534,16 @@ const Donations = () => {
             {tr("Help us ensure that the light of Islam continues to shine in Nagasaki—for today and for generations to come.")}
           </p>
 
-          {/* <div className="animate-fade-in">
+          <div className="animate-fade-in">
             <Button
               size="lg"
-              className="bg-amber-500 hover:bg-amber-400 text-emerald-900 font-semibold mr-4"
-              onClick={() => (window.location.href = "/contact")}
+              className="bg-amber-500 hover:bg-amber-400 text-emerald-900 font-semibold"
+              onClick={() => document.getElementById("contact-section")?.scrollIntoView({ behavior: "smooth" })}
             >
               <Heart className="mr-2 h-5 w-5" />
               {tr("Donate Now")}
             </Button>
-          </div> */}
+          </div>
 
           <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8 animate-fade-in">
             {/* <div className="space-y-2">

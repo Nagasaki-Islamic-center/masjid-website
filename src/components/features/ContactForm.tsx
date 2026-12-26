@@ -18,6 +18,7 @@ export const TOPICS = {
   visit: { en: "Visiting the masjid (individual or group / school)", bn: "মসজিদ পরিদর্শন (ব্যক্তিগত বা দল / স্কুল)", ja: "モスク見学（個人・団体・学校）", id: "Kunjungan ke masjid (pribadi atau rombongan / sekolah)", ar: "زيارة المسجد (فرد أو مجموعة / مدرسة)" },
   quran: { en: "Free copy of the Qur'an (Japanese meaning)", bn: "বিনামূল্যে কুরআনের কপি (জাপানি অর্থসহ)", ja: "クルアーン（日本語訳）の無料配布", id: "Mushaf Al-Qur'an gratis (terjemahan Jepang)", ar: "نسخة مجانية من القرآن (ترجمة يابانية)" },
   classes: { en: "Saturday classes", bn: "শনিবারের ক্লাস", ja: "土曜日のクラス", id: "Kelas hari Sabtu", ar: "دروس يوم السبت" },
+  donation: { en: "Donation (to help hire an imam)", bn: "অনুদান (ইমাম নিয়োগে সাহায্য)", ja: "ご寄付（イマーム招へいのため）", id: "Donasi (untuk merekrut imam)", ar: "تبرع (للمساعدة في تعيين إمام)" },
   other: { en: "Something else", bn: "অন্য কিছু", ja: "その他", id: "Lainnya", ar: "أمر آخر" },
 } as const;
 type TopicKey = keyof typeof TOPICS;

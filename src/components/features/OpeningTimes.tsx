@@ -66,7 +66,7 @@ const OpeningTimes = ({ className = "" }: OpeningTimesProps) => {
           <Info className="h-5 w-5 shrink-0 text-secondary mt-0.5" />
           <div className="space-y-2">
             <p>{t("opening.notice")}</p>
-            <Link to="/donations" className="inline-flex items-center gap-1 font-semibold text-primary underline underline-offset-4">
+            <Link to="/donations#contact-section" className="inline-flex items-center gap-1 font-semibold text-primary underline underline-offset-4">
               {tx({ en: "Help us hire an imam", ja: "イマーム招へいのご寄付はこちら", id: "Bantu kami merekrut imam", ar: "ساعدنا في تعيين إمام", bn: "ইমাম নিয়োগে আমাদের সাহায্য করুন" })} →
             </Link>
           </div>

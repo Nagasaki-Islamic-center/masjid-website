@@ -55,7 +55,7 @@ const OpeningBar = () => {
           <span className="hidden lg:inline opacity-90">({sorry})</span>
         </Link>
         <Link
-          to="/donations"
+          to="/donations#contact-section"
           className="inline-flex items-center gap-1 rounded-full bg-primary text-primary-foreground px-3 py-0.5 font-bold hover:opacity-90 transition-smooth"
         >
           <HandHeart className="h-3.5 w-3.5" />

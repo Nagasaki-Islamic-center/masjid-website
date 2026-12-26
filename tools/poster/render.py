@@ -15,9 +15,10 @@ BLOBS = {
     "d2fbc4e7728ca69a8ea1632ecc6cef1f": "logo.png",
     "66324e6b38535ad4a2fa06e5db0ef448": "qr-email.png",
     "28d547c764ba53a6928a336065fea671": "qr-facebook.png",
+    "a37a27cb8988a819289197046a930a8f": "qr-facebook-page.png",  # new Facebook Page (from 26 Dec 2026)
     "4df73e5a41a0653216091738367cc89b": "qr-instagram.png",
 }
-ALT = {"logo": "logo.png", "email": "qr-email.png", "facebook": "qr-facebook.png", "instagram": "qr-instagram.png"}
+ALT = {"logo": "logo.png", "email": "qr-email.png", "facebook": "qr-facebook-page.png", "instagram": "qr-instagram.png"}
 
 def build(src: str) -> str:
     body = re.search(r"<x-dc>(.*)</x-dc>", src, re.S).group(1)

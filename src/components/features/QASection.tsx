@@ -1,3 +1,4 @@
+import { site } from "@/config/site";
 import { HelpCircle } from "lucide-react";
 import {
   Accordion,
@@ -9,7 +10,7 @@ import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/i18n/LanguageProvider";
 import { TranslationKey } from "@/i18n/translations";
 
-const FB_PAGE = "https://www.facebook.com/profile.php?id=61598031383115";
+const FB_PAGE = site.facebookPage;
 const items = [1, 2, 3, 4, 5];
 
 const QASection = () => {

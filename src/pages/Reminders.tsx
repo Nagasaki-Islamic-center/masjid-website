@@ -21,6 +21,10 @@ const Reminders = () => {
               id: "Pengingat baru setiap beberapa hari. Ketuk poster untuk melihat ukuran penuh atau mengunduhnya, dan silakan bagikan.",
               ar: "تذكير جديد كل بضعة أيام. اضغط على الملصق لعرضه بالحجم الكامل أو تحميله، وشاركه إن شئت.",
             })}{" "}
+            <a href={site.facebookPage} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
+              Facebook
+            </a>
+            {" · "}
             <a href={site.instagram} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
               Instagram
             </a>

@@ -6,7 +6,7 @@
 export const site = {
   name: "Nagasaki Islamic Center",
   email: "nagasakiislamiccenter@gmail.com",
-  facebookPage: "https://www.facebook.com/profile.php?id=61598031383115",
+  facebookPage: "https://www.facebook.com/profile.php?id=61597775413844",
   facebookGroup: "https://www.facebook.com/groups/1406226049644745",
   instagram: "https://www.instagram.com/nagasakiislamiccenter/",
   url: "https://nagasakiislamiccenter.com",

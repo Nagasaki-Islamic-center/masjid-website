@@ -5,7 +5,7 @@ import type { TranslationKey } from "@/i18n/translations";
  * Responsive: centered on mobile, left-aligned on md+ (desktop)
  */
 
-import { Building2, MapPin, Phone, Mail, Clock, Heart } from "lucide-react";
+import { Building2, MapPin, Phone, Mail, Clock, Heart, Facebook, Instagram, Users } from "lucide-react";
 import { Link } from "react-router-dom";
 import { getPrayerTimes } from "@/utils/prayerTimes";
 import { useLanguage } from "@/i18n/LanguageProvider";
@@ -115,6 +115,27 @@ const Footer = () => {
                 >
                   <p className="text-sm">nagasakiislamiccenter@gmail.com</p>
                 </a>
+              </div>
+
+              {/* Follow us */}
+              <div className="flex items-center gap-3 justify-center md:justify-start pt-1">
+                {[
+                  { href: site.facebookPage, label: "Facebook", Icon: Facebook },
+                  { href: site.instagram, label: "Instagram", Icon: Instagram },
+                  { href: site.facebookGroup, label: "Nagasaki Muslims Association", Icon: Users },
+                ].map(({ href, label, Icon }) => (
+                  <a
+                    key={label}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={label}
+                    title={label}
+                    className="p-2 rounded-full bg-primary-foreground/10 hover:bg-secondary hover:text-primary transition-smooth"
+                  >
+                    <Icon className="h-4 w-4" />
+                  </a>
+                ))}
               </div>
             </div>
           </div>

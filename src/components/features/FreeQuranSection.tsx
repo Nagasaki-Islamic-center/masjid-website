@@ -1,9 +1,10 @@
+import { site } from "@/config/site";
 import { BookOpen } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/i18n/LanguageProvider";
 
-const FB_PAGE = "https://www.facebook.com/profile.php?id=61598031383115";
+const FB_PAGE = site.facebookPage;
 
 const FreeQuranSection = () => {
   const { t } = useLanguage();

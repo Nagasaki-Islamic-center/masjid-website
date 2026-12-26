@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, Download } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageProvider";
+import { site } from "@/config/site";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 
@@ -63,6 +64,14 @@ const PostersSection = ({ limit = 3, showAllLink = true, hideHeading = false }: 
             <h2 className="text-4xl font-bold text-foreground">{tr("Reminders")}</h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
               {tr("Short reminders from the Qur'an and the authentic Sunnah, in Arabic, English, Indonesian and Japanese.")}
+            </p>
+            <p className="text-sm text-muted-foreground">
+              {tx({ en: "New posts also on", bn: "নতুন পোস্টগুলো এখানেও পাবেন:", ja: "新しい投稿はこちらでも：", id: "Postingan baru juga di", ar: "المنشورات الجديدة أيضًا على" })}{" "}
+              <a href={site.facebookPage} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">Facebook</a>
+              {" · "}
+              <a href={site.instagram} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">Instagram</a>
+              {" · "}
+              <a href={site.facebookGroup} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">Nagasaki Muslims Association</a>
             </p>
           </div>
         )}

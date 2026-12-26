@@ -6,8 +6,8 @@ import type { Localized } from "@/i18n/LanguageProvider";
  * (Kemenag) from quran.com, Arabic cross-checked on alquran.cloud.
  * Hadith: Sahih al-Bukhari / Sahih Muslim only, Arabic from sunnah.com; English is a plain,
  * faithful wording based on sunnah.com.
- * Japanese for verses marked （意味） is an explanation of the meaning, not the printed
- * translation; replace with 『クルアーン やさしい和訳』 wording when the page photo is available.
+ * Japanese verse text is word for word from 『クルアーン やさしい和訳』 (from Mohamed's page photos).
+ * Verses still marked （意味） (112:1–4, 2:173) are an explanation of the meaning until their page photo arrives.
  * To add a topic, copy one object and give it a new slug.
  */
 
@@ -147,11 +147,11 @@ export const topics: Topic[] = [
         ar: "يَـٰٓأَيُّهَا ٱلنَّاسُ كُلُوا۟ مِمَّا فِى ٱلْأَرْضِ حَلَـٰلًا طَيِّبًا وَلَا تَتَّبِعُوا۟ خُطُوَٰتِ ٱلشَّيْطَـٰنِ ۚ إِنَّهُۥ لَكُمْ عَدُوٌّ مُّبِينٌ",
         meaning: {
           en: "“O mankind, eat from whatever is on earth [that is] lawful and good and do not follow the footsteps of Satan. Indeed, he is to you a clear enemy.”", bn: "হে মানবজাতি! পৃথিবীতে যাহা কিছু বৈধ ও পবিত্র খাদ্যবস্তু রহিয়াছে তাহা হইতে তোমরা আহার কর এবং শয়তানের পদাঙ্ক অনুসরণ করিও না, নিশ্চয় সে তোমাদের প্রকাশ্য শত্রু।",
-          ja: "（意味）人々よ、地上にあるもののうち、合法で良いものを食べなさい。悪魔の足跡に従ってはならない。まことに悪魔は、あなたがたの明白な敵である。",
+          ja: "人びとよ、地上にあるものの中、合法で良いものを食べなさい。そして悪魔の歩みに従ってはいけません。本当にかれ（悪魔）は、あなた方にとって公然の敵です。",
           id: "“Wahai manusia! Makanlah dari (makanan) yang halal dan baik yang terdapat di bumi, dan janganlah kamu mengikuti langkah-langkah setan. Sungguh, setan itu musuh yang nyata bagimu.”",
           ar: "",
         },
-        ref: { en: "Qur'an, Al-Baqarah 2:168", bn: "কুরআন, সূরা আল-বাকারা ২:১৬৮", ja: "クルアーン 雌牛章 2:168", id: "QS Al-Baqarah 2:168", ar: "سورة البقرة ١٦٨" },
+        ref: { en: "Qur'an, Al-Baqarah 2:168", bn: "কুরআন, সূরা আল-বাকারা ২:১৬৮", ja: "クルアーン 雌牛章 2:168（『クルアーン やさしい和訳』より）", id: "QS Al-Baqarah 2:168", ar: "سورة البقرة ١٦٨" },
         link: "https://quran.com/2/168",
       },
       {
@@ -250,11 +250,11 @@ export const topics: Topic[] = [
         ar: "مَنْ عَمِلَ صَـٰلِحًا مِّن ذَكَرٍ أَوْ أُنثَىٰ وَهُوَ مُؤْمِنٌ فَلَنُحْيِيَنَّهُۥ حَيَوٰةً طَيِّبَةً ۖ وَلَنَجْزِيَنَّهُمْ أَجْرَهُم بِأَحْسَنِ مَا كَانُوا۟ يَعْمَلُونَ",
         meaning: {
           en: "“Whoever does righteousness, whether male or female, while he is a believer - We will surely cause him to live a good life, and We will surely give them their reward [in the Hereafter] according to the best of what they used to do.”", bn: "মু'মিন হইয়া পুরুষ ও নারীর মধ্যে যে কেউ সৎকর্ম করিবে তাহাকে আমি নিশ্চয়ই পবিত্র জীবন দান করিব এবং তাহাদেরকে তাহাদের কর্মের শ্রেষ্ঠ পুরস্কার দান করিব।",
-          ja: "（意味）男性であれ女性であれ、信仰して善い行いをする者には、われは必ず良い人生を送らせ、かれらが行ったことの最も良いものに応じて報いを与える。",
+          ja: "誰でも善行の信者ならば、男でも女でも、われらは善い生活を与えます。われらは、かれらがしてきた最も優れた行ないによって報奨を与えます。",
           id: "“Barangsiapa mengerjakan kebajikan, baik laki-laki maupun perempuan dalam keadaan beriman, maka pasti akan Kami berikan kepadanya kehidupan yang baik dan akan Kami beri balasan dengan pahala yang lebih baik dari apa yang telah mereka kerjakan.”",
           ar: "",
         },
-        ref: { en: "Qur'an, An-Nahl 16:97", bn: "কুরআন, সূরা আন-নাহল ১৬:৯৭", ja: "クルアーン 蜜蜂章 16:97", id: "QS An-Nahl 16:97", ar: "سورة النحل ٩٧" },
+        ref: { en: "Qur'an, An-Nahl 16:97", bn: "কুরআন, সূরা আন-নাহল ১৬:৯৭", ja: "クルアーン 蜜蜂章 16:97（『クルアーン やさしい和訳』より）", id: "QS An-Nahl 16:97", ar: "سورة النحل ٩٧" },
         link: "https://quran.com/16/97",
       },
       {
@@ -274,11 +274,11 @@ export const topics: Topic[] = [
         ar: "وَعَاشِرُوهُنَّ بِٱلْمَعْرُوفِ",
         meaning: {
           en: "“...And live with them in kindness...”", bn: "“...তাহাদের সঙ্গে সৎভাবে জীবন যাপন করিবে...”",
-          ja: "（意味）……そして彼女たちと、やさしく、良識をもって暮らしなさい……",
+          ja: "“……適正にかの女たちと暮らしなさい……”",
           id: "“...Dan bergaullah dengan mereka menurut cara yang patut...”",
           ar: "",
         },
-        ref: { en: "Qur'an, An-Nisa' 4:19 (part)", bn: "কুরআন, সূরা আন-নিসা ৪:১৯ (অংশ)", ja: "クルアーン 女性章 4:19（一部）", id: "QS An-Nisa' 4:19 (sebagian)", ar: "سورة النساء ١٩ (جزء)" },
+        ref: { en: "Qur'an, An-Nisa' 4:19 (part)", bn: "কুরআন, সূরা আন-নিসা ৪:১৯ (অংশ)", ja: "クルアーン 女性章 4:19（一部）（『クルアーン やさしい和訳』より）", id: "QS An-Nisa' 4:19 (sebagian)", ar: "سورة النساء ١٩ (جزء)" },
         link: "https://quran.com/4/19",
       },
       {
@@ -337,11 +337,11 @@ export const topics: Topic[] = [
         ar: "ٱلْمَالُ وَٱلْبَنُونَ زِينَةُ ٱلْحَيَوٰةِ ٱلدُّنْيَا ۖ وَٱلْبَـٰقِيَـٰتُ ٱلصَّـٰلِحَـٰتُ خَيْرٌ عِندَ رَبِّكَ ثَوَابًا وَخَيْرٌ أَمَلًا",
         meaning: {
           en: "“Wealth and children are [but] adornment of the worldly life. But the enduring good deeds are better to your Lord for reward and better for [one's] hope.”", bn: "ধনৈশ্বর্য ও সন্তান-সন্ততি পার্থিব জীবনের শোভা; এবং স্থায়ী সৎকর্ম তোমার প্রতিপালকের নিকট পুরস্কার প্রাপ্তির জন্য শ্রেষ্ঠ এবং কাঙ্ক্ষিত হিসাবেও উৎকৃষ্ট।",
-          ja: "（意味）財産と子どもは、この世の生活の飾りである。しかし永く残る善い行いこそ、主のもとで報いにおいても希望においても、より良いものである。",
+          ja: "富と子供は、この世の生活の虚飾です。でも永遠に残る善行は、あなたの主の御元では、最善の報奨となり、また最善の希望となるのです。",
           id: "“Harta dan anak-anak adalah perhiasan kehidupan dunia tetapi amal kebajikan yang terus menerus adalah lebih baik pahalanya di sisi Tuhanmu serta lebih baik untuk menjadi harapan.”",
           ar: "",
         },
-        ref: { en: "Qur'an, Al-Kahf 18:46", bn: "কুরআন, সূরা আল-কাহফ ১৮:৪৬", ja: "クルアーン 洞窟章 18:46", id: "QS Al-Kahf 18:46", ar: "سورة الكهف ٤٦" },
+        ref: { en: "Qur'an, Al-Kahf 18:46", bn: "কুরআন, সূরা আল-কাহফ ১৮:৪৬", ja: "クルアーン 洞窟章 18:46（『クルアーン やさしい和訳』より）", id: "QS Al-Kahf 18:46", ar: "سورة الكهف ٤٦" },
         link: "https://quran.com/18/46",
       },
       {
@@ -373,11 +373,11 @@ export const topics: Topic[] = [
         ar: "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ قُوٓا۟ أَنفُسَكُمْ وَأَهْلِيكُمْ نَارًا",
         meaning: {
           en: "“O you who have believed, protect yourselves and your families from a Fire...”", bn: "“হে মু'মিনগণ! তোমরা নিজেদেরকে এবং তোমাদের পরিবার-পরিজনকে রক্ষা কর দোযখ হইতে...”",
-          ja: "（意味）信仰する者たちよ、自分自身と家族を（地獄の）火から守りなさい……",
+          ja: "“信仰する人たちよ、人間と石を燃料とする（地獄の）火からあなた方自身とその家族を守りなさい……”",
           id: "“Wahai orang-orang yang beriman! Peliharalah dirimu dan keluargamu dari api neraka...”",
           ar: "",
         },
-        ref: { en: "Qur'an, At-Tahrim 66:6 (part)", bn: "কুরআন, সূরা আত-তাহরিম ৬৬:৬ (অংশ)", ja: "クルアーン 禁止章 66:6（一部）", id: "QS At-Tahrim 66:6 (sebagian)", ar: "سورة التحريم ٦ (جزء)" },
+        ref: { en: "Qur'an, At-Tahrim 66:6 (part)", bn: "কুরআন, সূরা আত-তাহরিম ৬৬:৬ (অংশ)", ja: "クルアーン 禁止章 66:6（一部）（『クルアーン やさしい和訳』より）", id: "QS At-Tahrim 66:6 (sebagian)", ar: "سورة التحريم ٦ (جزء)" },
         link: "https://quran.com/66/6",
       },
     ],
@@ -424,11 +424,11 @@ export const topics: Topic[] = [
         ar: "وَمِنْ ءَايَـٰتِهِۦٓ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًا لِّتَسْكُنُوٓا۟ إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّقَوْمٍ يَتَفَكَّرُونَ",
         meaning: {
           en: "“And of His signs is that He created for you from yourselves mates that you may find tranquility in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought.”", bn: "আর তাঁহার নিদর্শনাবলীর মধ্যে রহিয়াছে যে, তিনি তোমাদের জন্য তোমাদের মধ্য হইতে সৃষ্টি করিয়াছেন তোমাদের সংগিনীদেরকে যাহাতে তোমরা উহাদের নিকট শান্তি পাও এবং তোমাদের মধ্যে পারস্পরিক ভালবাসা ও দয়া সৃষ্টি করিয়াছেন। চিন্তাশীল সম্প্রদায়ের জন্য ইহাতে অবশ্যই বহু নিদর্শন রহিয়াছে।",
-          ja: "（意味）かれの印の一つは、あなたがた自身の中から配偶者を創り、あなたがたがその人のもとで安らぎを得られるようにし、あなたがたの間に愛情と慈しみを置かれたことである。まことにそこには、よく考える人々への印がある。",
+          ja: "また、かれの印の一つは、かれがあなた方のために、あなた方自身から配偶者を創ったことです。あなた方がかの女の元で静穏を得られるように。そして、かれはあなた方の間に愛と慈しみの心をもうけました。確かに、その中には熟考する人びとへの印があるのです。",
           id: "“Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan diantaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir.”",
           ar: "",
         },
-        ref: { en: "Qur'an, Ar-Rum 30:21", bn: "কুরআন, সূরা আর-রুম ৩০:২১", ja: "クルアーン ビザンチン章 30:21", id: "QS Ar-Rum 30:21", ar: "سورة الروم ٢١" },
+        ref: { en: "Qur'an, Ar-Rum 30:21", bn: "কুরআন, সূরা আর-রুম ৩০:২১", ja: "クルアーン ビザンチン章 30:21（『クルアーン やさしい和訳』より）", id: "QS Ar-Rum 30:21", ar: "سورة الروم ٢١" },
         link: "https://quran.com/30/21",
       },
       {
@@ -448,11 +448,11 @@ export const topics: Topic[] = [
         ar: "وَءَاتُوا۟ ٱلنِّسَآءَ صَدُقَـٰتِهِنَّ نِحْلَةً ۚ فَإِن طِبْنَ لَكُمْ عَن شَىْءٍ مِّنْهُ نَفْسًا فَكُلُوهُ هَنِيٓـًٔا مَّرِيٓـًٔا",
         meaning: {
           en: "“And give the women [upon marriage] their [bridal] gifts graciously. But if they give up willingly to you anything of it, then take it in satisfaction and ease.”", bn: "আর তোমরা নারীদেরকে তাহাদের মাহ্র স্বতঃপ্রবৃত্ত হইয়া প্রদান করিবে; সন্তুষ্টচিত্তে তাহারা মাহরের কিয়দংশ ছাড়িয়া দিলে তোমরা তাহা স্বচ্ছন্দে ভোগ করিবে।",
-          ja: "（意味）女性たちには、結婚の贈り物（マフル）を快く与えなさい。もし彼女たちが自ら進んでその一部をあなたがたに譲るなら、それを気持ちよく受け取りなさい。",
+          ja: "そして（結婚相手の）女性には、かの女たちの結納品を気前よく与えなさい。でも、もし、かの女らがそのいくらかを快くあなた方に戻すなら、気兼ねなく受け入れなさい。",
           id: "“Dan berikanlah maskawin (mahar) kepada perempuan (yang kamu nikahi) sebagai pemberian yang penuh kerelaan. Kemudian, jika mereka menyerahkan kepada kamu sebagian dari (maskawin) itu dengan senang hati, maka terimalah dan nikmatillah pemberian itu dengan senang hati.”",
           ar: "",
         },
-        ref: { en: "Qur'an, An-Nisa' 4:4", bn: "কুরআন, সূরা আন-নিসা ৪:৪", ja: "クルアーン 女性章 4:4", id: "QS An-Nisa' 4:4", ar: "سورة النساء ٤" },
+        ref: { en: "Qur'an, An-Nisa' 4:4", bn: "কুরআন, সূরা আন-নিসা ৪:৪", ja: "クルアーン 女性章 4:4（『クルアーン やさしい和訳』より）", id: "QS An-Nisa' 4:4", ar: "سورة النساء ٤" },
         link: "https://quran.com/4/4",
       },
       {
@@ -523,11 +523,11 @@ export const topics: Topic[] = [
         ar: "قُل لِّلۡمُؤۡمِنِينَ يَغُضُّواْ مِنۡ أَبۡصَٰرِهِمۡ وَيَحۡفَظُواْ فُرُوجَهُمۡۚ ذَٰلِكَ أَزۡكَىٰ لَهُمۡۚ إِنَّ ٱللَّهَ خَبِيرُۢ بِمَا يَصۡنَعُونَ",
         meaning: {
           en: "Tell the believing men to reduce [some] of their vision and guard their private parts. That is purer for them. Indeed, Allah is [fully] Aware of what they do.", bn: "মু'মিনদেরকে বল, তাহারা যেন তাহাদের দৃষ্টিকে সংযত করে এবং তাহাদের লজ্জাস্থানের হিফাযত করে; ইহাই তাহাদের জন্য উত্তম। উহারা যাহা করে নিশ্চয় আল্লাহ্ সে বিষয়ে সম্যক অবহিত।",
-          ja: "（意味）信仰する男性たちに言いなさい。視線を下げ、貞節を守るように。それはかれらにとって、より清いことである。まことにアッラーは、かれらの行いをよくご存じである。",
+          ja: "（ムハンマドよ）、信仰する男たちにかれらの視線を低くし（ちらちら見ないで）、貞操を守るように言いなさい。それがかれらにとっては一段と潔白です。アッラーはかれらが行なうことを熟知します。",
           id: "Katakanlah kepada laki-laki yang beriman, agar mereka menjaga pandangannya, dan memelihara kemaluannya; yang demikian itu lebih suci bagi mereka. Sungguh, Allah Maha Mengetahui apa yang mereka perbuat.",
           ar: "",
         },
-        ref: { en: "Qur'an, An-Nur 24:30", bn: "কুরআন, সূরা আন-নূর ২৪:৩০", ja: "クルアーン 御光章 24:30", id: "QS An-Nur 24:30", ar: "سورة النور ٣٠" },
+        ref: { en: "Qur'an, An-Nur 24:30", bn: "কুরআন, সূরা আন-নূর ২৪:৩০", ja: "クルアーン 御光章 24:30（『クルアーン やさしい和訳』より）", id: "QS An-Nur 24:30", ar: "سورة النور ٣٠" },
         link: "https://quran.com/24/30",
       },
       {
@@ -535,11 +535,11 @@ export const topics: Topic[] = [
         ar: "وَقُل لِّلۡمُؤۡمِنَٰتِ يَغۡضُضۡنَ مِنۡ أَبۡصَٰرِهِنَّ وَيَحۡفَظۡنَ فُرُوجَهُنَّ وَلَا يُبۡدِينَ زِينَتَهُنَّ إِلَّا مَا ظَهَرَ مِنۡهَاۖ وَلۡيَضۡرِبۡنَ بِخُمُرِهِنَّ عَلَىٰ جُيُوبِهِنَّ",
         meaning: {
           en: "And tell the believing women to reduce [some] of their vision and guard their private parts and not expose their adornment except that which [necessarily] appears thereof and to wrap [a portion of] their headcovers over their chests...", bn: "আর মু'মিন নারীদেরকে বল, তাহারা যেন তাহাদের দৃষ্টিকে সংযত করে ও তাহাদের লজ্জাস্থানের হিফাযত করে; তাহারা যেন যাহা সাধারণত প্রকাশ থাকে তাহা ব্যতীত তাহাদের আভরণ প্রদর্শন না করে, তাহাদের গ্রীবা ও বক্ষদেশ যেন মাথার কাপড় দ্বারা আবৃত করে...",
-          ja: "（意味）また信仰する女性たちに言いなさい。視線を下げ、貞節を守り、自然に表れるもの以外の飾りを見せないように。そして頭の覆い（ヒマール）を胸元まで垂らすように……",
+          ja: "信仰する女たちの視線を低くし、貞節を守るように言いなさい。外に表れるもの以外は、かの女たちの美を目立たせてはいけません。そして覆い布（フムル）をその胸の上に垂れて……",
           id: "Dan katakanlah kepada para perempuan yang beriman, agar mereka menjaga pandangannya, dan memelihara kemaluannya, dan janganlah menampakkan perhiasannya (auratnya), kecuali yang (biasa) terlihat. Dan hendaklah mereka menutupkan kain kerudung ke dadanya...",
           ar: "",
         },
-        ref: { en: "Qur'an, An-Nur 24:31 (part)", bn: "কুরআন, সূরা আন-নূর ২৪:৩১ (অংশ)", ja: "クルアーン 御光章 24:31（一部）", id: "QS An-Nur 24:31 (sebagian)", ar: "سورة النور ٣١ (جزء)" },
+        ref: { en: "Qur'an, An-Nur 24:31 (part)", bn: "কুরআন, সূরা আন-নূর ২৪:৩১ (অংশ)", ja: "クルアーン 御光章 24:31（一部）（『クルアーン やさしい和訳』より）", id: "QS An-Nur 24:31 (sebagian)", ar: "سورة النور ٣١ (جزء)" },
         link: "https://quran.com/24/31",
       },
       {
@@ -547,11 +547,11 @@ export const topics: Topic[] = [
         ar: "يَـٰٓأَيُّهَا ٱلنَّبِيُّ قُل لِّأَزۡوَٰجِكَ وَبَنَاتِكَ وَنِسَآءِ ٱلۡمُؤۡمِنِينَ يُدۡنِينَ عَلَيۡهِنَّ مِن جَلَٰبِيبِهِنَّۚ ذَٰلِكَ أَدۡنَىٰٓ أَن يُعۡرَفۡنَ فَلَا يُؤۡذَيۡنَۗ وَكَانَ ٱللَّهُ غَفُورٗا رَّحِيمٗا",
         meaning: {
           en: "O Prophet, tell your wives and your daughters and the women of the believers to bring down over themselves [part] of their outer garments. That is more suitable that they will be known and not be abused. And ever is Allah Forgiving and Merciful.", bn: "হে নবী! তুমি তোমার স্ত্রীগণকে, কন্যাগণকে ও মু'মিনদের নারীগণকে বল, তাহারা যেন তাহাদের চাদরের কিয়দংশ নিজেদের উপর টানিয়া দেয়। উহাতে তাহাদেরকে চেনা সহজতর হইবে, ফলে তাহাদেরকে উত্ত্যক্ত করা হইবে না। আল্লাহ্ ক্ষমাশীল, পরম দয়ালু।",
-          ja: "（意味）預言者よ、あなたの妻たち、娘たち、そして信仰する女性たちに、外衣を身にまとうよう言いなさい。そうすれば（慎み深い女性だと）分かり、嫌な思いをさせられずにすむ。アッラーは寛容で慈悲深いお方である。",
+          ja: "預言者（ムハンマド）よ、あなたの妻、その娘たち、また信者の女性たちにも、長衣を下まで垂らすように言いなさい。かの女たちが（男性から）知られ、害されないためにもそれがより適切なのです。アッラーはよく赦す方であり、慈愛深いお方なのです。",
           id: "Wahai Nabi! Katakanlah kepada istri-istrimu, anak-anak perempuanmu dan istri-istri orang mukmin, “Hendaklah mereka menutupkan jilbabnya ke seluruh tubuh mereka.” Yang demikian itu agar mereka lebih mudah untuk dikenali, sehingga mereka tidak diganggu. Dan Allah Maha Pengampun, Maha Penyayang.",
           ar: "",
         },
-        ref: { en: "Qur'an, Al-Ahzab 33:59", bn: "কুরআন, সূরা আল-আহযাব ৩৩:৫৯", ja: "クルアーン 部族連合章 33:59", id: "QS Al-Ahzab 33:59", ar: "سورة الأحزاب ٥٩" },
+        ref: { en: "Qur'an, Al-Ahzab 33:59", bn: "কুরআন, সূরা আল-আহযাব ৩৩:৫৯", ja: "クルアーン 部族連合章 33:59（『クルアーン やさしい和訳』より）", id: "QS Al-Ahzab 33:59", ar: "سورة الأحزاب ٥٩" },
         link: "https://quran.com/33/59",
       },
       {
@@ -610,11 +610,11 @@ export const topics: Topic[] = [
         ar: "وَقَضَىٰ رَبُّكَ أَلَّا تَعۡبُدُوٓاْ إِلَّآ إِيَّاهُ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنًاۚ إِمَّا يَبۡلُغَنَّ عِندَكَ ٱلۡكِبَرَ أَحَدُهُمَآ أَوۡ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفّٖ وَلَا تَنۡهَرۡهُمَا وَقُل لَّهُمَا قَوۡلٗا كَرِيمٗا ۝ وَٱخۡفِضۡ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحۡمَةِ وَقُل رَّبِّ ٱرۡحَمۡهُمَا كَمَا رَبَّيَانِي صَغِيرٗا",
         meaning: {
           en: "And your Lord has decreed that you worship not except Him, and to parents, good treatment. Whether one or both of them reach old age [while] with you, say not to them [so much as], “uff,” and do not repel them but speak to them a noble word. And lower to them the wing of humility out of mercy and say, “My Lord, have mercy upon them as they brought me up [when I was] small.”", bn: "তোমার প্রতিপালক আদেশ দিয়াছেন তিনি ব্যতীত অন্য কাহারও ‘ইবাদত না করিতে ও পিতামাতার প্রতি সদ্ব্যবহার করিতে। তাহাদের একজন অথবা উভয়েই তোমার জীবদ্দশায় বার্ধক্যে উপনীত হইলে তাহাদেরকে ‘উফ্’ বলিও না এবং তাহাদেরকে ধমক দিও না; তাহাদের সঙ্গে সম্মানসূচক কথা বলিও। মমতাবশে তাহাদের প্রতি নম্রতার পক্ষপুট অবনমিত করিও এবং বলিও, ‘হে আমার প্রতিপালক! তাহাদের প্রতি দয়া কর যেভাবে শৈশবে তাহারা আমাকে প্রতিপালন করিয়াছিলেন।’",
-          ja: "（意味）あなたの主は、かれ以外の何ものも崇拝してはならないこと、そして両親に孝行することを定められた。両親のどちらか、または二人ともが、あなたのもとで老年に達しても、「ちぇっ」とも言ってはならず、きつく当たってはならない。敬意のこもった言葉をかけなさい。慈しみの心から、両親に謙虚な翼を低く垂れ、「主よ、私が幼いとき両親が私を育ててくれたように、二人を慈しんでください」と言いなさい。",
+          ja: "またあなたの主は、告げられました。かれの他に崇拝してはいけません。また親孝行（しなさい）。もしかれら（両親）の一方もしくは両方が、あなたの元にいながら高齢に達しても、かれらに（辛抱を切らして）舌打ちをせず、言葉を荒立てず、敬意を払って話しなさい。そして慈しみの心から、かれら（両親）に謙虚の翼を低く垂れて言いなさい。わたしの主よ、幼き頃、わたしを愛育してくれたように、かれらの上に慈愛をお授けくださいと。",
           id: "Dan Tuhanmu telah memerintahkan agar kamu jangan menyembah selain Dia dan hendaklah berbuat baik kepada ibu bapak. Jika salah seorang di antara keduanya atau kedua-duanya sampai berusia lanjut dalam pemeliharaanmu, maka sekali-kali janganlah engkau mengatakan kepada keduanya perkataan “ah” dan janganlah engkau membentak keduanya, dan ucapkanlah kepada keduanya perkataan yang baik. Dan rendahkanlah dirimu terhadap keduanya dengan penuh kasih sayang dan ucapkanlah, “Wahai Tuhanku! Sayangilah keduanya sebagaimana mereka berdua telah mendidik aku pada waktu kecil.”",
           ar: "",
         },
-        ref: { en: "Qur'an, Al-Isra' 17:23–24", bn: "কুরআন, সূরা আল-ইসরা ১৭:২৩–২৪", ja: "クルアーン 夜の旅章 17:23〜24", id: "QS Al-Isra' 17:23–24", ar: "سورة الإسراء ٢٣–٢٤" },
+        ref: { en: "Qur'an, Al-Isra' 17:23–24", bn: "কুরআন, সূরা আল-ইসরা ১৭:২৩–২৪", ja: "クルアーン 夜の旅章 17:23〜24（『クルアーン やさしい和訳』より）", id: "QS Al-Isra' 17:23–24", ar: "سورة الإسراء ٢٣–٢٤" },
         link: "https://quran.com/17/23-24",
       },
       {
@@ -622,11 +622,11 @@ export const topics: Topic[] = [
         ar: "وَوَصَّيۡنَا ٱلۡإِنسَٰنَ بِوَٰلِدَيۡهِ حَمَلَتۡهُ أُمُّهُۥ وَهۡنًا عَلَىٰ وَهۡنٖ وَفِصَٰلُهُۥ فِي عَامَيۡنِ أَنِ ٱشۡكُرۡ لِي وَلِوَٰلِدَيۡكَ إِلَيَّ ٱلۡمَصِيرُ",
         meaning: {
           en: "And We have enjoined upon man [care] for his parents. His mother carried him, [increasing her] in weakness upon weakness, and his weaning is in two years. Be grateful to Me and to your parents; to Me is the [final] destination.", bn: "আমি তো মানুষকে তাহার পিতামাতার প্রতি সদাচরণের নির্দেশ দিয়াছি। জননী সন্তানকে কষ্টের পর কষ্ট বরণ করিয়া গর্ভে ধারণ করে এবং তাহার দুধ ছাড়ান হয় দুই বৎসরে। সুতরাং আমার প্রতি ও তোমার পিতামাতার প্রতি কৃতজ্ঞ হও। প্রত্যাবর্তন তো আমারই নিকট।",
-          ja: "（意味）われは人間に、両親を大切にするよう命じた。母親は弱さの上に弱さを重ねながらかれを身ごもり、二年で乳離れさせた。「われと、あなたの両親に感謝しなさい。帰り着く所はわれのもとである。」",
+          ja: "そしてわれらは人々に対して、両親というものについて説きました。その母親は痛みに痛みを重ねてかれ（子）を（腹に）抱え、離乳までに２年かかります。だからわたしとあなたの両親に感謝しなさい。わたしに（最後の）帰り所があるのです。",
           id: "Dan Kami perintahkan kepada manusia (agar berbuat baik) kepada kedua orang tuanya. Ibunya telah mengandungnya dalam keadaan lemah yang bertambah-tambah, dan menyapihnya dalam usia dua tahun. Bersyukurlah kepada-Ku dan kepada kedua orang tuamu. Hanya kepada Aku kembalimu.",
           ar: "",
         },
-        ref: { en: "Qur'an, Luqman 31:14", bn: "কুরআন, সূরা লুকমান ৩১:১৪", ja: "クルアーン ルクマーン章 31:14", id: "QS Luqman 31:14", ar: "سورة لقمان ١٤" },
+        ref: { en: "Qur'an, Luqman 31:14", bn: "কুরআন, সূরা লুকমান ৩১:১৪", ja: "クルアーン ルクマーン章 31:14（『クルアーン やさしい和訳』より）", id: "QS Luqman 31:14", ar: "سورة لقمان ١٤" },
         link: "https://quran.com/31/14",
       },
       {
@@ -709,11 +709,11 @@ export const topics: Topic[] = [
         ar: "وَقَضَىٰ رَبُّكَ أَلَّا تَعۡبُدُوٓاْ إِلَّآ إِيَّاهُ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنًاۚ إِمَّا يَبۡلُغَنَّ عِندَكَ ٱلۡكِبَرَ أَحَدُهُمَآ أَوۡ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفّٖ وَلَا تَنۡهَرۡهُمَا وَقُل لَّهُمَا قَوۡلٗا كَرِيمٗا",
         meaning: {
           en: "And your Lord has decreed that you worship not except Him, and to parents, good treatment. Whether one or both of them reach old age [while] with you, say not to them [so much as], “uff,” and do not repel them but speak to them a noble word.", bn: "তোমার প্রতিপালক আদেশ দিয়াছেন তিনি ব্যতীত অন্য কাহারও ‘ইবাদত না করিতে ও পিতামাতার প্রতি সদ্ব্যবহার করিতে। তাহাদের একজন অথবা উভয়েই তোমার জীবদ্দশায় বার্ধক্যে উপনীত হইলে তাহাদেরকে ‘উফ্’ বলিও না এবং তাহাদেরকে ধমক দিও না; তাহাদের সঙ্গে সম্মানসূচক কথা বলিও।",
-          ja: "（意味）あなたの主は、かれ以外の何ものも崇拝してはならないこと、そして両親に孝行することを定められた。両親のどちらか、または二人ともが、あなたのもとで老年に達しても、「ちぇっ」とも言ってはならず、きつく当たってはならない。敬意のこもった言葉をかけなさい。",
+          ja: "またあなたの主は、告げられました。かれの他に崇拝してはいけません。また親孝行（しなさい）。もしかれら（両親）の一方もしくは両方が、あなたの元にいながら高齢に達しても、かれらに（辛抱を切らして）舌打ちをせず、言葉を荒立てず、敬意を払って話しなさい。",
           id: "Dan Tuhanmu telah memerintahkan agar kamu jangan menyembah selain Dia dan hendaklah berbuat baik kepada ibu bapak. Jika salah seorang di antara keduanya atau kedua-duanya sampai berusia lanjut dalam pemeliharaanmu, maka sekali-kali janganlah engkau mengatakan kepada keduanya perkataan “ah” dan janganlah engkau membentak keduanya, dan ucapkanlah kepada keduanya perkataan yang baik.",
           ar: "",
         },
-        ref: { en: "Qur'an, Al-Isra' 17:23", bn: "কুরআন, সূরা আল-ইসরা ১৭:২৩", ja: "クルアーン 夜の旅章 17:23", id: "QS Al-Isra' 17:23", ar: "سورة الإسراء ٢٣" },
+        ref: { en: "Qur'an, Al-Isra' 17:23", bn: "কুরআন, সূরা আল-ইসরা ১৭:২৩", ja: "クルアーン 夜の旅章 17:23（『クルアーン やさしい和訳』より）", id: "QS Al-Isra' 17:23", ar: "سورة الإسراء ٢٣" },
         link: "https://quran.com/17/23",
       },
       {

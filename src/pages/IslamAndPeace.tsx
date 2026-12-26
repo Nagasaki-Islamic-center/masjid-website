@@ -26,7 +26,7 @@ const verses: Evidence[] = [
     arabic:
       "مَن قَتَلَ نَفْسًۢا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍ فِى ٱلْأَرْضِ فَكَأَنَّمَا قَتَلَ ٱلنَّاسَ جَمِيعًا وَمَنْ أَحْيَاهَا فَكَأَنَّمَآ أَحْيَا ٱلنَّاسَ جَمِيعًا",
     meaning: {
-      en: "“...whoever kills a soul unless for a soul or for corruption [done] in the land - it is as if he had slain mankind entirely. And whoever saves one - it is as if he had saved mankind entirely.”", bn: "“...যে কেউ প্রাণের বিনিময়ে প্রাণ অথবা পৃথিবীতে অনর্থ সৃষ্টি করা ছাড়া কাউকে হত্যা করে সে যেন সব মানুষকেই হত্যা করে। এবং যে কারও জীবন রক্ষা করে, সে যেন সবার জীবন রক্ষা করে।”",
+      en: "“...whoever kills a soul unless for a soul or for corruption [done] in the land - it is as if he had slain mankind entirely. And whoever saves one - it is as if he had saved mankind entirely.”", bn: "“...নরহত্যা অথবা দুনিয়ায় ধ্বংসাত্মক কাজ করা হেতু ব্যতীত কেহ কাহাকেও হত্যা করিলে সে যেন দুনিয়ার সকল মানুষকেই হত্যা করিল; আর কেহ কাহারও প্রাণ রক্ষা করিলে সে যেন সকল মানুষের প্রাণ রক্ষা করিল।”",
       ja: "「……人を殺し地上に腐敗を広めたという理由なく、人一人を殺す者は、全人類を殺したのに等しい、また人一人の命を救う者は、全人類の命を救ったのに等しい……」",
       id: "“...barang siapa membunuh seseorang, bukan karena orang itu membunuh orang lain, atau bukan karena berbuat kerusakan di bumi, maka seakan-akan dia telah membunuh semua manusia. Barang siapa memelihara kehidupan seorang manusia, maka seakan-akan dia telah memelihara kehidupan semua manusia.”",
       ar: "",
@@ -39,7 +39,7 @@ const verses: Evidence[] = [
     arabic:
       "يَـٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَـٰكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَـٰكُمْ شُعُوبًا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌ",
     meaning: {
-      en: "“O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allah is the most righteous of you. Indeed, Allah is Knowing and Aware.”", bn: "“হে মানব, আমি তোমাদেরকে এক পুরুষ ও এক নারী থেকে সৃষ্টি করেছি এবং তোমাদেরকে বিভিন্ন জাতি ও গোত্রে বিভক্ত করেছি, যাতে তোমরা পরস্পরে পরিচিতি হও। নিশ্চয় আল্লাহর কাছে সে-ই সর্বাধিক সম্ভ্রান্ত যে সর্বাধিক পরহেযগার। নিশ্চয় আল্লাহ সর্বজ্ঞ, সবকিছুর খবর রাখেন।”",
+      en: "“O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allah is the most righteous of you. Indeed, Allah is Knowing and Aware.”", bn: "“হে মানুষ! আমি তোমাদেরকে সৃষ্টি করিয়াছি এক পুরুষ ও এক নারী হইতে, পরে তোমাদেরকে বিভক্ত করিয়াছি বিভিন্ন জাতি ও গোত্রে, যাহাতে তোমরা একে অপরের সঙ্গে পরিচিত হইতে পার। তোমাদের মধ্যে আল্লাহ্র নিকট সেই ব্যক্তিই অধিক মর্যাদাসম্পন্ন, যে তোমাদের মধ্যে অধিক মুত্তাকী। নিশ্চয়ই আল্লাহ্ সকল কিছু জানেন, সমস্ত খবর রাখেন।”",
       ja: "「人びとよ、われらは一人の男と一人の女からあなた方を創り、さまざまな種族と部族に分けました。それはあなた方が、互いに知り合いになるためです。アッラーの御元で最も貴い人は、あなた方の中、最も（アッラーを）意識する人です。確かにアッラーは、全知にして、あらゆることに通暁しています。」",
       id: "“Wahai manusia! Sungguh, Kami telah menciptakan kamu dari seorang laki-laki dan seorang perempuan, kemudian Kami jadikan kamu berbangsa-bangsa dan bersuku-suku agar kamu saling mengenal. Sungguh, yang paling mulia di antara kamu di sisi Allah ialah orang yang paling bertakwa. Sungguh, Allah Maha Mengetahui, Mahateliti.”",
       ar: "",
@@ -52,7 +52,7 @@ const verses: Evidence[] = [
     arabic:
       "وَعِبَادُ ٱلرَّحْمَـٰنِ ٱلَّذِينَ يَمْشُونَ عَلَى ٱلْأَرْضِ هَوْنًا وَإِذَا خَاطَبَهُمُ ٱلْجَـٰهِلُونَ قَالُوا۟ سَلَـٰمًا",
     meaning: {
-      en: "“And the servants of the Most Merciful are those who walk upon the earth easily, and when the ignorant address them [harshly], they say [words of] peace.”", bn: "“রহমান-এর বান্দা তারাই, যারা পৃথিবীতে নম্রভাবে চলাফেরা করে এবং তাদের সাথে যখন মুর্খরা কথা বলতে থাকে, তখন তারা বলে, সালাম।”",
+      en: "“And the servants of the Most Merciful are those who walk upon the earth easily, and when the ignorant address them [harshly], they say [words of] peace.”", bn: "“‘রাহ্মান’-এর বান্দা তাহারাই, যাহারা পৃথিবীতে নম্রভাবে চলাফেরা করে এবং তাহাদেরকে যখন অজ্ঞ ব্যক্তিরা সম্বোধন করে, তখন তাহারা বলে, ‘সালাম’।”",
       ja: "「慈愛深きお方の僕とは、謙虚に地上を歩く人たちで、無知の人たち（非信者）が話しかけても、かれらは平安あれと応えます。」",
       id: "“Adapun hamba-hamba Tuhan Yang Maha Pengasih itu adalah orang-orang yang berjalan di bumi dengan rendah hati dan apabila orang-orang bodoh menyapa mereka (dengan kata-kata yang menghina), mereka mengucapkan, “salām.””",
       ar: "",

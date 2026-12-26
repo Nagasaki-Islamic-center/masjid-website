@@ -11,7 +11,7 @@ export type AllahName = { ar: string; tr: string; ref: string; surah: string; me
 export const VERSE_7_180 = {
   ar: "وَلِلَّهِ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰ فَٱدۡعُوهُ بِهَاۖ وَذَرُواْ ٱلَّذِينَ يُلۡحِدُونَ فِيٓ أَسۡمَـٰٓئِهِۦۚ سَيُجۡزَوۡنَ مَا كَانُواْ يَعۡمَلُونَ",
   meaning: {
-    en: "And to Allah belong the best names, so invoke Him by them. And leave [the company of] those who practice deviation concerning His names. They will be recompensed for what they have been doing.", bn: "আর আল্লাহর জন্য রয়েছে সব উত্তম নাম। কাজেই সে নাম ধরেই তাঁকে ডাক। আর তাদেরকে বর্জন কর, যারা তাঁর নামের ব্যাপারে বাঁকা পথে চলে। তারা নিজেদের কৃতকর্মের ফল শীঘ্রই পাবে।",
+    en: "And to Allah belong the best names, so invoke Him by them. And leave [the company of] those who practice deviation concerning His names. They will be recompensed for what they have been doing.", bn: "আল্লাহ্র জন্য রহিয়াছে সুন্দর সুন্দর নাম। অতএব তোমরা তাঁহাকে সেই সকল নামেই ডাকিবে; যাহারা তাঁহার নাম বিকৃত করে তাহাদেরকে বর্জন করিবে; তাহাদের কৃতকর্মের ফল তাহাদেরকে দেওয়া হইবে।",
     ja: "（意味）アッラーには最も美しい御名がある。だからそれらの御名でかれに祈りなさい。かれの御名について逸脱する者たちは放っておきなさい。かれらは自分たちの行いの報いを受けるであろう。",
     id: "Dan Allah memiliki Asmaul Husna (nama-nama yang terbaik), maka bermohonlah kepada-Nya dengan menyebut Asmaul Husna itu dan tinggalkanlah orang-orang yang menyalahartikan nama-nama-Nya. Mereka kelak akan mendapat balasan terhadap apa yang telah mereka kerjakan.",
     ar: "",

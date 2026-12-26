@@ -71,7 +71,7 @@ export const topics: Topic[] = [
         kind: "quran",
         ar: "قُلْ هُوَ ٱللَّهُ أَحَدٌ ۝ ٱللَّهُ ٱلصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
         meaning: {
-          en: "Say, “He is Allah, [who is] One, Allah, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent.”", bn: "বলুন, তিনি আল্লাহ, এক। আল্লাহ অমুখাপেক্ষী। তিনি কাউকে জন্ম দেননি এবং কেউ তাকে জন্ম দেয়নি। এবং তার সমতুল্য কেউ নেই।",
+          en: "Say, “He is Allah, [who is] One, Allah, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent.”", bn: "বল, ‘তিনিই আল্লাহ্, এক-অদ্বিতীয়, আল্লাহ্ কাহারও মুখাপেক্ষী নন, সকলেই তাঁহার মুখাপেক্ষী; তিনি কাহাকেও জন্ম দেন নাই এবং তাঁহাকেও জন্ম দেওয়া হয় নাই, এবং তাঁহার সমতুল্য কেহই নাই।’",
           ja: "（意味）言いなさい。「かれはアッラー、唯一なるお方。アッラーは、すべてのものが頼るお方。産みもせず、産まれもしない。かれに並ぶものは何一つない。」",
           id: "Katakanlah (Muhammad), “Dialah Allah, Yang Maha Esa. Allah tempat meminta segala sesuatu. (Allah) tidak beranak dan tidak pula diperanakkan. Dan tidak ada sesuatu yang setara dengan Dia.”",
           ar: "",
@@ -146,7 +146,7 @@ export const topics: Topic[] = [
         kind: "quran",
         ar: "يَـٰٓأَيُّهَا ٱلنَّاسُ كُلُوا۟ مِمَّا فِى ٱلْأَرْضِ حَلَـٰلًا طَيِّبًا وَلَا تَتَّبِعُوا۟ خُطُوَٰتِ ٱلشَّيْطَـٰنِ ۚ إِنَّهُۥ لَكُمْ عَدُوٌّ مُّبِينٌ",
         meaning: {
-          en: "“O mankind, eat from whatever is on earth [that is] lawful and good and do not follow the footsteps of Satan. Indeed, he is to you a clear enemy.”", bn: "হে মানব মন্ডলী, পৃথিবীর হালাল ও পবিত্র বস্তু-সামগ্রী ভক্ষন কর। আর শয়তানের পদাঙ্ক অনুসরণ করো না। সে নিঃসন্দেহে তোমাদের প্রকাশ্য শত্রু।",
+          en: "“O mankind, eat from whatever is on earth [that is] lawful and good and do not follow the footsteps of Satan. Indeed, he is to you a clear enemy.”", bn: "হে মানবজাতি! পৃথিবীতে যাহা কিছু বৈধ ও পবিত্র খাদ্যবস্তু রহিয়াছে তাহা হইতে তোমরা আহার কর এবং শয়তানের পদাঙ্ক অনুসরণ করিও না, নিশ্চয় সে তোমাদের প্রকাশ্য শত্রু।",
           ja: "（意味）人々よ、地上にあるもののうち、合法で良いものを食べなさい。悪魔の足跡に従ってはならない。まことに悪魔は、あなたがたの明白な敵である。",
           id: "“Wahai manusia! Makanlah dari (makanan) yang halal dan baik yang terdapat di bumi, dan janganlah kamu mengikuti langkah-langkah setan. Sungguh, setan itu musuh yang nyata bagimu.”",
           ar: "",
@@ -158,7 +158,7 @@ export const topics: Topic[] = [
         kind: "quran",
         ar: "إِنَّمَا حَرَّمَ عَلَيْكُمُ ٱلْمَيْتَةَ وَٱلدَّمَ وَلَحْمَ ٱلْخِنزِيرِ وَمَآ أُهِلَّ بِهِۦ لِغَيْرِ ٱللَّهِ ۖ فَمَنِ ٱضْطُرَّ غَيْرَ بَاغٍ وَلَا عَادٍ فَلَآ إِثْمَ عَلَيْهِ ۚ إِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
         meaning: {
-          en: "“He has only forbidden to you dead animals, blood, the flesh of swine, and that which has been dedicated to other than Allah. But whoever is forced [by necessity], neither desiring [it] nor transgressing [its limit], there is no sin upon him. Indeed, Allah is Forgiving and Merciful.”", bn: "তিনি তোমাদের উপর হারাম করেছেন, মৃত জীব, রক্ত, শুকর মাংস এবং সেসব জীব-জন্তু যা আল্লাহ ব্যাতীত অপর কারো নামে উৎসর্গ করা হয়। অবশ্য যে লোক অনন্যোপায় হয়ে পড়ে এবং নাফরমানী ও সীমালঙ্ঘনকারী না হয়, তার জন্য কোন পাপ নেই। নিঃসন্দেহে আল্লাহ মহান ক্ষমাশীল, অত্যন্ত দয়ালু।",
+          en: "“He has only forbidden to you dead animals, blood, the flesh of swine, and that which has been dedicated to other than Allah. But whoever is forced [by necessity], neither desiring [it] nor transgressing [its limit], there is no sin upon him. Indeed, Allah is Forgiving and Merciful.”", bn: "নিশ্চয় আল্লাহ্ মৃত জন্তু, রক্ত, শূকর-মাংস এবং যাহার উপর আল্লাহ্র নাম ব্যতীত অন্যের নাম উচ্চারিত হইয়াছে তাহা তোমাদের জন্য হারাম করিয়াছেন। কিন্তু যে অনন্যোপায় অথচ নাফরমান কিংবা সীমালংঘনকারী নয় তাহার কোন পাপ হইবে না। নিশ্চয়ই আল্লাহ্ অতি ক্ষমাশীল, পরম দয়ালু।",
           ja: "（意味）アッラーがあなたがたに禁じたのは、死んだ動物、血、豚の肉、そしてアッラー以外の名を唱えて捧げられたものだけである。しかし、望んだり限度を越えたりすることなく、やむを得ず食べた者には罪はない。まことにアッラーは寛容で慈悲深いお方である。",
           id: "“Sesungguhnya Dia hanya mengharamkan atasmu bangkai, darah, daging babi, dan (daging) hewan yang disembelih dengan (menyebut nama) selain Allah. Tetapi barang siapa terpaksa (memakannya), bukan karena menginginkannya dan tidak (pula) melampaui batas, maka tidak ada dosa baginya. Sungguh, Allah Maha Pengampun, Maha Penyayang.”",
           ar: "",
@@ -249,7 +249,7 @@ export const topics: Topic[] = [
         kind: "quran",
         ar: "مَنْ عَمِلَ صَـٰلِحًا مِّن ذَكَرٍ أَوْ أُنثَىٰ وَهُوَ مُؤْمِنٌ فَلَنُحْيِيَنَّهُۥ حَيَوٰةً طَيِّبَةً ۖ وَلَنَجْزِيَنَّهُمْ أَجْرَهُم بِأَحْسَنِ مَا كَانُوا۟ يَعْمَلُونَ",
         meaning: {
-          en: "“Whoever does righteousness, whether male or female, while he is a believer - We will surely cause him to live a good life, and We will surely give them their reward [in the Hereafter] according to the best of what they used to do.”", bn: "যে সৎকর্ম সম্পাদন করে এবং সে ঈমাণদার, পুরুষ হোক কিংবা নারী আমি তাকে পবিত্র জীবন দান করব এবং প্রতিদানে তাদেরকে তাদের উত্তম কাজের কারণে প্রাপ্য পুরষ্কার দেব যা তারা করত।",
+          en: "“Whoever does righteousness, whether male or female, while he is a believer - We will surely cause him to live a good life, and We will surely give them their reward [in the Hereafter] according to the best of what they used to do.”", bn: "মু'মিন হইয়া পুরুষ ও নারীর মধ্যে যে কেউ সৎকর্ম করিবে তাহাকে আমি নিশ্চয়ই পবিত্র জীবন দান করিব এবং তাহাদেরকে তাহাদের কর্মের শ্রেষ্ঠ পুরস্কার দান করিব।",
           ja: "（意味）男性であれ女性であれ、信仰して善い行いをする者には、われは必ず良い人生を送らせ、かれらが行ったことの最も良いものに応じて報いを与える。",
           id: "“Barangsiapa mengerjakan kebajikan, baik laki-laki maupun perempuan dalam keadaan beriman, maka pasti akan Kami berikan kepadanya kehidupan yang baik dan akan Kami beri balasan dengan pahala yang lebih baik dari apa yang telah mereka kerjakan.”",
           ar: "",
@@ -273,7 +273,7 @@ export const topics: Topic[] = [
         kind: "quran",
         ar: "وَعَاشِرُوهُنَّ بِٱلْمَعْرُوفِ",
         meaning: {
-          en: "“...And live with them in kindness...”", bn: "“...নারীদের সাথে সদ্ভাবে জীবন-যাপন কর...”",
+          en: "“...And live with them in kindness...”", bn: "“...তাহাদের সঙ্গে সৎভাবে জীবন যাপন করিবে...”",
           ja: "（意味）……そして彼女たちと、やさしく、良識をもって暮らしなさい……",
           id: "“...Dan bergaullah dengan mereka menurut cara yang patut...”",
           ar: "",
@@ -336,7 +336,7 @@ export const topics: Topic[] = [
         kind: "quran",
         ar: "ٱلْمَالُ وَٱلْبَنُونَ زِينَةُ ٱلْحَيَوٰةِ ٱلدُّنْيَا ۖ وَٱلْبَـٰقِيَـٰتُ ٱلصَّـٰلِحَـٰتُ خَيْرٌ عِندَ رَبِّكَ ثَوَابًا وَخَيْرٌ أَمَلًا",
         meaning: {
-          en: "“Wealth and children are [but] adornment of the worldly life. But the enduring good deeds are better to your Lord for reward and better for [one's] hope.”", bn: "ধনৈশ্বর্য ও সন্তান-সন্ততি পার্থিব জীবনের সৌন্দর্য এবং স্থায়ী সৎকর্মসমূহ আপনার পালনকর্তার কাছে প্রতিদান প্রাপ্তি ও আশা লাভের জন্যে উত্তম।",
+          en: "“Wealth and children are [but] adornment of the worldly life. But the enduring good deeds are better to your Lord for reward and better for [one's] hope.”", bn: "ধনৈশ্বর্য ও সন্তান-সন্ততি পার্থিব জীবনের শোভা; এবং স্থায়ী সৎকর্ম তোমার প্রতিপালকের নিকট পুরস্কার প্রাপ্তির জন্য শ্রেষ্ঠ এবং কাঙ্ক্ষিত হিসাবেও উৎকৃষ্ট।",
           ja: "（意味）財産と子どもは、この世の生活の飾りである。しかし永く残る善い行いこそ、主のもとで報いにおいても希望においても、より良いものである。",
           id: "“Harta dan anak-anak adalah perhiasan kehidupan dunia tetapi amal kebajikan yang terus menerus adalah lebih baik pahalanya di sisi Tuhanmu serta lebih baik untuk menjadi harapan.”",
           ar: "",
@@ -372,7 +372,7 @@ export const topics: Topic[] = [
         kind: "quran",
         ar: "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ قُوٓا۟ أَنفُسَكُمْ وَأَهْلِيكُمْ نَارًا",
         meaning: {
-          en: "“O you who have believed, protect yourselves and your families from a Fire...”", bn: "“মুমিনগণ, তোমরা নিজেদেরকে এবং তোমাদের পরিবার-পরিজনকে সেই অগ্নি থেকে রক্ষা কর...”",
+          en: "“O you who have believed, protect yourselves and your families from a Fire...”", bn: "“হে মু'মিনগণ! তোমরা নিজেদেরকে এবং তোমাদের পরিবার-পরিজনকে রক্ষা কর দোযখ হইতে...”",
           ja: "（意味）信仰する者たちよ、自分自身と家族を（地獄の）火から守りなさい……",
           id: "“Wahai orang-orang yang beriman! Peliharalah dirimu dan keluargamu dari api neraka...”",
           ar: "",
@@ -423,7 +423,7 @@ export const topics: Topic[] = [
         kind: "quran",
         ar: "وَمِنْ ءَايَـٰتِهِۦٓ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًا لِّتَسْكُنُوٓا۟ إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّقَوْمٍ يَتَفَكَّرُونَ",
         meaning: {
-          en: "“And of His signs is that He created for you from yourselves mates that you may find tranquility in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought.”", bn: "আর এক নিদর্শন এই যে, তিনি তোমাদের জন্যে তোমাদের মধ্য থেকে তোমাদের সংগিনীদের সৃষ্টি করেছেন, যাতে তোমরা তাদের কাছে শান্তিতে থাক এবং তিনি তোমাদের মধ্যে পারস্পরিক সম্প্রীতি ও দয়া সৃষ্টি করেছেন। নিশ্চয় এতে চিন্তাশীল লোকদের জন্যে নিদর্শনাবলী রয়েছে।",
+          en: "“And of His signs is that He created for you from yourselves mates that you may find tranquility in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought.”", bn: "আর তাঁহার নিদর্শনাবলীর মধ্যে রহিয়াছে যে, তিনি তোমাদের জন্য তোমাদের মধ্য হইতে সৃষ্টি করিয়াছেন তোমাদের সংগিনীদেরকে যাহাতে তোমরা উহাদের নিকট শান্তি পাও এবং তোমাদের মধ্যে পারস্পরিক ভালবাসা ও দয়া সৃষ্টি করিয়াছেন। চিন্তাশীল সম্প্রদায়ের জন্য ইহাতে অবশ্যই বহু নিদর্শন রহিয়াছে।",
           ja: "（意味）かれの印の一つは、あなたがた自身の中から配偶者を創り、あなたがたがその人のもとで安らぎを得られるようにし、あなたがたの間に愛情と慈しみを置かれたことである。まことにそこには、よく考える人々への印がある。",
           id: "“Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan diantaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir.”",
           ar: "",
@@ -447,7 +447,7 @@ export const topics: Topic[] = [
         kind: "quran",
         ar: "وَءَاتُوا۟ ٱلنِّسَآءَ صَدُقَـٰتِهِنَّ نِحْلَةً ۚ فَإِن طِبْنَ لَكُمْ عَن شَىْءٍ مِّنْهُ نَفْسًا فَكُلُوهُ هَنِيٓـًٔا مَّرِيٓـًٔا",
         meaning: {
-          en: "“And give the women [upon marriage] their [bridal] gifts graciously. But if they give up willingly to you anything of it, then take it in satisfaction and ease.”", bn: "আর তোমরা স্ত্রীদেরকে তাদের মোহর দিয়ে দাও খুশীমনে। তারা যদি খুশী হয়ে তা থেকে অংশ ছেড়ে দেয়, তবে তা তোমরা স্বাচ্ছন্দ্যে ভোগ কর।",
+          en: "“And give the women [upon marriage] their [bridal] gifts graciously. But if they give up willingly to you anything of it, then take it in satisfaction and ease.”", bn: "আর তোমরা নারীদেরকে তাহাদের মাহ্র স্বতঃপ্রবৃত্ত হইয়া প্রদান করিবে; সন্তুষ্টচিত্তে তাহারা মাহরের কিয়দংশ ছাড়িয়া দিলে তোমরা তাহা স্বচ্ছন্দে ভোগ করিবে।",
           ja: "（意味）女性たちには、結婚の贈り物（マフル）を快く与えなさい。もし彼女たちが自ら進んでその一部をあなたがたに譲るなら、それを気持ちよく受け取りなさい。",
           id: "“Dan berikanlah maskawin (mahar) kepada perempuan (yang kamu nikahi) sebagai pemberian yang penuh kerelaan. Kemudian, jika mereka menyerahkan kepada kamu sebagian dari (maskawin) itu dengan senang hati, maka terimalah dan nikmatillah pemberian itu dengan senang hati.”",
           ar: "",
@@ -522,7 +522,7 @@ export const topics: Topic[] = [
         kind: "quran",
         ar: "قُل لِّلۡمُؤۡمِنِينَ يَغُضُّواْ مِنۡ أَبۡصَٰرِهِمۡ وَيَحۡفَظُواْ فُرُوجَهُمۡۚ ذَٰلِكَ أَزۡكَىٰ لَهُمۡۚ إِنَّ ٱللَّهَ خَبِيرُۢ بِمَا يَصۡنَعُونَ",
         meaning: {
-          en: "Tell the believing men to reduce [some] of their vision and guard their private parts. That is purer for them. Indeed, Allah is [fully] Aware of what they do.", bn: "মুমিনদেরকে বলুন, তারা যেন তাদের দৃষ্টি নত রাখে এবং তাদের যৌনাঙ্গর হেফাযত করে। এতে তাদের জন্য খুব পবিত্রতা আছে। নিশ্চয় তারা যা করে আল্লাহ তা অবহিত আছেন।",
+          en: "Tell the believing men to reduce [some] of their vision and guard their private parts. That is purer for them. Indeed, Allah is [fully] Aware of what they do.", bn: "মু'মিনদেরকে বল, তাহারা যেন তাহাদের দৃষ্টিকে সংযত করে এবং তাহাদের লজ্জাস্থানের হিফাযত করে; ইহাই তাহাদের জন্য উত্তম। উহারা যাহা করে নিশ্চয় আল্লাহ্ সে বিষয়ে সম্যক অবহিত।",
           ja: "（意味）信仰する男性たちに言いなさい。視線を下げ、貞節を守るように。それはかれらにとって、より清いことである。まことにアッラーは、かれらの行いをよくご存じである。",
           id: "Katakanlah kepada laki-laki yang beriman, agar mereka menjaga pandangannya, dan memelihara kemaluannya; yang demikian itu lebih suci bagi mereka. Sungguh, Allah Maha Mengetahui apa yang mereka perbuat.",
           ar: "",
@@ -534,7 +534,7 @@ export const topics: Topic[] = [
         kind: "quran",
         ar: "وَقُل لِّلۡمُؤۡمِنَٰتِ يَغۡضُضۡنَ مِنۡ أَبۡصَٰرِهِنَّ وَيَحۡفَظۡنَ فُرُوجَهُنَّ وَلَا يُبۡدِينَ زِينَتَهُنَّ إِلَّا مَا ظَهَرَ مِنۡهَاۖ وَلۡيَضۡرِبۡنَ بِخُمُرِهِنَّ عَلَىٰ جُيُوبِهِنَّ",
         meaning: {
-          en: "And tell the believing women to reduce [some] of their vision and guard their private parts and not expose their adornment except that which [necessarily] appears thereof and to wrap [a portion of] their headcovers over their chests...", bn: "ঈমানদার নারীদেরকে বলুন, তারা যেন তাদের দৃষ্টিকে নত রাখে এবং তাদের যৌন অঙ্গের হেফাযত করে। তারা যেন যা সাধারণতঃ প্রকাশমান, তা ছাড়া তাদের সৌন্দর্য প্রদর্শন না করে এবং তারা যেন তাদের মাথার ওড়না বক্ষ দেশে ফেলে রাখে...",
+          en: "And tell the believing women to reduce [some] of their vision and guard their private parts and not expose their adornment except that which [necessarily] appears thereof and to wrap [a portion of] their headcovers over their chests...", bn: "আর মু'মিন নারীদেরকে বল, তাহারা যেন তাহাদের দৃষ্টিকে সংযত করে ও তাহাদের লজ্জাস্থানের হিফাযত করে; তাহারা যেন যাহা সাধারণত প্রকাশ থাকে তাহা ব্যতীত তাহাদের আভরণ প্রদর্শন না করে, তাহাদের গ্রীবা ও বক্ষদেশ যেন মাথার কাপড় দ্বারা আবৃত করে...",
           ja: "（意味）また信仰する女性たちに言いなさい。視線を下げ、貞節を守り、自然に表れるもの以外の飾りを見せないように。そして頭の覆い（ヒマール）を胸元まで垂らすように……",
           id: "Dan katakanlah kepada para perempuan yang beriman, agar mereka menjaga pandangannya, dan memelihara kemaluannya, dan janganlah menampakkan perhiasannya (auratnya), kecuali yang (biasa) terlihat. Dan hendaklah mereka menutupkan kain kerudung ke dadanya...",
           ar: "",
@@ -546,7 +546,7 @@ export const topics: Topic[] = [
         kind: "quran",
         ar: "يَـٰٓأَيُّهَا ٱلنَّبِيُّ قُل لِّأَزۡوَٰجِكَ وَبَنَاتِكَ وَنِسَآءِ ٱلۡمُؤۡمِنِينَ يُدۡنِينَ عَلَيۡهِنَّ مِن جَلَٰبِيبِهِنَّۚ ذَٰلِكَ أَدۡنَىٰٓ أَن يُعۡرَفۡنَ فَلَا يُؤۡذَيۡنَۗ وَكَانَ ٱللَّهُ غَفُورٗا رَّحِيمٗا",
         meaning: {
-          en: "O Prophet, tell your wives and your daughters and the women of the believers to bring down over themselves [part] of their outer garments. That is more suitable that they will be known and not be abused. And ever is Allah Forgiving and Merciful.", bn: "হে নবী! আপনি আপনার পত্নীগণকে ও কন্যাগণকে এবং মুমিনদের স্ত্রীগণকে বলুন, তারা যেন তাদের চাদরের কিয়দংশ নিজেদের উপর টেনে নেয়। এতে তাদেরকে চেনা সহজ হবে। ফলে তাদেরকে উত্যক্ত করা হবে না। আল্লাহ ক্ষমাশীল পরম দয়ালু।",
+          en: "O Prophet, tell your wives and your daughters and the women of the believers to bring down over themselves [part] of their outer garments. That is more suitable that they will be known and not be abused. And ever is Allah Forgiving and Merciful.", bn: "হে নবী! তুমি তোমার স্ত্রীগণকে, কন্যাগণকে ও মু'মিনদের নারীগণকে বল, তাহারা যেন তাহাদের চাদরের কিয়দংশ নিজেদের উপর টানিয়া দেয়। উহাতে তাহাদেরকে চেনা সহজতর হইবে, ফলে তাহাদেরকে উত্ত্যক্ত করা হইবে না। আল্লাহ্ ক্ষমাশীল, পরম দয়ালু।",
           ja: "（意味）預言者よ、あなたの妻たち、娘たち、そして信仰する女性たちに、外衣を身にまとうよう言いなさい。そうすれば（慎み深い女性だと）分かり、嫌な思いをさせられずにすむ。アッラーは寛容で慈悲深いお方である。",
           id: "Wahai Nabi! Katakanlah kepada istri-istrimu, anak-anak perempuanmu dan istri-istri orang mukmin, “Hendaklah mereka menutupkan jilbabnya ke seluruh tubuh mereka.” Yang demikian itu agar mereka lebih mudah untuk dikenali, sehingga mereka tidak diganggu. Dan Allah Maha Pengampun, Maha Penyayang.",
           ar: "",
@@ -609,7 +609,7 @@ export const topics: Topic[] = [
         kind: "quran",
         ar: "وَقَضَىٰ رَبُّكَ أَلَّا تَعۡبُدُوٓاْ إِلَّآ إِيَّاهُ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنًاۚ إِمَّا يَبۡلُغَنَّ عِندَكَ ٱلۡكِبَرَ أَحَدُهُمَآ أَوۡ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفّٖ وَلَا تَنۡهَرۡهُمَا وَقُل لَّهُمَا قَوۡلٗا كَرِيمٗا ۝ وَٱخۡفِضۡ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحۡمَةِ وَقُل رَّبِّ ٱرۡحَمۡهُمَا كَمَا رَبَّيَانِي صَغِيرٗا",
         meaning: {
-          en: "And your Lord has decreed that you worship not except Him, and to parents, good treatment. Whether one or both of them reach old age [while] with you, say not to them [so much as], “uff,” and do not repel them but speak to them a noble word. And lower to them the wing of humility out of mercy and say, “My Lord, have mercy upon them as they brought me up [when I was] small.”", bn: "তোমার পালনকর্তা আদেশ করেছেন যে, তাঁকে ছাড়া অন্য কারও এবাদত করো না এবং পিতা-মাতার সাথে সদ্ব-ব্যবহার কর। তাদের মধ্যে কেউ অথবা উভয়েই যদি তোমার জীবদ্দশায় বার্ধক্যে উপনীত হয়; তবে তাদেরকে ‘উহ’ শব্দটিও বলো না এবং তাদেরকে ধমক দিও না এবং বল তাদেরকে শিষ্ঠাচারপূর্ণ কথা। তাদের সামনে ভালবাসার সাথে, নম্রভাবে মাথা নত করে দাও এবং বলঃ হে পালনকর্তা, তাদের উভয়ের প্রতি রহম কর, যেমন তারা আমাকে শৈশবকালে লালন-পালন করেছেন।",
+          en: "And your Lord has decreed that you worship not except Him, and to parents, good treatment. Whether one or both of them reach old age [while] with you, say not to them [so much as], “uff,” and do not repel them but speak to them a noble word. And lower to them the wing of humility out of mercy and say, “My Lord, have mercy upon them as they brought me up [when I was] small.”", bn: "তোমার প্রতিপালক আদেশ দিয়াছেন তিনি ব্যতীত অন্য কাহারও ‘ইবাদত না করিতে ও পিতামাতার প্রতি সদ্ব্যবহার করিতে। তাহাদের একজন অথবা উভয়েই তোমার জীবদ্দশায় বার্ধক্যে উপনীত হইলে তাহাদেরকে ‘উফ্’ বলিও না এবং তাহাদেরকে ধমক দিও না; তাহাদের সঙ্গে সম্মানসূচক কথা বলিও। মমতাবশে তাহাদের প্রতি নম্রতার পক্ষপুট অবনমিত করিও এবং বলিও, ‘হে আমার প্রতিপালক! তাহাদের প্রতি দয়া কর যেভাবে শৈশবে তাহারা আমাকে প্রতিপালন করিয়াছিলেন।’",
           ja: "（意味）あなたの主は、かれ以外の何ものも崇拝してはならないこと、そして両親に孝行することを定められた。両親のどちらか、または二人ともが、あなたのもとで老年に達しても、「ちぇっ」とも言ってはならず、きつく当たってはならない。敬意のこもった言葉をかけなさい。慈しみの心から、両親に謙虚な翼を低く垂れ、「主よ、私が幼いとき両親が私を育ててくれたように、二人を慈しんでください」と言いなさい。",
           id: "Dan Tuhanmu telah memerintahkan agar kamu jangan menyembah selain Dia dan hendaklah berbuat baik kepada ibu bapak. Jika salah seorang di antara keduanya atau kedua-duanya sampai berusia lanjut dalam pemeliharaanmu, maka sekali-kali janganlah engkau mengatakan kepada keduanya perkataan “ah” dan janganlah engkau membentak keduanya, dan ucapkanlah kepada keduanya perkataan yang baik. Dan rendahkanlah dirimu terhadap keduanya dengan penuh kasih sayang dan ucapkanlah, “Wahai Tuhanku! Sayangilah keduanya sebagaimana mereka berdua telah mendidik aku pada waktu kecil.”",
           ar: "",
@@ -621,7 +621,7 @@ export const topics: Topic[] = [
         kind: "quran",
         ar: "وَوَصَّيۡنَا ٱلۡإِنسَٰنَ بِوَٰلِدَيۡهِ حَمَلَتۡهُ أُمُّهُۥ وَهۡنًا عَلَىٰ وَهۡنٖ وَفِصَٰلُهُۥ فِي عَامَيۡنِ أَنِ ٱشۡكُرۡ لِي وَلِوَٰلِدَيۡكَ إِلَيَّ ٱلۡمَصِيرُ",
         meaning: {
-          en: "And We have enjoined upon man [care] for his parents. His mother carried him, [increasing her] in weakness upon weakness, and his weaning is in two years. Be grateful to Me and to your parents; to Me is the [final] destination.", bn: "আর আমি মানুষকে তার পিতা-মাতার সাথে সদ্ব্যবহারের জোর নির্দেশ দিয়েছি। তার মাতা তাকে কষ্টের পর কষ্ট করে গর্ভে ধারণ করেছে। তার দুধ ছাড়ানো দু বছরে হয়। নির্দেশ দিয়েছি যে, আমার প্রতি ও তোমার পিতা-মাতার প্রতি কৃতজ্ঞ হও। অবশেষে আমারই নিকট ফিরে আসতে হবে।",
+          en: "And We have enjoined upon man [care] for his parents. His mother carried him, [increasing her] in weakness upon weakness, and his weaning is in two years. Be grateful to Me and to your parents; to Me is the [final] destination.", bn: "আমি তো মানুষকে তাহার পিতামাতার প্রতি সদাচরণের নির্দেশ দিয়াছি। জননী সন্তানকে কষ্টের পর কষ্ট বরণ করিয়া গর্ভে ধারণ করে এবং তাহার দুধ ছাড়ান হয় দুই বৎসরে। সুতরাং আমার প্রতি ও তোমার পিতামাতার প্রতি কৃতজ্ঞ হও। প্রত্যাবর্তন তো আমারই নিকট।",
           ja: "（意味）われは人間に、両親を大切にするよう命じた。母親は弱さの上に弱さを重ねながらかれを身ごもり、二年で乳離れさせた。「われと、あなたの両親に感謝しなさい。帰り着く所はわれのもとである。」",
           id: "Dan Kami perintahkan kepada manusia (agar berbuat baik) kepada kedua orang tuanya. Ibunya telah mengandungnya dalam keadaan lemah yang bertambah-tambah, dan menyapihnya dalam usia dua tahun. Bersyukurlah kepada-Ku dan kepada kedua orang tuamu. Hanya kepada Aku kembalimu.",
           ar: "",
@@ -708,7 +708,7 @@ export const topics: Topic[] = [
         kind: "quran",
         ar: "وَقَضَىٰ رَبُّكَ أَلَّا تَعۡبُدُوٓاْ إِلَّآ إِيَّاهُ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنًاۚ إِمَّا يَبۡلُغَنَّ عِندَكَ ٱلۡكِبَرَ أَحَدُهُمَآ أَوۡ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفّٖ وَلَا تَنۡهَرۡهُمَا وَقُل لَّهُمَا قَوۡلٗا كَرِيمٗا",
         meaning: {
-          en: "And your Lord has decreed that you worship not except Him, and to parents, good treatment. Whether one or both of them reach old age [while] with you, say not to them [so much as], “uff,” and do not repel them but speak to them a noble word.", bn: "তোমার পালনকর্তা আদেশ করেছেন যে, তাঁকে ছাড়া অন্য কারও এবাদত করো না এবং পিতা-মাতার সাথে সদ্ব-ব্যবহার কর। তাদের মধ্যে কেউ অথবা উভয়েই যদি তোমার জীবদ্দশায় বার্ধক্যে উপনীত হয়; তবে তাদেরকে ‘উহ’ শব্দটিও বলো না এবং তাদেরকে ধমক দিও না এবং বল তাদেরকে শিষ্ঠাচারপূর্ণ কথা।",
+          en: "And your Lord has decreed that you worship not except Him, and to parents, good treatment. Whether one or both of them reach old age [while] with you, say not to them [so much as], “uff,” and do not repel them but speak to them a noble word.", bn: "তোমার প্রতিপালক আদেশ দিয়াছেন তিনি ব্যতীত অন্য কাহারও ‘ইবাদত না করিতে ও পিতামাতার প্রতি সদ্ব্যবহার করিতে। তাহাদের একজন অথবা উভয়েই তোমার জীবদ্দশায় বার্ধক্যে উপনীত হইলে তাহাদেরকে ‘উফ্’ বলিও না এবং তাহাদেরকে ধমক দিও না; তাহাদের সঙ্গে সম্মানসূচক কথা বলিও।",
           ja: "（意味）あなたの主は、かれ以外の何ものも崇拝してはならないこと、そして両親に孝行することを定められた。両親のどちらか、または二人ともが、あなたのもとで老年に達しても、「ちぇっ」とも言ってはならず、きつく当たってはならない。敬意のこもった言葉をかけなさい。",
           id: "Dan Tuhanmu telah memerintahkan agar kamu jangan menyembah selain Dia dan hendaklah berbuat baik kepada ibu bapak. Jika salah seorang di antara keduanya atau kedua-duanya sampai berusia lanjut dalam pemeliharaanmu, maka sekali-kali janganlah engkau mengatakan kepada keduanya perkataan “ah” dan janganlah engkau membentak keduanya, dan ucapkanlah kepada keduanya perkataan yang baik.",
           ar: "",

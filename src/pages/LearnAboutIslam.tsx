@@ -31,14 +31,14 @@ const SOURCES = [
     },
   },
   {
-    name: "Tanzil.net (বাংলা)",
-    url: "https://tanzil.net/trans/bn.bengali",
+    name: "Al Quran: Digital (বাংলা) · quran.gov.bd",
+    url: "https://www.quran.gov.bd/",
     what: {
-      en: "The Bengali translation of the meaning of the Qur'an by Muhiuddin Khan.",
-      bn: "মুহিউদ্দীন খানের করা কুরআনের অর্থের বাংলা অনুবাদ।",
-      ja: "ムヒウッディーン・ハーンによるクルアーンの意味のベンガル語訳。",
-      id: "Terjemahan makna Al-Qur'an dalam bahasa Bengali oleh Muhiuddin Khan.",
-      ar: "ترجمة معاني القرآن إلى البنغالية لمحيي الدين خان.",
+      en: "The Bengali translation of the meaning of the Qur'an from Al Quran: Digital, the Qur'an site of the Ministry of Religious Affairs, Bangladesh.",
+      bn: "বাংলাদেশ সরকারের ধর্ম বিষয়ক মন্ত্রণালয়ের কুরআন ওয়েবসাইট আল কুরআন: ডিজিটাল থেকে কুরআনের অর্থের বাংলা অনুবাদ।",
+      ja: "バングラデシュ宗教省のクルアーンサイト「Al Quran: Digital」によるクルアーンの意味のベンガル語訳。",
+      id: "Terjemahan makna Al-Qur'an dalam bahasa Bengali dari Al Quran: Digital, situs Al-Qur'an Kementerian Agama Bangladesh.",
+      ar: "ترجمة معاني القرآن إلى البنغالية من موقع «القرآن الرقمي» التابع لوزارة الشؤون الدينية في بنغلاديش.",
     },
   },
   {

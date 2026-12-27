@@ -401,15 +401,15 @@ const Donations = () => {
                 </Button>
                 <div className="grid grid-cols-2 gap-3">
                   <Button variant="outline" className="h-12" asChild>
-                    <a href="https://m.me/61597775413844" target="_blank" rel="noopener noreferrer">
-                      <MessageCircle className="mr-2 h-5 w-5" />
-                      Messenger
-                    </a>
-                  </Button>
-                  <Button variant="outline" className="h-12" asChild>
                     <a href="https://ig.me/m/nagasakiislamiccenter" target="_blank" rel="noopener noreferrer">
                       <Instagram className="mr-2 h-5 w-5" />
                       Instagram
+                    </a>
+                  </Button>
+                  <Button variant="outline" className="h-12" asChild>
+                    <a href="https://m.me/61597775413844" target="_blank" rel="noopener noreferrer">
+                      <MessageCircle className="mr-2 h-5 w-5" />
+                      Messenger
                     </a>
                   </Button>
                 </div>

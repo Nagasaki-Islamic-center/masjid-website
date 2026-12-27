@@ -67,9 +67,9 @@ const PostersSection = ({ limit = 3, showAllLink = true, hideHeading = false }: 
             </p>
             <p className="text-sm text-muted-foreground">
               {tx({ en: "New posts also on", bn: "নতুন পোস্টগুলো এখানেও পাবেন:", ja: "新しい投稿はこちらでも：", id: "Postingan baru juga di", ar: "المنشورات الجديدة أيضًا على" })}{" "}
-              <a href={site.facebookPage} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">Facebook</a>
-              {" · "}
               <a href={site.instagram} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">Instagram</a>
+              {" · "}
+              <a href={site.facebookPage} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">Facebook</a>
               {" · "}
               <a href={site.facebookGroup} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">Nagasaki Muslims Association</a>
             </p>

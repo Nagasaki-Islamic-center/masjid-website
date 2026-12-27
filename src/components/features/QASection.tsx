@@ -1,5 +1,5 @@
 import { site } from "@/config/site";
-import { HelpCircle } from "lucide-react";
+import { HelpCircle, Mail, Instagram, Facebook } from "lucide-react";
 import {
   Accordion,
   AccordionContent,
@@ -10,7 +10,8 @@ import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/i18n/LanguageProvider";
 import { TranslationKey } from "@/i18n/translations";
 
-const FB_PAGE = site.facebookPage;
+const IG_DM = "https://ig.me/m/nagasakiislamiccenter";
+const FB_DM = "https://m.me/61597775413844";
 const items = [1, 2, 3, 4, 5];
 
 const QASection = () => {
@@ -37,13 +38,21 @@ const QASection = () => {
         </Accordion>
         <div className="flex flex-wrap gap-3 justify-center mt-8">
           <Button asChild size="lg">
-            <a href={FB_PAGE} target="_blank" rel="noopener noreferrer">
-              {t("qa.askBtn")}
+            <a href={`mailto:${site.email}`}>
+              <Mail className="mr-2 h-5 w-5" />
+              {t("qa.emailBtn")}
             </a>
           </Button>
           <Button asChild size="lg" variant="outline">
-            <a href="mailto:nagasakiislamiccenter@gmail.com">
-              {t("qa.emailBtn")}
+            <a href={IG_DM} target="_blank" rel="noopener noreferrer">
+              <Instagram className="mr-2 h-5 w-5" />
+              Instagram
+            </a>
+          </Button>
+          <Button asChild size="lg" variant="outline">
+            <a href={FB_DM} target="_blank" rel="noopener noreferrer">
+              <Facebook className="mr-2 h-5 w-5" />
+              Facebook
             </a>
           </Button>
         </div>

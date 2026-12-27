@@ -120,8 +120,8 @@ const Footer = () => {
               {/* Follow us */}
               <div className="flex items-center gap-3 justify-center md:justify-start pt-1">
                 {[
-                  { href: site.facebookPage, label: "Facebook", Icon: Facebook },
                   { href: site.instagram, label: "Instagram", Icon: Instagram },
+                  { href: site.facebookPage, label: "Facebook", Icon: Facebook },
                   { href: site.facebookGroup, label: "Nagasaki Muslims Association", Icon: Users },
                 ].map(({ href, label, Icon }) => (
                   <a

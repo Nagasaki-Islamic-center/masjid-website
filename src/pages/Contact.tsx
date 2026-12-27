@@ -208,6 +208,20 @@ const Contact = () => {
 // Social Media Data
 const socialMediaLinks = [
   {
+    name: "Email",
+    handle: "nagasakiislamiccenter@gmail.com",
+    icon: Mail,
+    color: "bg-teal-700",
+    url: "mailto:nagasakiislamiccenter@gmail.com",
+  },
+  {
+    name: "Instagram",
+    handle: "@nagasakiislamiccenter",
+    icon: Instagram,
+    color: "bg-pink-600",
+    url: site.instagram,
+  },
+  {
     name: "Message us",
     handle: "Facebook page",
     icon: MessageCircle,
@@ -220,20 +234,6 @@ const socialMediaLinks = [
     icon: Facebook,
     color: "bg-blue-600",
     url: site.facebookGroup,
-  },
-  {
-    name: "Instagram",
-    handle: "@nagasakiislamiccenter",
-    icon: Instagram,
-    color: "bg-pink-600",
-    url: site.instagram,
-  },
-  {
-    name: "Email",
-    handle: "nagasakiislamiccenter@gmail.com",
-    icon: Mail,
-    color: "bg-teal-700",
-    url: "mailto:nagasakiislamiccenter@gmail.com",
   },
 ];
 

@@ -1,13 +1,14 @@
 import { site } from "@/config/site";
-import { BookOpen } from "lucide-react";
+import { BookOpen, Mail, Instagram, Facebook } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/i18n/LanguageProvider";
 
-const FB_PAGE = site.facebookPage;
+const IG_DM = "https://ig.me/m/nagasakiislamiccenter";
+const FB_DM = "https://m.me/61597775413844";
 
 const FreeQuranSection = () => {
-  const { t } = useLanguage();
+  const { t, tx } = useLanguage();
   return (
     <section className="py-16 px-4 bg-muted/40">
       <div className="container mx-auto max-w-5xl">
@@ -23,9 +24,10 @@ const FreeQuranSection = () => {
             <p className="text-white/80">{t("quran.donate")}</p>
             <div className="flex flex-wrap gap-3 justify-center md:justify-start">
               <Button asChild size="lg" variant="secondary">
-                <a href={FB_PAGE} target="_blank" rel="noopener noreferrer">
-                  {t("quran.requestBtn")}
-                </a>
+                <Link to="/contact?topic=quran#form">
+                  <Mail className="mr-2 h-5 w-5" />
+                  {tx({ en: "Request by email", ja: "メールで申し込む", id: "Minta lewat email", ar: "اطلب عبر البريد الإلكتروني", bn: "ইমেইলে চেয়ে নিন" })}
+                </Link>
               </Button>
               <Button
                 asChild
@@ -33,7 +35,21 @@ const FreeQuranSection = () => {
                 variant="outline"
                 className="bg-transparent text-white border-white/60 hover:bg-white/10 hover:text-white"
               >
-                <Link to="/contact?topic=quran#form">{t("qa.emailBtn")}</Link>
+                <a href={IG_DM} target="_blank" rel="noopener noreferrer">
+                  <Instagram className="mr-2 h-5 w-5" />
+                  Instagram
+                </a>
+              </Button>
+              <Button
+                asChild
+                size="lg"
+                variant="outline"
+                className="bg-transparent text-white border-white/40 hover:bg-white/10 hover:text-white"
+              >
+                <a href={FB_DM} target="_blank" rel="noopener noreferrer">
+                  <Facebook className="mr-2 h-5 w-5" />
+                  Facebook
+                </a>
               </Button>
               <Button
                 asChild

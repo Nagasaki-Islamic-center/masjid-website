@@ -49,6 +49,23 @@ const LearnTopic = () => {
             ))}
           </div>
 
+          {topic.sections?.map((sec, si) => (
+            <div key={si} className="space-y-5 border-t pt-8">
+              <h2 className="text-2xl font-bold text-primary">{tx(sec.title)}</h2>
+              <ul className="space-y-4">
+                {sec.points.map((p, i) => (
+                  <li key={i} className="flex gap-3 text-lg leading-relaxed">
+                    <CheckCircle2 className="h-6 w-6 text-primary shrink-0 mt-1" />
+                    <span>{tx(p)}</span>
+                  </li>
+                ))}
+              </ul>
+              {sec.evidence?.map((e) => (
+                <EvidenceCard key={e.link + e.ar.slice(0, 10)} item={e} />
+              ))}
+            </div>
+          ))}
+
           {topic.extra && (
             <Card className="bg-secondary/5 border-secondary/30">
               <CardContent className="p-6 space-y-4">

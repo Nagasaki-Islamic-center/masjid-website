@@ -1,0 +1,555 @@
+import type { Topic } from "./learn";
+
+/*
+ * Paradise (al-Jannah) — a long topic page, shown after the Names of Allah.
+ * Verses: Arabic (Uthmani) + English (Saheeh International) from quran.com;
+ * Indonesian from quran.kemenag.go.id (Kemenag RI, Edisi Penyempurnaan 2019);
+ * Bengali from quran.gov.bd (Ministry of Religious Affairs, Bangladesh).
+ * Japanese verse text: Mohamed's book 『クルアーン やさしい和訳』 is the source. Verses whose
+ * page photo has not arrived yet are marked （意味） (a short explanation of the meaning).
+ * Hadith: Sahih al-Bukhari / Sahih Muslim only, Arabic from sunnah.com. Translations are our own
+ * faithful wording.
+ */
+
+export const paradise: Topic = {
+  slug: "paradise",
+  icon: "paradise",
+  title: { en: "Paradise (Jannah)", bn: "জান্নাত (বেহেশত)", ja: "天国（ジャンナ・楽園）", id: "Surga (Jannah)", ar: "الجنة" },
+  summary: {
+    en: "What Allah has prepared for the believers: its size and levels, its rivers and trees, the life of its people, its greatest blessing — seeing Allah — and the way to reach it.",
+    bn: "আল্লাহ মুমিনদের জন্য যা প্রস্তুত রেখেছেন: জান্নাতের বিশালতা ও স্তর, তার নহর ও বৃক্ষ, জান্নাতবাসীদের জীবন, তার সবচেয়ে বড় নিয়ামত — আল্লাহর দর্শন — এবং সেখানে পৌঁছানোর পথ।",
+    ja: "アッラーが信仰者のために用意された天国について。その広さと階層、川と木々、そこに住む人々の暮らし、最大の恵みであるアッラーを拝見すること、そして天国への道を紹介します。",
+    id: "Apa yang Allah siapkan bagi orang-orang beriman: luas dan tingkatannya, sungai dan pepohonannya, kehidupan penghuninya, nikmat terbesarnya — melihat Allah — dan jalan menuju ke sana.",
+    ar: "ما أعدّه الله للمؤمنين: سعة الجنة ودرجاتها، وأنهارها وأشجارها، وحياة أهلها، وأعظم نعيمها وهو النظر إلى وجه الله، والطريق إليها.",
+  },
+  points: [
+    {
+      en: "Paradise (al-Jannah, “the Garden”) is the eternal home that Allah has prepared for those who believe and do good. Believing in it is part of believing in the Last Day, one of the pillars of faith.",
+      bn: "জান্নাত (আল-জান্নাহ, অর্থ “বাগান”) হলো সেই চিরস্থায়ী আবাস, যা আল্লাহ ঈমানদার ও সৎকর্মশীলদের জন্য প্রস্তুত রেখেছেন। জান্নাতে বিশ্বাস করা শেষ দিবসের প্রতি ঈমানের অংশ, যা ঈমানের একটি রুকন।",
+      ja: "天国（アル・ジャンナ、「楽園」）とは、信仰して善い行いをする人のためにアッラーが用意された永遠の住まいです。天国を信じることは、信仰の柱の一つである「最後の日」を信じることの一部です。",
+      id: "Surga (al-Jannah, “taman”) adalah tempat tinggal abadi yang Allah siapkan bagi orang-orang yang beriman dan beramal saleh. Mengimaninya termasuk beriman kepada hari akhir, salah satu rukun iman.",
+      ar: "الجنة دار الخلود التي أعدّها الله للذين آمنوا وعملوا الصالحات، والإيمان بها من الإيمان باليوم الآخر، وهو ركن من أركان الإيمان.",
+    },
+    {
+      en: "Allah has already prepared it, and its people will stay there forever. They will never die, never leave it, and never even wish to move from it.",
+      bn: "আল্লাহ জান্নাত আগেই প্রস্তুত করে রেখেছেন, আর জান্নাতবাসীরা সেখানে চিরকাল থাকবে। তারা কখনো মরবে না, সেখান থেকে বের হবে না, এমনকি অন্য কোথাও যেতে চাইবেও না।",
+      ja: "アッラーはすでに天国を用意されており、そこに住む人々は永遠にとどまります。死ぬことも、出ていくこともなく、ほかの場所に移りたいと思うことさえありません。",
+      id: "Allah telah menyiapkannya, dan penghuninya akan tinggal di sana selamanya. Mereka tidak akan mati, tidak akan keluar darinya, dan bahkan tidak ingin pindah darinya.",
+      ar: "وقد أعدّها الله وهي موجودة الآن، وأهلها خالدون فيها أبدًا، لا يموتون ولا يخرجون منها، ولا يبغون عنها حِوَلًا.",
+    },
+    {
+      en: "Its blessings are far greater than anything we can imagine. Everything the Qur'an and the Sunnah tell us about it is true, but the reality is more than any eye has seen, any ear has heard, or any heart has imagined.",
+      bn: "জান্নাতের নিয়ামত আমাদের কল্পনার চেয়ে অনেক বড়। কুরআন ও সুন্নাহ জান্নাত সম্পর্কে যা বলেছে তা সত্য, কিন্তু তার প্রকৃত রূপ এমন, যা কোনো চোখ দেখেনি, কোনো কান শোনেনি এবং কোনো হৃদয় কল্পনাও করেনি।",
+      ja: "天国の恵みは、私たちが想像できるどんなものよりもはるかに大きいものです。クルアーンとスンナが伝えていることはすべて真実ですが、その実際の姿は、どんな目も見たことがなく、どんな耳も聞いたことがなく、どんな心も思い描いたことのないものです。",
+      id: "Nikmatnya jauh lebih besar daripada apa pun yang dapat kita bayangkan. Semua yang dikabarkan Al-Qur'an dan Sunnah tentang surga adalah benar, tetapi hakikatnya melebihi apa yang pernah dilihat mata, didengar telinga, atau terlintas di hati.",
+      ar: "ونعيمها أعظم من كل ما نتخيّله؛ فكل ما أخبر به القرآن والسنة عنها حق، وحقيقتها فوق ما رأته عين أو سمعته أذن أو خطر على قلب بشر.",
+    },
+    {
+      en: "Allah describes Paradise to us so that our hearts long for it, so that we hasten to do good, and so that the hardships of this life become lighter for us.",
+      bn: "আল্লাহ আমাদের কাছে জান্নাতের বর্ণনা দিয়েছেন, যাতে আমাদের হৃদয় তার প্রতি আকৃষ্ট হয়, আমরা সৎকাজে তাড়াতাড়ি এগিয়ে যাই এবং দুনিয়ার কষ্ট আমাদের কাছে হালকা হয়ে যায়।",
+      ja: "アッラーが天国の様子を私たちに語られるのは、私たちの心が天国を慕い、善い行いへと急ぎ、この世の苦労が軽く感じられるようになるためです。",
+      id: "Allah menggambarkan surga kepada kita agar hati kita merindukannya, agar kita bersegera berbuat baik, dan agar kesulitan hidup di dunia terasa lebih ringan.",
+      ar: "وقد وصف الله لنا الجنة لتشتاق إليها القلوب، ونسارع إلى الخيرات، وتهون علينا مشاق الدنيا.",
+    },
+  ],
+  evidence: [
+    {
+      kind: "hadith",
+      ar: "قَالَ اللَّهُ: أَعْدَدْتُ لِعِبَادِي الصَّالِحِينَ مَا لاَ عَيْنَ رَأَتْ، وَلاَ أُذُنَ سَمِعَتْ، وَلاَ خَطَرَ عَلَى قَلْبِ بَشَرٍ، فَاقْرَءُوا إِنْ شِئْتُمْ: {فَلاَ تَعْلَمُ نَفْسٌ مَا أُخْفِيَ لَهُمْ مِنْ قُرَّةِ أَعْيُنٍ}",
+      meaning: {
+        en: "The Prophet ﷺ said: “Allah said: ‘I have prepared for My righteous servants what no eye has seen, no ear has heard, and no human heart has ever imagined.’ Recite, if you wish: ‘No soul knows what has been hidden for them of comfort for eyes.’ (32:17)”",
+        bn: "নবী ﷺ বলেছেন: “আল্লাহ বলেন: ‘আমি আমার নেক বান্দাদের জন্য এমন কিছু প্রস্তুত রেখেছি, যা কোনো চোখ দেখেনি, কোনো কান শোনেনি এবং কোনো মানুষের হৃদয়ে কল্পনাও আসেনি।’ তোমরা চাইলে পড়ো: ‘কেহই জানে না তাহাদের জন্য নয়ন প্রীতিকর কী লুক্কায়িত রাখা হইয়াছে।’ (৩২:১৭)”",
+        ja: "預言者ﷺは言われました。「アッラーは仰せられた。『われは正しいしもべたちのために、どんな目も見たことがなく、どんな耳も聞いたことがなく、どんな人の心にも浮かんだことのないものを用意した。』読みたければ読みなさい。『誰も、彼らのために隠されている目の喜びを知らない。』（32:17）」",
+        id: "Nabi ﷺ bersabda: “Allah berfirman: ‘Aku telah menyiapkan bagi hamba-hamba-Ku yang saleh apa yang belum pernah dilihat mata, belum pernah didengar telinga, dan tidak pernah terlintas di hati manusia.’ Bacalah jika kalian mau: ‘Tidak seorang pun mengetahui apa yang disembunyikan untuk mereka berupa (macam-macam nikmat) yang menyenangkan hati.’ (32:17)”",
+        ar: "",
+      },
+      ref: { en: "Sahih al-Bukhari 3244", bn: "সহিহ বুখারি ৩২৪৪", ja: "サヒーフ・ブハーリー 3244", id: "Shahih al-Bukhari 3244", ar: "صحيح البخاري ٣٢٤٤" },
+      link: "https://sunnah.com/bukhari:3244",
+    },
+    {
+      kind: "quran",
+      ar: "فَلَا تَعْلَمُ نَفْسٌ مَّآ أُخْفِىَ لَهُم مِّن قُرَّةِ أَعْيُنٍ جَزَآءًۢ بِمَا كَانُوا۟ يَعْمَلُونَ",
+      meaning: {
+        en: "And no soul knows what has been hidden for them of comfort for eyes [i.e., satisfaction] as reward for what they used to do.",
+        bn: "কেহই জানে না তাহাদের জন্য নয়ন প্রীতিকর কী লুক্কায়িত রাখা হইয়াছে তাহাদের কৃতকর্মের পুরস্কারস্বরূপ।",
+        ja: "（意味）誰も、彼らのために隠されている、目を喜ばせるものを知らない。それは、彼らが行ってきたことへの報いである。",
+        id: "Tidak seorang pun mengetahui apa yang disembunyikan untuk mereka berupa (macam-macam nikmat) yang menyenangkan hati sebagai balasan terhadap apa yang selalu mereka kerjakan.",
+        ar: "",
+      },
+      ref: { en: "Qur'an, As-Sajdah 32:17", bn: "কুরআন, সূরা আস-সাজদাহ ৩২:১৭", ja: "クルアーン 跪拝章 32:17", id: "QS As-Sajdah 32:17", ar: "سورة السجدة ١٧" },
+      link: "https://quran.com/32/17",
+    },
+    {
+      kind: "quran",
+      ar: "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ كَانَتْ لَهُمْ جَنَّـٰتُ ٱلْفِرْدَوْسِ نُزُلًا ۝ خَـٰلِدِينَ فِيهَا لَا يَبْغُونَ عَنْهَا حِوَلًا",
+      meaning: {
+        en: "Indeed, those who have believed and done righteous deeds - they will have the Gardens of Paradise as a lodging, wherein they abide eternally. They will not desire from it any transfer.",
+        bn: "যাহারা ঈমান আনে ও সৎকর্ম করে তাহাদের আপ্যায়নের জন্য আছে ফিরদাওসের উদ্যান, সেখানে উহারা স্থায়ী হইবে, উহা হইতে স্থানান্তর কামনা করিবে না।",
+        ja: "（意味）本当に、信仰して善い行いをした人々には、もてなしとしてフィルダウスの楽園がある。彼らはそこに永遠にとどまり、そこから移りたいとは望まない。",
+        id: "Sesungguhnya orang-orang yang beriman dan beramal saleh memperoleh surga Firdaus sebagai tempat tinggal. Mereka kekal di dalamnya, mereka tidak ingin pindah dari sana.",
+        ar: "",
+      },
+      ref: { en: "Qur'an, Al-Kahf 18:107–108", bn: "কুরআন, সূরা আল-কাহফ ১৮:১০৭–১০৮", ja: "クルアーン 洞窟章 18:107〜108", id: "QS Al-Kahf 18:107–108", ar: "سورة الكهف ١٠٧–١٠٨" },
+      link: "https://quran.com/18/107-108",
+    },
+  ],
+  sections: [
+    {
+      title: { en: "Its size, its levels and its gates", bn: "জান্নাতের বিশালতা, স্তর ও দরজা", ja: "天国の広さ・階層・門", id: "Luasnya, tingkatannya, dan pintu-pintunya", ar: "سعة الجنة ودرجاتها وأبوابها" },
+      points: [
+        {
+          en: "Paradise is as wide as the heavens and the earth. Allah calls us to hasten towards it.",
+          bn: "জান্নাতের বিস্তৃতি আসমান ও যমীনের মতো। আল্লাহ আমাদের সেদিকে দ্রুত এগিয়ে যেতে বলেছেন।",
+          ja: "天国の広さは天と地ほどもあります。アッラーは、そこへ急いで向かうよう私たちに呼びかけておられます。",
+          id: "Luas surga seperti langit dan bumi. Allah menyeru kita untuk bersegera menuju ke sana.",
+          ar: "عرض الجنة السماوات والأرض، وقد أمرنا الله بالمسارعة إليها.",
+        },
+        {
+          en: "In Paradise there are a hundred levels that Allah has prepared for those who strive in His cause, and the distance between every two levels is like the distance between the sky and the earth. People will be in different levels, each according to what Allah grants them.",
+          bn: "জান্নাতে একশটি স্তর আছে, যা আল্লাহ তাঁর পথে সংগ্রামকারীদের জন্য প্রস্তুত রেখেছেন, আর প্রতি দুই স্তরের মাঝের দূরত্ব আসমান ও যমীনের মাঝের দূরত্বের মতো। মানুষ আল্লাহর দান অনুযায়ী বিভিন্ন স্তরে থাকবে।",
+          ja: "天国には、アッラーがかれの道のために努力する人々に用意された百の階層があり、階層と階層の間は天と地の間ほど離れています。人々は、アッラーがそれぞれに与えられるところに応じて、異なる階層に住みます。",
+          id: "Di surga ada seratus tingkatan yang Allah siapkan bagi orang-orang yang berjuang di jalan-Nya, dan jarak antara dua tingkatan seperti jarak antara langit dan bumi. Manusia berada di tingkatan yang berbeda-beda, sesuai dengan yang Allah anugerahkan kepada mereka.",
+          ar: "في الجنة مئة درجة أعدّها الله للمجاهدين في سبيله، ما بين كل درجتين كما بين السماء والأرض، والناس فيها على درجات بحسب ما يعطيهم الله.",
+        },
+        {
+          en: "The best and highest part of Paradise is al-Firdaws. Above it is the Throne of the Most Merciful, and from it the rivers of Paradise flow. The Prophet ﷺ taught us: “When you ask Allah, ask Him for al-Firdaws.”",
+          bn: "জান্নাতের সবচেয়ে উত্তম ও সর্বোচ্চ স্থান হলো আল-ফিরদাউস। তার ওপরে রয়েছে পরম দয়াময়ের আরশ, আর সেখান থেকেই জান্নাতের নহরগুলো প্রবাহিত হয়। নবী ﷺ আমাদের শিখিয়েছেন: “যখন তোমরা আল্লাহর কাছে চাইবে, তখন ফিরদাউস চাইবে।”",
+          ja: "天国で最も優れ、最も高い所が「アル・フィルダウス」です。その上には慈悲深い御方の玉座があり、天国の川はそこから流れ出ています。預言者ﷺは「アッラーに願うときには、フィルダウスを願いなさい」と教えられました。",
+          id: "Bagian surga yang terbaik dan tertinggi adalah al-Firdaus. Di atasnya terdapat ‘Arsy Ar-Rahman, dan darinya sungai-sungai surga memancar. Nabi ﷺ mengajarkan: “Jika kalian meminta kepada Allah, mintalah al-Firdaus.”",
+          ar: "وأعلى الجنة وأوسطها الفردوس، وفوقه عرش الرحمن، ومنه تفجّر أنهار الجنة، وقد علّمنا النبي ﷺ: «فإذا سألتم الله فاسألوه الفردوس».",
+        },
+        {
+          en: "Paradise has eight gates. One of them is called ar-Rayyan, and only those who fast will enter through it.",
+          bn: "জান্নাতের আটটি দরজা আছে। তার একটির নাম আর-রাইয়ান, যা দিয়ে কেবল রোজাদাররাই প্রবেশ করবে।",
+          ja: "天国には八つの門があります。その一つは「アッ・ライヤーン」と呼ばれ、断食をする人だけがそこから入ります。",
+          id: "Surga memiliki delapan pintu. Salah satunya bernama ar-Rayyan, dan hanya orang-orang yang berpuasa yang akan masuk melaluinya.",
+          ar: "وللجنة ثمانية أبواب، منها باب يسمّى الريّان لا يدخله إلا الصائمون.",
+        },
+      ],
+      evidence: [
+        {
+          kind: "quran",
+          ar: "۞ وَسَارِعُوٓا۟ إِلَىٰ مَغْفِرَةٍ مِّن رَّبِّكُمْ وَجَنَّةٍ عَرْضُهَا ٱلسَّمَـٰوَٰتُ وَٱلْأَرْضُ أُعِدَّتْ لِلْمُتَّقِينَ",
+          meaning: {
+            en: "And hasten to forgiveness from your Lord and a garden [i.e., Paradise] as wide as the heavens and earth, prepared for the righteous",
+            bn: "তোমরা ধাবমান হও স্বীয় প্রতিপালকের ক্ষমার দিকে এবং সেই জান্নাতের দিকে যাহার বিস্তৃতি আসমান ও যমীনের ন্যায়, যাহা প্রস্তুত রাখা হইয়াছে মুত্তাকীদের জন্য,",
+            ja: "（意味）あなたがたの主からの赦しと、天と地ほどの広さの楽園へと急ぎなさい。それは（アッラーを）畏れる人々のために用意されている。",
+            id: "Bersegeralah menuju ampunan dari Tuhanmu dan surga (yang) luasnya (seperti) langit dan bumi yang disediakan bagi orang-orang yang bertakwa,",
+            ar: "",
+          },
+          ref: { en: "Qur'an, Al Imran 3:133", bn: "কুরআন, সূরা আলে ইমরান ৩:১৩৩", ja: "クルアーン イムラーン家章 3:133", id: "QS Ali ‘Imran 3:133", ar: "سورة آل عمران ١٣٣" },
+          link: "https://quran.com/3/133",
+        },
+        {
+          kind: "hadith",
+          ar: "إِنَّ فِي الْجَنَّةِ مِائَةَ دَرَجَةٍ أَعَدَّهَا اللَّهُ لِلْمُجَاهِدِينَ فِي سَبِيلِ اللَّهِ، مَا بَيْنَ الدَّرَجَتَيْنِ كَمَا بَيْنَ السَّمَاءِ وَالأَرْضِ، فَإِذَا سَأَلْتُمُ اللَّهَ فَاسْأَلُوهُ الْفِرْدَوْسَ، فَإِنَّهُ أَوْسَطُ الْجَنَّةِ وَأَعْلَى الْجَنَّةِ، وَفَوْقَهُ عَرْشُ الرَّحْمَنِ، وَمِنْهُ تَفَجَّرُ أَنْهَارُ الْجَنَّةِ",
+          meaning: {
+            en: "The Prophet ﷺ said: “In Paradise there are a hundred levels which Allah has prepared for those who strive in His cause. Between every two levels is like the distance between the sky and the earth. So when you ask Allah, ask Him for al-Firdaws, for it is the middle of Paradise and the highest part of Paradise. Above it is the Throne of the Most Merciful, and from it the rivers of Paradise flow.”",
+            bn: "নবী ﷺ বলেছেন: “জান্নাতে একশটি স্তর আছে, যা আল্লাহ তাঁর পথে সংগ্রামকারীদের জন্য প্রস্তুত রেখেছেন। প্রতি দুই স্তরের মাঝে আসমান ও যমীনের মতো দূরত্ব। অতএব যখন তোমরা আল্লাহর কাছে চাইবে, তখন ফিরদাউস চাইবে, কেননা তা জান্নাতের মধ্যস্থল ও সর্বোচ্চ স্থান। তার ওপরে পরম দয়াময়ের আরশ, আর সেখান থেকেই জান্নাতের নহরসমূহ প্রবাহিত হয়।”",
+            ja: "預言者ﷺは言われました。「天国には、アッラーがかれの道のために努力する人々に用意された百の階層がある。二つの階層の間は、天と地の間ほどである。だからアッラーに願うときには、フィルダウスを願いなさい。それは天国の真ん中であり、天国の最も高い所である。その上には慈悲深い御方の玉座があり、そこから天国の川が流れ出ている。」",
+            id: "Nabi ﷺ bersabda: “Di surga ada seratus tingkatan yang Allah siapkan bagi orang-orang yang berjuang di jalan-Nya. Jarak antara dua tingkatan seperti jarak antara langit dan bumi. Maka jika kalian meminta kepada Allah, mintalah al-Firdaus, karena ia adalah surga yang paling tengah dan paling tinggi. Di atasnya ada ‘Arsy Ar-Rahman, dan darinya sungai-sungai surga memancar.”",
+            ar: "",
+          },
+          ref: { en: "Sahih al-Bukhari 2790, 7423", bn: "সহিহ বুখারি ২৭৯০, ৭৪২৩", ja: "サヒーフ・ブハーリー 2790、7423", id: "Shahih al-Bukhari 2790, 7423", ar: "صحيح البخاري ٢٧٩٠، ٧٤٢٣" },
+          link: "https://sunnah.com/bukhari:2790",
+        },
+        {
+          kind: "hadith",
+          ar: "فِي الْجَنَّةِ ثَمَانِيَةُ أَبْوَابٍ، فِيهَا بَابٌ يُسَمَّى الرَّيَّانَ لاَ يَدْخُلُهُ إِلاَّ الصَّائِمُونَ",
+          meaning: {
+            en: "The Prophet ﷺ said: “Paradise has eight gates. Among them is a gate called ar-Rayyan, which none will enter except those who fast.”",
+            bn: "নবী ﷺ বলেছেন: “জান্নাতের আটটি দরজা আছে। তার মধ্যে একটি দরজার নাম আর-রাইয়ান, রোজাদার ছাড়া আর কেউ তা দিয়ে প্রবেশ করবে না।”",
+            ja: "預言者ﷺは言われました。「天国には八つの門がある。その中に『アッ・ライヤーン』と呼ばれる門があり、断食をする人以外はそこから入らない。」",
+            id: "Nabi ﷺ bersabda: “Surga memiliki delapan pintu. Di antaranya ada pintu yang bernama ar-Rayyan, tidak ada yang memasukinya kecuali orang-orang yang berpuasa.”",
+            ar: "",
+          },
+          ref: { en: "Sahih al-Bukhari 3257", bn: "সহিহ বুখারি ৩২৫৭", ja: "サヒーフ・ブハーリー 3257", id: "Shahih al-Bukhari 3257", ar: "صحيح البخاري ٣٢٥٧" },
+          link: "https://sunnah.com/bukhari:3257",
+        },
+      ],
+    },
+    {
+      title: { en: "Its rivers, trees and fruits", bn: "জান্নাতের নহর, বৃক্ষ ও ফলমূল", ja: "天国の川・木々・果物", id: "Sungai, pepohonan, dan buah-buahannya", ar: "أنهار الجنة وأشجارها وثمارها" },
+      points: [
+        {
+          en: "In Paradise flow rivers of water that never goes stale, rivers of milk whose taste never changes, rivers of wine delicious to those who drink, and rivers of pure honey.",
+          bn: "জান্নাতে প্রবাহিত হয় এমন পানির নহর, যা কখনো দূষিত হয় না; দুধের নহর, যার স্বাদ কখনো বদলায় না; পানকারীদের জন্য সুস্বাদু পানীয়ের নহর; এবং বিশুদ্ধ মধুর নহর।",
+          ja: "天国には、決して濁ることのない水の川、味の変わらない乳の川、飲む人にとって美味な酒の川、そして澄んだ蜂蜜の川が流れています。",
+          id: "Di surga mengalir sungai-sungai air yang tidak pernah payau, sungai-sungai susu yang rasanya tidak berubah, sungai-sungai khamar yang lezat bagi peminumnya, dan sungai-sungai madu yang murni.",
+          ar: "في الجنة أنهار من ماء غير آسن، وأنهار من لبن لم يتغيّر طعمه، وأنهار من خمر لذّة للشاربين، وأنهار من عسل مصفّى.",
+        },
+        {
+          en: "The wine of Paradise is not like the wine of this world: it causes no headache and does not take away the mind (Qur'an 56:19). It is pure pleasure.",
+          bn: "জান্নাতের পানীয় দুনিয়ার মদের মতো নয়: তা মাথাব্যথা ঘটায় না এবং বুদ্ধি নষ্ট করে না (কুরআন ৫৬:১৯)। তা কেবলই আনন্দ।",
+          ja: "天国の酒は、この世の酒とは違います。頭痛を起こすことも、理性を失わせることもありません（クルアーン56:19）。それは純粋な喜びです。",
+          id: "Khamar surga tidak seperti khamar dunia: ia tidak menyebabkan pusing dan tidak menghilangkan akal (QS Al-Waqi‘ah 56:19). Ia murni kenikmatan.",
+          ar: "وخمر الجنة ليست كخمر الدنيا، {لَّا يُصَدَّعُونَ عَنْهَا وَلَا يُنزِفُونَ} (الواقعة ١٩)، بل هي لذّة خالصة.",
+        },
+        {
+          en: "Its people will have every kind of fruit there, and also forgiveness from their Lord.",
+          bn: "জান্নাতবাসীরা সেখানে সব ধরনের ফলমূল পাবে, আর পাবে তাদের প্রতিপালকের পক্ষ থেকে ক্ষমা।",
+          ja: "そこに住む人々は、あらゆる果物を得、さらに主からの赦しを得ます。",
+          id: "Penghuninya mendapatkan segala macam buah di sana, dan juga ampunan dari Tuhan mereka.",
+          ar: "ولأهلها فيها من كل الثمرات، ومغفرة من ربهم.",
+        },
+        {
+          en: "There is a tree in Paradise so large that a rider could travel in its shade for a hundred years without crossing it.",
+          bn: "জান্নাতে এমন একটি বৃক্ষ আছে, যার ছায়ায় একজন আরোহী একশ বছর চললেও তা অতিক্রম করতে পারবে না।",
+          ja: "天国には、乗り手がその木陰を百年進んでも通り抜けられないほど大きな木があります。",
+          id: "Di surga ada sebatang pohon yang begitu besar, seorang penunggang berjalan di bawah naungannya selama seratus tahun tanpa dapat melewatinya.",
+          ar: "وفي الجنة شجرة يسير الراكب في ظلها مئة عام لا يقطعها.",
+        },
+      ],
+      evidence: [
+        {
+          kind: "quran",
+          ar: "مَّثَلُ ٱلْجَنَّةِ ٱلَّتِى وُعِدَ ٱلْمُتَّقُونَ ۖ فِيهَآ أَنْهَـٰرٌ مِّن مَّآءٍ غَيْرِ ءَاسِنٍ وَأَنْهَـٰرٌ مِّن لَّبَنٍ لَّمْ يَتَغَيَّرْ طَعْمُهُۥ وَأَنْهَـٰرٌ مِّنْ خَمْرٍ لَّذَّةٍ لِّلشَّـٰرِبِينَ وَأَنْهَـٰرٌ مِّنْ عَسَلٍ مُّصَفًّى ۖ وَلَهُمْ فِيهَا مِن كُلِّ ٱلثَّمَرَٰتِ وَمَغْفِرَةٌ مِّن رَّبِّهِمْ",
+          meaning: {
+            en: "Is the description of Paradise, which the righteous are promised, wherein are rivers of water unaltered, rivers of milk the taste of which never changes, rivers of wine delicious to those who drink, and rivers of purified honey, in which they will have from all [kinds of] fruits and forgiveness from their Lord…",
+            bn: "মুত্তাকীদেরকে যে জান্নাতের প্রতিশ্রুতি দেওয়া হইয়াছে তাহার দৃষ্টান্ত : উহাতে আছে নির্মল পানির নহর, আছে দুধের নহর যাহার স্বাদ অপরিবর্তনীয়, আছে পানকারীদের জন্য সুস্বাদু সুরার নহর, আছে পরিশোধিত মধুর নহর এবং সেখানে উহাদের জন্য থাকিবে বিবিধ ফলমূল আর তাহাদের প্রতিপালকের পক্ষ হইতে ক্ষমা।…",
+            ja: "（意味）（アッラーを）畏れる人々に約束された楽園のたとえ。そこには、濁ることのない水の川、味の変わらない乳の川、飲む人に美味な酒の川、そして澄んだ蜂蜜の川がある。そこで彼らは、あらゆる果物と、主からの赦しを得る……",
+            id: "Perumpamaan surga yang dijanjikan kepada orang-orang yang bertakwa (adalah bahwa) di dalamnya ada sungai-sungai yang airnya tidak payau, sungai-sungai air susu yang rasanya tidak berubah, sungai-sungai khamar yang lezat bagi peminumnya, dan sungai-sungai madu yang murni. Di dalamnya mereka memperoleh segala macam buah dan ampunan dari Tuhan mereka. …",
+            ar: "",
+          },
+          ref: { en: "Qur'an, Muhammad 47:15 (part)", bn: "কুরআন, সূরা মুহাম্মদ ৪৭:১৫ (অংশ)", ja: "クルアーン ムハンマド章 47:15（一部）", id: "QS Muhammad 47:15 (sebagian)", ar: "سورة محمد ١٥ (جزء)" },
+          link: "https://quran.com/47/15",
+        },
+        {
+          kind: "hadith",
+          ar: "إِنَّ فِي الْجَنَّةِ لَشَجَرَةً يَسِيرُ الرَّاكِبُ فِي ظِلِّهَا مِائَةَ عَامٍ لاَ يَقْطَعُهَا",
+          meaning: {
+            en: "The Prophet ﷺ said: “In Paradise there is a tree in whose shade a rider could travel for a hundred years without crossing it.”",
+            bn: "নবী ﷺ বলেছেন: “জান্নাতে এমন একটি বৃক্ষ আছে, যার ছায়ায় একজন আরোহী একশ বছর চলবে, তবুও তা অতিক্রম করতে পারবে না।”",
+            ja: "預言者ﷺは言われました。「天国には一本の木があり、乗り手がその木陰を百年進んでも、通り抜けることはできない。」",
+            id: "Nabi ﷺ bersabda: “Sesungguhnya di surga ada sebatang pohon, seorang penunggang berjalan di bawah naungannya selama seratus tahun tanpa dapat melewatinya.”",
+            ar: "",
+          },
+          ref: { en: "Sahih al-Bukhari 3251", bn: "সহিহ বুখারি ৩২৫১", ja: "サヒーフ・ブハーリー 3251", id: "Shahih al-Bukhari 3251", ar: "صحيح البخاري ٣٢٥١" },
+          link: "https://sunnah.com/bukhari:3251",
+        },
+      ],
+    },
+    {
+      title: { en: "The life of its people", bn: "জান্নাতবাসীদের জীবন", ja: "天国に住む人々の暮らし", id: "Kehidupan para penghuninya", ar: "حياة أهل الجنة" },
+      points: [
+        {
+          en: "In Paradise there is no illness, no death, no old age and no sadness. A caller will announce: you will be healthy and never fall ill, live and never die, stay young and never grow old, and enjoy blessings and never suffer.",
+          bn: "জান্নাতে কোনো অসুখ নেই, মৃত্যু নেই, বার্ধক্য নেই এবং কোনো দুঃখ নেই। একজন ঘোষক ঘোষণা করবে: তোমরা সুস্থ থাকবে, কখনো অসুস্থ হবে না; জীবিত থাকবে, কখনো মরবে না; যুবক থাকবে, কখনো বৃদ্ধ হবে না; নিয়ামত ভোগ করবে, কখনো কষ্টে পড়বে না।",
+          ja: "天国には、病気も死も老いも悲しみもありません。呼びかける者がこう告げます。「あなたがたは健康で、決して病まない。生きて、決して死なない。若いままで、決して老いない。恵みを楽しみ、決して苦しまない。」",
+          id: "Di surga tidak ada penyakit, kematian, usia tua, maupun kesedihan. Seorang penyeru akan mengumumkan: kalian akan sehat dan tidak pernah sakit, hidup dan tidak pernah mati, muda dan tidak pernah tua, menikmati nikmat dan tidak pernah sengsara.",
+          ar: "لا مرض في الجنة ولا موت ولا هرم ولا حزن، وينادي منادٍ: إن لكم أن تصحّوا فلا تسقموا أبدًا، وأن تحيوا فلا تموتوا أبدًا، وأن تشبّوا فلا تهرموا أبدًا، وأن تنعموا فلا تبتئسوا أبدًا.",
+        },
+        {
+          en: "Allah removes every trace of resentment from their hearts. They live as brothers, sitting on thrones facing one another. There are no arguments and no hatred among them: their hearts are like one heart, and they glorify Allah morning and evening.",
+          bn: "আল্লাহ তাদের অন্তর থেকে সব বিদ্বেষ দূর করে দেবেন। তারা ভাই ভাই হয়ে মুখোমুখি আসনে বসবে। তাদের মধ্যে কোনো মতবিরোধ বা ঘৃণা থাকবে না: তাদের হৃদয় যেন একটি হৃদয়, আর তারা সকাল-সন্ধ্যা আল্লাহর তাসবিহ পাঠ করবে।",
+          ja: "アッラーは、彼らの心から恨みをすべて取り除かれます。彼らは兄弟として、向かい合って寝台に座ります。彼らの間に争いも憎しみもなく、その心は一つの心のようで、朝に夕にアッラーを讃えます。",
+          id: "Allah mencabut segala rasa dendam dari hati mereka. Mereka hidup bersaudara, duduk berhadap-hadapan di atas dipan. Tidak ada perselisihan dan kebencian di antara mereka: hati mereka seperti satu hati, dan mereka bertasbih kepada Allah pagi dan petang.",
+          ar: "ينزع الله ما في صدورهم من غلّ، فهم إخوان على سرر متقابلين، لا اختلاف بينهم ولا تباغض، قلوبهم قلب واحد، يسبّحون الله بكرة وعشيًّا.",
+        },
+        {
+          en: "They will hear no useless or sinful talk there, only words of peace: “Salam, salam.”",
+          bn: "সেখানে তারা কোনো অসার বা পাপের কথা শুনবে না, শুধু শান্তির বাণী শুনবে: “সালাম, সালাম।”",
+          ja: "そこでは、無益な話も罪深い話も聞くことはなく、聞こえるのは平安の言葉「サラーム、サラーム」だけです。",
+          id: "Di sana mereka tidak mendengar percakapan yang sia-sia atau yang menimbulkan dosa, hanya ucapan damai: “Salam, salam.”",
+          ar: "لا يسمعون فيها لغوًا ولا تأثيمًا، إلا قيلًا سلامًا سلامًا.",
+        },
+        {
+          en: "The first group to enter Paradise will shine like the full moon. There is no dirt or impurity in Paradise: they will not spit, blow their noses or relieve themselves, and their sweat will smell of musk.",
+          bn: "জান্নাতে প্রথম প্রবেশকারী দলের চেহারা পূর্ণিমার চাঁদের মতো উজ্জ্বল হবে। জান্নাতে কোনো ময়লা বা অপবিত্রতা নেই: তারা থুথু ফেলবে না, নাক ঝাড়বে না, মলত্যাগ করবে না, আর তাদের ঘাম হবে মিশকের সুগন্ধযুক্ত।",
+          ja: "最初に天国に入る一団は、満月のように輝きます。天国には汚れも不浄もありません。唾を吐くことも、鼻をかむことも、用を足すこともなく、その汗はじゃこう（ムスク）の香りがします。",
+          id: "Rombongan pertama yang masuk surga wajahnya bercahaya seperti bulan purnama. Tidak ada kotoran di surga: mereka tidak meludah, tidak membuang ingus, dan tidak buang air besar, dan keringat mereka harum seperti kesturi.",
+          ar: "أول زمرة تدخل الجنة على صورة القمر ليلة البدر، ولا أذى في الجنة: لا يبصقون ولا يمتخطون ولا يتغوّطون، ورشحهم المسك.",
+        },
+        {
+          en: "In Paradise there is a market that its people visit every Friday. A wind blows on their faces and clothes, and they return to their families more beautiful than before — and their families have also become more beautiful (Sahih Muslim 2833).",
+          bn: "জান্নাতে একটি বাজার আছে, যেখানে জান্নাতবাসীরা প্রতি জুমাবারে যাবে। একটি বাতাস তাদের চেহারা ও পোশাকে বইবে, আর তারা আগের চেয়ে বেশি সুন্দর হয়ে পরিবারের কাছে ফিরবে — আর তাদের পরিবারও তাদের অনুপস্থিতিতে আরও সুন্দর হয়ে উঠবে (সহিহ মুসলিম ২৮৩৩)।",
+          ja: "天国には、人々が毎週金曜日に訪れる市場があります。風が彼らの顔と衣に吹き、彼らは以前より美しくなって家族のもとに帰ります。そして家族もまた、より美しくなっています（サヒーフ・ムスリム2833）。",
+          id: "Di surga ada pasar yang didatangi penghuninya setiap hari Jumat. Angin bertiup ke wajah dan pakaian mereka, lalu mereka kembali kepada keluarga mereka dalam keadaan lebih indah dari sebelumnya — dan keluarga mereka pun bertambah indah (Shahih Muslim 2833).",
+          ar: "وفي الجنة سوق يأتونها كل جمعة، فتهبّ ريح الشمال فتحثو في وجوههم وثيابهم، فيرجعون إلى أهليهم وقد ازدادوا حسنًا وجمالًا، وقد ازداد أهلوهم كذلك (صحيح مسلم ٢٨٣٣).",
+        },
+      ],
+      evidence: [
+        {
+          kind: "hadith",
+          ar: "يُنَادِي مُنَادٍ: إِنَّ لَكُمْ أَنْ تَصِحُّوا فَلاَ تَسْقَمُوا أَبَدًا، وَإِنَّ لَكُمْ أَنْ تَحْيَوْا فَلاَ تَمُوتُوا أَبَدًا، وَإِنَّ لَكُمْ أَنْ تَشِبُّوا فَلاَ تَهْرَمُوا أَبَدًا، وَإِنَّ لَكُمْ أَنْ تَنْعَمُوا فَلاَ تَبْتَئِسُوا أَبَدًا",
+          meaning: {
+            en: "The Prophet ﷺ said: “A caller will announce: ‘You shall be healthy and never fall ill. You shall live and never die. You shall be young and never grow old. You shall enjoy blessings and never be in misery.’”",
+            bn: "নবী ﷺ বলেছেন: “একজন ঘোষক ঘোষণা করবে: ‘তোমরা সুস্থ থাকবে, কখনো অসুস্থ হবে না; তোমরা জীবিত থাকবে, কখনো মরবে না; তোমরা যুবক থাকবে, কখনো বৃদ্ধ হবে না; তোমরা নিয়ামতে থাকবে, কখনো দুর্দশায় পড়বে না।’”",
+            ja: "預言者ﷺは言われました。「呼びかける者が告げる。『あなたがたは健康で、決して病まない。あなたがたは生きて、決して死なない。あなたがたは若く、決して老いない。あなたがたは恵みを楽しみ、決して不幸にならない。』」",
+            id: "Nabi ﷺ bersabda: “Seorang penyeru akan menyeru: ‘Kalian akan sehat dan tidak akan sakit selamanya. Kalian akan hidup dan tidak akan mati selamanya. Kalian akan muda dan tidak akan tua selamanya. Kalian akan merasakan nikmat dan tidak akan sengsara selamanya.’”",
+            ar: "",
+          },
+          ref: { en: "Sahih Muslim 2837", bn: "সহিহ মুসলিম ২৮৩৭", ja: "サヒーフ・ムスリム 2837", id: "Shahih Muslim 2837", ar: "صحيح مسلم ٢٨٣٧" },
+          link: "https://sunnah.com/muslim:2837",
+        },
+        {
+          kind: "quran",
+          ar: "وَنَزَعْنَا مَا فِى صُدُورِهِم مِّنْ غِلٍّ إِخْوَٰنًا عَلَىٰ سُرُرٍ مُّتَقَـٰبِلِينَ",
+          meaning: {
+            en: "And We will remove whatever is in their breasts of resentment, [so they will be] brothers, on thrones facing each other.",
+            bn: "আমি তাহাদের অন্তর হইতে বিদ্বেষ দূর করিব; তাহারা ভ্রাতৃভাবে পরস্পর মুখোমুখি হইয়া আসনে অবস্থান করিবে,",
+            ja: "（意味）われは、彼らの胸にある恨みを取り除く。彼らは兄弟として、向かい合って寝台に座る。",
+            id: "Kami mencabut segala rasa dendam yang ada dalam hati mereka. Mereka bersaudara (dan) duduk berhadap-hadapan di atas dipan.",
+            ar: "",
+          },
+          ref: { en: "Qur'an, Al-Hijr 15:47", bn: "কুরআন, সূরা আল-হিজর ১৫:৪৭", ja: "クルアーン アル・ヒジュル章 15:47", id: "QS Al-Hijr 15:47", ar: "سورة الحجر ٤٧" },
+          link: "https://quran.com/15/47",
+        },
+        {
+          kind: "quran",
+          ar: "لَا يَسْمَعُونَ فِيهَا لَغْوًا وَلَا تَأْثِيمًا ۝ إِلَّا قِيلًا سَلَـٰمًا سَلَـٰمًا",
+          meaning: {
+            en: "They will not hear therein ill speech or commission of sin - only a saying [of] peace, peace.",
+            bn: "সেখানে তাহারা শুনিবে না কোন অসার অথবা পাপবাক্য, ‘সালাম’ আর ‘সালাম’ বাণী ব্যতীত।",
+            ja: "（意味）彼らはそこで、無益な話も罪深い話も聞かない。ただ「平安あれ、平安あれ」という言葉だけを聞く。",
+            id: "Di sana mereka tidak mendengar percakapan yang sia-sia dan tidak (pula) percakapan yang menimbulkan dosa, kecuali (yang mereka dengar hanyalah) ucapan, “Salam… salam.”",
+            ar: "",
+          },
+          ref: { en: "Qur'an, Al-Waqi'ah 56:25–26", bn: "কুরআন, সূরা আল-ওয়াকিয়াহ ৫৬:২৫–২৬", ja: "クルアーン 出来事章 56:25〜26", id: "QS Al-Waqi‘ah 56:25–26", ar: "سورة الواقعة ٢٥–٢٦" },
+          link: "https://quran.com/56/25-26",
+        },
+        {
+          kind: "hadith",
+          ar: "أَوَّلُ زُمْرَةٍ تَلِجُ الْجَنَّةَ صُورَتُهُمْ عَلَى صُورَةِ الْقَمَرِ لَيْلَةَ الْبَدْرِ، لاَ يَبْصُقُونَ فِيهَا وَلاَ يَمْتَخِطُونَ وَلاَ يَتَغَوَّطُونَ … وَرَشْحُهُمُ الْمِسْكُ … لاَ اخْتِلاَفَ بَيْنَهُمْ وَلاَ تَبَاغُضَ، قُلُوبُهُمْ قَلْبٌ وَاحِدٌ، يُسَبِّحُونَ اللَّهَ بُكْرَةً وَعَشِيًّا",
+          meaning: {
+            en: "The Prophet ﷺ said: “The first group to enter Paradise will look like the moon on the night it is full. They will not spit there, nor blow their noses, nor relieve themselves … and their sweat will be musk … There will be no disagreement or hatred among them; their hearts will be as one heart, and they will glorify Allah morning and evening.”",
+            bn: "নবী ﷺ বলেছেন: “জান্নাতে প্রথম প্রবেশকারী দলের চেহারা হবে পূর্ণিমার রাতের চাঁদের মতো। সেখানে তারা থুথু ফেলবে না, নাক ঝাড়বে না, মলত্যাগ করবে না … তাদের ঘাম হবে মিশক … তাদের মধ্যে কোনো মতবিরোধ বা পারস্পরিক ঘৃণা থাকবে না; তাদের হৃদয় হবে একটি হৃদয়ের মতো, আর তারা সকাল-সন্ধ্যা আল্লাহর তাসবিহ পাঠ করবে।”",
+            ja: "預言者ﷺは言われました。「最初に天国に入る一団の姿は、満月の夜の月のようである。彼らはそこで唾を吐かず、鼻をかまず、用を足さない……彼らの汗はじゃこうである……彼らの間に争いも憎しみもなく、その心は一つの心のようで、朝に夕にアッラーを讃える。」",
+            id: "Nabi ﷺ bersabda: “Rombongan pertama yang masuk surga rupa mereka seperti bulan pada malam purnama. Di sana mereka tidak meludah, tidak membuang ingus, dan tidak buang air besar … keringat mereka adalah kesturi … Tidak ada perselisihan dan saling benci di antara mereka; hati mereka seperti satu hati, dan mereka bertasbih kepada Allah pagi dan petang.”",
+            ar: "",
+          },
+          ref: { en: "Sahih al-Bukhari 3245 (part)", bn: "সহিহ বুখারি ৩২৪৫ (অংশ)", ja: "サヒーフ・ブハーリー 3245（一部）", id: "Shahih al-Bukhari 3245 (sebagian)", ar: "صحيح البخاري ٣٢٤٥ (جزء)" },
+          link: "https://sunnah.com/bukhari:3245",
+        },
+      ],
+    },
+    {
+      title: { en: "Even the smallest share is enormous", bn: "সবচেয়ে ছোট অংশও বিশাল", ja: "最も小さな分け前でさえ計り知れない", id: "Bagian terkecil pun sangat besar", ar: "أدنى أهل الجنة منزلة" },
+      points: [
+        {
+          en: "The Prophet ﷺ told us about the last person to come out of the Fire and enter Paradise. Allah will give him the like of this whole world and ten times as much. The man will be amazed and say: “Are You mocking me, while You are the King?” — and the Prophet ﷺ laughed when he told this.",
+          bn: "নবী ﷺ আমাদের সেই ব্যক্তির কথা বলেছেন, যে সবার শেষে জাহান্নাম থেকে বের হয়ে জান্নাতে প্রবেশ করবে। আল্লাহ তাকে পুরো দুনিয়ার সমান এবং তার দশ গুণ দান করবেন। লোকটি বিস্মিত হয়ে বলবে: “আপনি কি আমার সাথে উপহাস করছেন, অথচ আপনি বাদশাহ?” — আর নবী ﷺ এ কথা বলার সময় হেসেছিলেন।",
+          ja: "預言者ﷺは、最後に地獄の火から出て天国に入る人について語られました。アッラーは彼に、この世全体と同じものと、さらにその十倍を与えられます。その人は驚いて「あなたは王であられるのに、私をからかっておられるのですか」と言います。預言者ﷺはこれを語りながら笑われました。",
+          id: "Nabi ﷺ menceritakan tentang orang terakhir yang keluar dari neraka dan masuk surga. Allah memberinya seperti seluruh dunia ini dan sepuluh kali lipatnya. Orang itu takjub dan berkata: “Apakah Engkau mengejekku, padahal Engkau adalah Raja?” — dan Nabi ﷺ tertawa ketika menceritakannya.",
+          ar: "أخبرنا النبي ﷺ عن آخر أهل النار خروجًا منها وآخر أهل الجنة دخولًا، يعطيه الله مثل الدنيا وعشرة أمثالها، فيقول متعجّبًا: أتسخر مني وأنت الملك؟ فضحك رسول الله ﷺ حتى بدت نواجذه.",
+        },
+        {
+          en: "If this is the lowest place in Paradise, think of what Allah has prepared for those in its higher levels.",
+          bn: "এটি যদি জান্নাতের সবচেয়ে নিচের স্থান হয়, তবে ভেবে দেখুন উচ্চ স্তরের লোকদের জন্য আল্লাহ কী প্রস্তুত রেখেছেন।",
+          ja: "これが天国で最も低い位だとすれば、より高い階層の人々のためにアッラーが何を用意されているか、考えてみてください。",
+          id: "Jika ini adalah tempat terendah di surga, bayangkanlah apa yang Allah siapkan bagi penghuni tingkatan-tingkatan yang lebih tinggi.",
+          ar: "فإذا كان هذا أدنى أهل الجنة منزلة، فكيف بما أعدّه الله لأهل الدرجات العلى؟",
+        },
+      ],
+      evidence: [
+        {
+          kind: "hadith",
+          ar: "إِنِّي لأَعْلَمُ آخِرَ أَهْلِ النَّارِ خُرُوجًا مِنْهَا، وَآخِرَ أَهْلِ الْجَنَّةِ دُخُولاً … فَيَقُولُ اللَّهُ: اذْهَبْ فَادْخُلِ الْجَنَّةَ، فَإِنَّ لَكَ مِثْلَ الدُّنْيَا وَعَشَرَةَ أَمْثَالِهَا … فَيَقُولُ: تَسْخَرُ مِنِّي، أَوْ تَضْحَكُ مِنِّي، وَأَنْتَ الْمَلِكُ. فَلَقَدْ رَأَيْتُ رَسُولَ اللَّهِ ﷺ ضَحِكَ حَتَّى بَدَتْ نَوَاجِذُهُ، وَكَانَ يُقَالُ: ذَلِكَ أَدْنَى أَهْلِ الْجَنَّةِ مَنْزِلَةً",
+          meaning: {
+            en: "The Prophet ﷺ said: “I know the last of the people of the Fire to come out of it, and the last of the people of Paradise to enter it … Allah will say: ‘Go and enter Paradise, for you will have the like of the world and ten times as much.’ … He will say: ‘Are You mocking me (or laughing at me), while You are the King?’” The narrator said: I saw the Messenger of Allah ﷺ laugh until his back teeth showed. It used to be said that this is the lowest in rank of the people of Paradise.",
+            bn: "নবী ﷺ বলেছেন: “আমি জানি, জাহান্নামবাসীদের মধ্যে কে সবার শেষে সেখান থেকে বের হবে এবং জান্নাতবাসীদের মধ্যে কে সবার শেষে প্রবেশ করবে … আল্লাহ বলবেন: ‘যাও, জান্নাতে প্রবেশ করো, তোমার জন্য রয়েছে দুনিয়ার সমান এবং তার দশ গুণ।’ … সে বলবে: ‘আপনি কি আমার সাথে উপহাস করছেন (বা হাসছেন), অথচ আপনি বাদশাহ?’” বর্ণনাকারী বলেন: আমি রাসূলুল্লাহ ﷺ-কে এমনভাবে হাসতে দেখলাম যে তাঁর মাড়ির দাঁত দেখা গেল। বলা হতো, এটিই জান্নাতবাসীদের মধ্যে সর্বনিম্ন মর্যাদা।",
+            ja: "預言者ﷺは言われました。「私は、地獄の火から最後に出る者、天国に最後に入る者を知っている……アッラーは言われる。『行って天国に入りなさい。あなたには、この世と同じものと、その十倍がある。』……彼は言う。『あなたは王であられるのに、私をからかって（笑って）おられるのですか。』」伝えた者は言いました。「私は、アッラーの使徒ﷺが奥歯が見えるほど笑われるのを見た。」これが天国の人々の中で最も低い位だと言われていました。",
+            id: "Nabi ﷺ bersabda: “Sungguh aku mengetahui penghuni neraka yang paling akhir keluar darinya dan penghuni surga yang paling akhir masuk ke dalamnya … Allah berfirman: ‘Pergilah dan masuklah ke surga, sesungguhnya bagimu seperti dunia dan sepuluh kali lipatnya.’ … Ia berkata: ‘Apakah Engkau mengejekku (atau menertawakanku), padahal Engkau adalah Raja?’” Perawi berkata: Aku melihat Rasulullah ﷺ tertawa hingga tampak gigi gerahamnya. Dikatakan bahwa itulah penghuni surga yang paling rendah kedudukannya.",
+            ar: "",
+          },
+          ref: { en: "Sahih al-Bukhari 6571 (part)", bn: "সহিহ বুখারি ৬৫৭১ (অংশ)", ja: "サヒーフ・ブハーリー 6571（一部）", id: "Shahih al-Bukhari 6571 (sebagian)", ar: "صحيح البخاري ٦٥٧١ (جزء)" },
+          link: "https://sunnah.com/bukhari:6571",
+        },
+      ],
+    },
+    {
+      title: { en: "The greatest blessing: seeing Allah and His pleasure", bn: "সবচেয়ে বড় নিয়ামত: আল্লাহর দর্শন ও তাঁর সন্তুষ্টি", ja: "最大の恵み：アッラーを拝見し、かれのご満悦を得ること", id: "Nikmat terbesar: melihat Allah dan keridaan-Nya", ar: "أعظم النعيم: النظر إلى وجه الله ورضوانه" },
+      points: [
+        {
+          en: "The greatest joy of Paradise is not its gardens or palaces. It is that the believers will see their Lord. When the veil is lifted, nothing they were given will be dearer to them than looking at Him.",
+          bn: "জান্নাতের সবচেয়ে বড় আনন্দ তার বাগান বা প্রাসাদ নয়। তা হলো, মুমিনরা তাদের প্রতিপালককে দেখবে। যখন পর্দা সরিয়ে দেওয়া হবে, তখন তাদের দেওয়া কোনো কিছুই তাঁর দিকে তাকানোর চেয়ে তাদের কাছে বেশি প্রিয় হবে না।",
+          ja: "天国の最大の喜びは、その庭園や宮殿ではありません。信仰者が自分たちの主を拝見することです。覆いが取り除かれるとき、与えられたどんなものも、かれを仰ぎ見ることほど彼らにとって愛しいものはありません。",
+          id: "Kebahagiaan terbesar di surga bukanlah taman atau istananya, melainkan orang-orang beriman akan melihat Tuhan mereka. Ketika hijab disingkap, tidak ada sesuatu pun yang diberikan kepada mereka yang lebih mereka cintai daripada memandang-Nya.",
+          ar: "أعظم نعيم الجنة ليس بساتينها ولا قصورها، بل أن يرى المؤمنون ربهم، فإذا كُشف الحجاب فما أُعطوا شيئًا أحبّ إليهم من النظر إلى ربهم عز وجل.",
+        },
+        {
+          en: "Muslims believe this as Allah and His Messenger ﷺ told us, without likening Allah to His creation and without asking “how”: “There is nothing like Him” (Qur'an 42:11).",
+          bn: "মুসলিমরা এটি সেভাবেই বিশ্বাস করে, যেভাবে আল্লাহ ও তাঁর রাসূল ﷺ আমাদের জানিয়েছেন — আল্লাহকে তাঁর সৃষ্টির সাথে তুলনা না করে এবং “কীভাবে” প্রশ্ন না করে: “তাঁর মতো কিছুই নেই” (কুরআন ৪২:১১)।",
+          ja: "ムスリムはこのことを、アッラーとその使徒ﷺが伝えられた通りに信じます。アッラーを被造物にたとえることも、「どのように」と問うこともしません。「かれに似たものは何もない」（クルアーン42:11）からです。",
+          id: "Umat Islam mengimani hal ini sebagaimana yang dikabarkan Allah dan Rasul-Nya ﷺ, tanpa menyerupakan Allah dengan makhluk-Nya dan tanpa menanyakan “bagaimana”: “Tidak ada sesuatu pun yang serupa dengan-Nya” (QS Asy-Syura 42:11).",
+          ar: "ويؤمن المسلمون بذلك كما أخبر الله ورسوله ﷺ، من غير تشبيه ولا تكييف، {لَيْسَ كَمِثْلِهِۦ شَىْءٌ} (الشورى ١١).",
+        },
+        {
+          en: "Allah will also give the people of Paradise His pleasure, and He will never be angry with them after that.",
+          bn: "আল্লাহ জান্নাতবাসীদের তাঁর সন্তুষ্টিও দান করবেন, এবং এরপর আর কখনো তাদের প্রতি অসন্তুষ্ট হবেন না।",
+          ja: "アッラーはまた、天国の人々にご満悦を与えられ、その後決して彼らにお怒りになることはありません。",
+          id: "Allah juga akan menganugerahkan keridaan-Nya kepada penghuni surga, dan Dia tidak akan murka kepada mereka setelah itu selamanya.",
+          ar: "ويُحلّ الله على أهل الجنة رضوانه فلا يسخط عليهم بعده أبدًا.",
+        },
+      ],
+      evidence: [
+        {
+          kind: "quran",
+          ar: "وُجُوهٌ يَوْمَئِذٍ نَّاضِرَةٌ ۝ إِلَىٰ رَبِّهَا نَاظِرَةٌ",
+          meaning: {
+            en: "[Some] faces, that Day, will be radiant, looking at their Lord.",
+            bn: "সেদিন কোন কোন মুখমণ্ডল উজ্জ্বল হইবে, তাহারা তাহাদের প্রতিপালকের দিকে তাকাইয়া থাকিবে।",
+            ja: "（意味）その日、ある顔は輝き、その主を仰ぎ見ている。",
+            id: "Wajah-wajah (orang mukmin) pada hari itu berseri-seri (karena) memandang Tuhannya.",
+            ar: "",
+          },
+          ref: { en: "Qur'an, Al-Qiyamah 75:22–23", bn: "কুরআন, সূরা আল-কিয়ামাহ ৭৫:২২–২৩", ja: "クルアーン 復活章 75:22〜23", id: "QS Al-Qiyamah 75:22–23", ar: "سورة القيامة ٢٢–٢٣" },
+          link: "https://quran.com/75/22-23",
+        },
+        {
+          kind: "hadith",
+          ar: "إِذَا دَخَلَ أَهْلُ الْجَنَّةِ الْجَنَّةَ يَقُولُ اللَّهُ تَبَارَكَ وَتَعَالَى: تُرِيدُونَ شَيْئًا أَزِيدُكُمْ؟ فَيَقُولُونَ: أَلَمْ تُبَيِّضْ وُجُوهَنَا؟ أَلَمْ تُدْخِلْنَا الْجَنَّةَ وَتُنَجِّنَا مِنَ النَّارِ؟ فَيَكْشِفُ الْحِجَابَ، فَمَا أُعْطُوا شَيْئًا أَحَبَّ إِلَيْهِمْ مِنَ النَّظَرِ إِلَى رَبِّهِمْ عَزَّ وَجَلَّ",
+          meaning: {
+            en: "The Prophet ﷺ said: “When the people of Paradise enter Paradise, Allah, Blessed and Exalted, will say: ‘Do you want anything more, that I may give you?’ They will say: ‘Have You not brightened our faces? Have You not brought us into Paradise and saved us from the Fire?’ Then He will remove the veil, and they will not have been given anything dearer to them than looking at their Lord, the Mighty and Majestic.”",
+            bn: "নবী ﷺ বলেছেন: “জান্নাতবাসীরা যখন জান্নাতে প্রবেশ করবে, তখন বরকতময় ও মহান আল্লাহ বলবেন: ‘তোমরা কি আরও কিছু চাও, যা আমি তোমাদের বাড়িয়ে দেব?’ তারা বলবে: ‘আপনি কি আমাদের চেহারা উজ্জ্বল করেননি? আপনি কি আমাদের জান্নাতে প্রবেশ করাননি এবং জাহান্নাম থেকে রক্ষা করেননি?’ তখন তিনি পর্দা সরিয়ে দেবেন, আর তাদের দেওয়া কোনো কিছুই তাদের প্রতিপালক, মহিমান্বিত আল্লাহর দিকে তাকানোর চেয়ে তাদের কাছে বেশি প্রিয় হবে না।”",
+            ja: "預言者ﷺは言われました。「天国の人々が天国に入ると、祝福され至高なるアッラーは言われる。『もっと何か欲しいものはあるか。われが増し与えよう。』彼らは言う。『あなたは私たちの顔を輝かせてくださったではありませんか。私たちを天国に入れ、火から救ってくださったではありませんか。』すると、かれは覆いを取り除かれる。彼らにとって、与えられたどんなものも、偉大で威厳ある主を仰ぎ見ることより愛しいものはない。」",
+            id: "Nabi ﷺ bersabda: “Apabila penghuni surga telah masuk surga, Allah Tabaraka wa Ta‘ala berfirman: ‘Apakah kalian menginginkan sesuatu yang dapat Aku tambahkan untuk kalian?’ Mereka menjawab: ‘Bukankah Engkau telah memutihkan wajah kami? Bukankah Engkau telah memasukkan kami ke surga dan menyelamatkan kami dari neraka?’ Lalu Allah menyingkap hijab, maka tidak ada sesuatu pun yang diberikan kepada mereka yang lebih mereka cintai daripada memandang Tuhan mereka ‘Azza wa Jalla.”",
+            ar: "",
+          },
+          ref: { en: "Sahih Muslim 181", bn: "সহিহ মুসলিম ১৮১", ja: "サヒーフ・ムスリム 181", id: "Shahih Muslim 181", ar: "صحيح مسلم ١٨١" },
+          link: "https://sunnah.com/muslim:181a",
+        },
+        {
+          kind: "hadith",
+          ar: "إِنَّ اللَّهَ يَقُولُ لأَهْلِ الْجَنَّةِ: يَا أَهْلَ الْجَنَّةِ، يَقُولُونَ: لَبَّيْكَ رَبَّنَا وَسَعْدَيْكَ، فَيَقُولُ: هَلْ رَضِيتُمْ؟ فَيَقُولُونَ: وَمَا لَنَا لاَ نَرْضَى وَقَدْ أَعْطَيْتَنَا مَا لَمْ تُعْطِ أَحَدًا مِنْ خَلْقِكَ، فَيَقُولُ: أَنَا أُعْطِيكُمْ أَفْضَلَ مِنْ ذَلِكَ، قَالُوا: يَا رَبِّ وَأَىُّ شَىْءٍ أَفْضَلُ مِنْ ذَلِكَ؟ فَيَقُولُ: أُحِلُّ عَلَيْكُمْ رِضْوَانِي فَلاَ أَسْخَطُ عَلَيْكُمْ بَعْدَهُ أَبَدًا",
+          meaning: {
+            en: "The Prophet ﷺ said: “Allah will say to the people of Paradise: ‘O people of Paradise!’ They will say: ‘Here we are, our Lord, at Your service.’ He will say: ‘Are you pleased?’ They will say: ‘How could we not be pleased, when You have given us what You have not given to anyone of Your creation?’ He will say: ‘I will give you something better than that.’ They will say: ‘O Lord, what could be better than that?’ He will say: ‘I grant you My pleasure, and I will never be angry with you after it.’”",
+            bn: "নবী ﷺ বলেছেন: “আল্লাহ জান্নাতবাসীদের বলবেন: ‘হে জান্নাতবাসীরা!’ তারা বলবে: ‘হে আমাদের প্রতিপালক, আমরা উপস্থিত, আপনার খেদমতে হাজির।’ তিনি বলবেন: ‘তোমরা কি সন্তুষ্ট?’ তারা বলবে: ‘আমরা কেন সন্তুষ্ট হব না, অথচ আপনি আমাদের এমন কিছু দিয়েছেন যা আপনার সৃষ্টির কাউকে দেননি?’ তিনি বলবেন: ‘আমি তোমাদের এর চেয়েও উত্তম কিছু দেব।’ তারা বলবে: ‘হে প্রতিপালক, এর চেয়ে উত্তম আর কী হতে পারে?’ তিনি বলবেন: ‘আমি তোমাদের ওপর আমার সন্তুষ্টি অবধারিত করলাম, এরপর আর কখনো তোমাদের প্রতি অসন্তুষ্ট হব না।’”",
+            ja: "預言者ﷺは言われました。「アッラーは天国の人々に言われる。『天国の人々よ。』彼らは言う。『主よ、ここにおります。あなたに仕えます。』かれは言われる。『満足したか。』彼らは言う。『どうして満足しないことがありましょう。あなたは、被造物の誰にも与えられなかったものを私たちに与えてくださいました。』かれは言われる。『それよりも優れたものを与えよう。』彼らは言う。『主よ、それより優れたものとは何でしょうか。』かれは言われる。『われの満悦をあなたがたに下す。この後、決してあなたがたに怒ることはない。』」",
+            id: "Nabi ﷺ bersabda: “Allah berfirman kepada penghuni surga: ‘Wahai penghuni surga!’ Mereka menjawab: ‘Kami penuhi panggilan-Mu, wahai Tuhan kami, dan kami siap melayani-Mu.’ Allah berfirman: ‘Apakah kalian telah rida?’ Mereka menjawab: ‘Bagaimana kami tidak rida, padahal Engkau telah memberi kami apa yang tidak Engkau berikan kepada seorang pun dari makhluk-Mu?’ Allah berfirman: ‘Aku akan memberi kalian yang lebih baik dari itu.’ Mereka bertanya: ‘Wahai Tuhan, apa yang lebih baik dari itu?’ Allah berfirman: ‘Aku limpahkan keridaan-Ku kepada kalian, maka Aku tidak akan murka kepada kalian sesudahnya selamanya.’”",
+            ar: "",
+          },
+          ref: { en: "Sahih al-Bukhari 6549", bn: "সহিহ বুখারি ৬৫৪৯", ja: "サヒーフ・ブハーリー 6549", id: "Shahih al-Bukhari 6549", ar: "صحيح البخاري ٦٥٤٩" },
+          link: "https://sunnah.com/bukhari:6549",
+        },
+      ],
+    },
+    {
+      title: { en: "The way to Paradise", bn: "জান্নাতের পথ", ja: "天国への道", id: "Jalan menuju surga", ar: "الطريق إلى الجنة" },
+      points: [
+        {
+          en: "The way to Paradise is faith in Allah together with good deeds: worshipping Allah alone, praying, fasting, and being good to people.",
+          bn: "জান্নাতের পথ হলো আল্লাহর প্রতি ঈমানের সাথে সৎকর্ম: শুধু আল্লাহর ইবাদত করা, নামাজ পড়া, রোজা রাখা এবং মানুষের সাথে সদাচরণ করা।",
+          ja: "天国への道は、アッラーへの信仰と善い行いです。アッラーだけを崇拝し、礼拝し、断食し、人々に親切にすることです。",
+          id: "Jalan menuju surga adalah iman kepada Allah disertai amal saleh: menyembah Allah semata, salat, puasa, dan berbuat baik kepada sesama.",
+          ar: "طريق الجنة الإيمان بالله مع العمل الصالح: عبادة الله وحده، وإقامة الصلاة، والصيام، والإحسان إلى الناس.",
+        },
+        {
+          en: "No one enters Paradise because of their deeds alone, but through Allah's mercy. So we do good sincerely, steadily and in moderation, and we never despair of His mercy.",
+          bn: "কেউ শুধু নিজের আমলের কারণে জান্নাতে প্রবেশ করবে না, বরং আল্লাহর রহমতে প্রবেশ করবে। তাই আমরা আন্তরিকভাবে, নিয়মিত ও মধ্যপন্থায় সৎকাজ করি, এবং তাঁর রহমত থেকে কখনো নিরাশ হই না।",
+          ja: "誰も自分の行いだけで天国に入るのではなく、アッラーの慈悲によって入ります。ですから私たちは、誠実に、着実に、ほどよく善い行いを続け、決してかれの慈悲に絶望しません。",
+          id: "Tidak ada seorang pun yang masuk surga karena amalnya semata, melainkan karena rahmat Allah. Karena itu kita beramal dengan ikhlas, istikamah, dan tidak berlebihan, serta tidak pernah berputus asa dari rahmat-Nya.",
+          ar: "لا يدخل أحد الجنة بعمله وحده، بل برحمة الله، فنعمل الصالحات بإخلاص ومداومة واعتدال، ولا نيأس من رحمته.",
+        },
+        {
+          en: "The path to Paradise asks for patience: doing what Allah loves even when it is hard, and leaving what He forbids even when we desire it.",
+          bn: "জান্নাতের পথে ধৈর্য প্রয়োজন: কঠিন হলেও আল্লাহ যা ভালোবাসেন তা করা, আর মন চাইলেও তিনি যা নিষেধ করেছেন তা ছেড়ে দেওয়া।",
+          ja: "天国への道には忍耐が必要です。つらくてもアッラーが愛されることを行い、心が引かれてもかれが禁じられたことを避けることです。",
+          id: "Jalan menuju surga membutuhkan kesabaran: melakukan apa yang Allah cintai meskipun berat, dan meninggalkan apa yang Dia larang meskipun kita menginginkannya.",
+          ar: "وطريق الجنة يحتاج إلى صبر: على فعل ما يحبّه الله وإن شقّ، وعلى ترك ما نهى عنه وإن اشتهته النفس.",
+        },
+        {
+          en: "The Prophet ﷺ named many doors to it: believing in Allah and His Messenger, praying and fasting Ramadan (Sahih al-Bukhari 2790), fasting (the gate of ar-Rayyan), and seeking knowledge of the religion (Sahih Muslim 2699). He ﷺ also said that whoever relieves a believer of a hardship of this world, Allah will relieve him of a hardship of the Day of Resurrection (Sahih Muslim 2699).",
+          bn: "নবী ﷺ জান্নাতের অনেক দরজার কথা বলেছেন: আল্লাহ ও তাঁর রাসূলের প্রতি ঈমান, নামাজ কায়েম ও রমজানের রোজা (সহিহ বুখারি ২৭৯০), রোজা (আর-রাইয়ান দরজা), এবং দ্বীনের জ্ঞান অর্জন করা (সহিহ মুসলিম ২৬৯৯)। তিনি ﷺ আরও বলেছেন, যে ব্যক্তি কোনো মুমিনের দুনিয়ার একটি কষ্ট দূর করে, আল্লাহ কিয়ামতের দিনের কষ্টসমূহের একটি কষ্ট তার থেকে দূর করবেন (সহিহ মুসলিম ২৬৯৯)।",
+          ja: "預言者ﷺは、天国へのさまざまな扉を教えられました。アッラーとその使徒を信じ、礼拝し、ラマダーンに断食すること（サヒーフ・ブハーリー2790）、断食（アッ・ライヤーンの門）、そして宗教の知識を求めること（サヒーフ・ムスリム2699）などです。また預言者ﷺは、信仰者のこの世の苦難を一つ取り除く者からは、アッラーが復活の日の苦難を一つ取り除かれると言われました（サヒーフ・ムスリム2699）。",
+          id: "Nabi ﷺ menyebutkan banyak pintu menuju surga: beriman kepada Allah dan Rasul-Nya, mendirikan salat dan berpuasa Ramadan (Shahih al-Bukhari 2790), berpuasa (pintu ar-Rayyan), dan menuntut ilmu agama (Shahih Muslim 2699). Beliau ﷺ juga bersabda bahwa siapa yang melepaskan satu kesusahan dunia dari seorang mukmin, Allah akan melepaskan darinya satu kesusahan pada hari kiamat (Shahih Muslim 2699).",
+          ar: "وقد ذكر النبي ﷺ أبوابًا كثيرة إليها: الإيمان بالله ورسوله وإقامة الصلاة وصوم رمضان (صحيح البخاري ٢٧٩٠)، والصيام (باب الريّان)، وطلب العلم (صحيح مسلم ٢٦٩٩). وقال ﷺ: «مَنْ نَفَّسَ عَنْ مُؤْمِنٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا نَفَّسَ اللَّهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ» (صحيح مسلم ٢٦٩٩).",
+        },
+        {
+          en: "And we ask Allah for it often, especially for al-Firdaws, as the Prophet ﷺ taught us.",
+          bn: "আর আমরা প্রায়ই আল্লাহর কাছে জান্নাত চাই, বিশেষ করে ফিরদাউস, যেমনটি নবী ﷺ আমাদের শিখিয়েছেন।",
+          ja: "そして、預言者ﷺが教えたように、私たちはアッラーに何度も天国を、特にフィルダウスを願います。",
+          id: "Dan kita sering memohon surga kepada Allah, terutama al-Firdaus, sebagaimana yang diajarkan Nabi ﷺ.",
+          ar: "ونسأل الله الجنة كثيرًا، ولا سيما الفردوس، كما علّمنا النبي ﷺ.",
+        },
+      ],
+      evidence: [
+        {
+          kind: "hadith",
+          ar: "لَنْ يُنَجِّيَ أَحَدًا مِنْكُمْ عَمَلُهُ، قَالُوا: وَلاَ أَنْتَ يَا رَسُولَ اللَّهِ؟ قَالَ: وَلاَ أَنَا، إِلاَّ أَنْ يَتَغَمَّدَنِي اللَّهُ بِرَحْمَةٍ، سَدِّدُوا وَقَارِبُوا، وَاغْدُوا وَرُوحُوا، وَشَىْءٌ مِنَ الدُّلْجَةِ، وَالْقَصْدَ الْقَصْدَ تَبْلُغُوا",
+          meaning: {
+            en: "The Prophet ﷺ said: “None of you will be saved by his deeds.” They said: “Not even you, O Messenger of Allah?” He said: “Not even me, unless Allah covers me with His mercy. So do what is right, stay close to it, worship in the morning and the evening and part of the night, and keep to the middle way — keep to the middle way, and you will reach (your goal).”",
+            bn: "নবী ﷺ বলেছেন: “তোমাদের কাউকেই তার আমল মুক্তি দেবে না।” সাহাবিরা বললেন: “আপনাকেও না, হে আল্লাহর রাসূল?” তিনি বললেন: “আমাকেও না, যদি না আল্লাহ আমাকে তাঁর রহমত দিয়ে ঢেকে নেন। অতএব সঠিক পথে চলো, তার কাছাকাছি থাকো, সকালে ও বিকেলে এবং রাতের কিছু অংশে ইবাদত করো, আর মধ্যপন্থা অবলম্বন করো — মধ্যপন্থা অবলম্বন করো, তাহলে তোমরা (লক্ষ্যে) পৌঁছে যাবে।”",
+            ja: "預言者ﷺは言われました。「あなたがたの誰も、自分の行いによって救われることはない。」人々は言いました。「アッラーの使徒よ、あなたもですか。」預言者ﷺは言われました。「私もだ。ただし、アッラーが私を慈悲で包んでくださるなら別である。だから正しく行い、それに近づき、朝と夕方と夜の一部に礼拝し、中庸を守りなさい。中庸を守れば、（目標に）たどり着くであろう。」",
+            id: "Nabi ﷺ bersabda: “Amal seseorang di antara kalian tidak akan menyelamatkannya.” Para sahabat bertanya: “Tidak pula engkau, wahai Rasulullah?” Beliau menjawab: “Tidak pula aku, kecuali jika Allah melimpahkan rahmat-Nya kepadaku. Maka beramallah dengan benar, mendekatlah (kepada yang benar), beribadahlah di pagi dan sore hari serta sedikit di waktu malam, dan bersikaplah pertengahan — bersikaplah pertengahan, niscaya kalian akan sampai (ke tujuan).”",
+            ar: "",
+          },
+          ref: { en: "Sahih al-Bukhari 6463", bn: "সহিহ বুখারি ৬৪৬৩", ja: "サヒーフ・ブハーリー 6463", id: "Shahih al-Bukhari 6463", ar: "صحيح البخاري ٦٤٦٣" },
+          link: "https://sunnah.com/bukhari:6463",
+        },
+        {
+          kind: "hadith",
+          ar: "حُفَّتِ الْجَنَّةُ بِالْمَكَارِهِ، وَحُفَّتِ النَّارُ بِالشَّهَوَاتِ",
+          meaning: {
+            en: "The Prophet ﷺ said: “Paradise is surrounded by hardships, and the Fire is surrounded by desires.”",
+            bn: "নবী ﷺ বলেছেন: “জান্নাতকে কষ্টকর বিষয় দিয়ে ঘিরে রাখা হয়েছে, আর জাহান্নামকে ঘিরে রাখা হয়েছে প্রবৃত্তির কামনা দিয়ে।”",
+            ja: "預言者ﷺは言われました。「天国はつらいことに囲まれ、火（地獄）は欲望に囲まれている。」",
+            id: "Nabi ﷺ bersabda: “Surga dikelilingi oleh hal-hal yang tidak disukai (jiwa), dan neraka dikelilingi oleh syahwat.”",
+            ar: "",
+          },
+          ref: { en: "Sahih Muslim 2822", bn: "সহিহ মুসলিম ২৮২২", ja: "サヒーフ・ムスリム 2822", id: "Shahih Muslim 2822", ar: "صحيح مسلم ٢٨٢٢" },
+          link: "https://sunnah.com/muslim:2822",
+        },
+        {
+          kind: "hadith",
+          ar: "وَمَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ",
+          meaning: {
+            en: "The Prophet ﷺ said: “Whoever takes a path seeking knowledge, Allah will make easy for him, through it, a path to Paradise.”",
+            bn: "নবী ﷺ বলেছেন: “যে ব্যক্তি জ্ঞানের সন্ধানে কোনো পথে চলে, আল্লাহ এর মাধ্যমে তার জন্য জান্নাতের পথ সহজ করে দেন।”",
+            ja: "預言者ﷺは言われました。「知識を求めて道を歩む者には、アッラーはそれによって天国への道を容易にされる。」",
+            id: "Nabi ﷺ bersabda: “Barang siapa menempuh suatu jalan untuk mencari ilmu, Allah akan memudahkan baginya dengan itu jalan menuju surga.”",
+            ar: "",
+          },
+          ref: { en: "Sahih Muslim 2699 (part)", bn: "সহিহ মুসলিম ২৬৯৯ (অংশ)", ja: "サヒーフ・ムスリム 2699（一部）", id: "Shahih Muslim 2699 (sebagian)", ar: "صحيح مسلم ٢٦٩٩ (جزء)" },
+          link: "https://sunnah.com/muslim:2699a",
+        },
+        {
+          kind: "quran",
+          ar: "رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةً وَفِى ٱلْـَٔاخِرَةِ حَسَنَةً وَقِنَا عَذَابَ ٱلنَّارِ",
+          meaning: {
+            en: "“Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire.”",
+            bn: "‘হে আমাদের প্রতিপালক! আমাদের দুনিয়াতে কল্যাণ দাও এবং আখিরাতে কল্যাণ দাও এবং আমাদেরকে দোজখের শাস্তি হইতে রক্ষা কর-’",
+            ja: "（意味）「私たちの主よ、この世で私たちに良いものを与え、来世でも良いものを与え、火の懲罰から私たちを守ってください。」",
+            id: "“Ya Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat serta lindungilah kami dari azab neraka.”",
+            ar: "",
+          },
+          ref: { en: "Qur'an, Al-Baqarah 2:201 (a du'a)", bn: "কুরআন, সূরা আল-বাকারা ২:২০১ (দোয়া)", ja: "クルアーン 雌牛章 2:201（祈り）", id: "QS Al-Baqarah 2:201 (doa)", ar: "سورة البقرة ٢٠١ (دعاء)" },
+          link: "https://quran.com/2/201",
+        },
+      ],
+    },
+  ],
+  extra: {
+    title: { en: "Steps we can take this week", bn: "এই সপ্তাহে আমরা যা করতে পারি", ja: "今週できること", id: "Langkah yang bisa kita lakukan pekan ini", ar: "خطوات نبدأ بها هذا الأسبوع" },
+    items: [
+      {
+        en: "Pray the five prayers on time, and add one voluntary fast (for example a Monday or Thursday).",
+        bn: "পাঁচ ওয়াক্ত নামাজ সময়মতো আদায় করি, এবং একটি নফল রোজা রাখি (যেমন সোমবার বা বৃহস্পতিবার)।",
+        ja: "五回の礼拝を時間通りに行い、任意の断食を一日加えてみましょう（例えば月曜日か木曜日）。",
+        id: "Salat lima waktu tepat waktu, dan tambahkan satu puasa sunah (misalnya hari Senin atau Kamis).",
+        ar: "نحافظ على الصلوات الخمس في وقتها، ونضيف صيام يوم تطوّعًا (كالاثنين أو الخميس).",
+      },
+      {
+        en: "In every du'a, ask Allah for Paradise and for al-Firdaws, and recite: “Rabbana atina fid-dunya hasanah, wa fil-akhirati hasanah, wa qina ‘adhaban-nar.”",
+        bn: "প্রতিটি দোয়ায় আল্লাহর কাছে জান্নাত ও ফিরদাউস চাই, এবং পড়ি: “রাব্বানা আতিনা ফিদ্দুনইয়া হাসানাহ, ওয়া ফিল আখিরাতি হাসানাহ, ওয়া কিনা আযাবান্নার।”",
+        ja: "祈りのたびにアッラーに天国とフィルダウスを願い、「ラッバナー・アーティナー・フィッドゥンヤー・ハサナ、ワ・フィル・アーヒラティ・ハサナ、ワ・キナー・アザーバンナール」と唱えましょう。",
+        id: "Dalam setiap doa, mintalah surga dan al-Firdaus kepada Allah, dan bacalah: “Rabbana atina fid-dunya hasanah, wa fil-akhirati hasanah, wa qina ‘adzaban-nar.”",
+        ar: "نسأل الله الجنة والفردوس في كل دعاء، ونقول: {رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةً وَفِى ٱلْـَٔاخِرَةِ حَسَنَةً وَقِنَا عَذَابَ ٱلنَّارِ}.",
+      },
+      {
+        en: "Learn one new verse or authentic hadith about Paradise, and share it with your family.",
+        bn: "জান্নাত সম্পর্কে একটি নতুন আয়াত বা সহিহ হাদিস শিখি এবং পরিবারের সাথে শেয়ার করি।",
+        ja: "天国についての新しい節や真正なハディースを一つ覚え、家族に伝えましょう。",
+        id: "Pelajari satu ayat atau hadis sahih baru tentang surga, lalu bagikan kepada keluarga.",
+        ar: "نتعلّم آية أو حديثًا صحيحًا جديدًا عن الجنة، ونشاركه مع أهلنا.",
+      },
+      {
+        en: "Help someone in a difficulty, and let go of a grudge — the people of Paradise have no resentment in their hearts.",
+        bn: "বিপদে থাকা কাউকে সাহায্য করি, এবং মনের কোনো ক্ষোভ ছেড়ে দিই — জান্নাতবাসীদের অন্তরে কোনো বিদ্বেষ থাকবে না।",
+        ja: "困っている人を助け、心の中の恨みを手放しましょう。天国の人々の心には恨みがありません。",
+        id: "Tolonglah seseorang yang sedang kesulitan, dan lepaskan dendam di hati — penghuni surga tidak memiliki rasa dendam di hati mereka.",
+        ar: "نعين أخًا في كربته، ونترك ما في القلب من ضغينة؛ فأهل الجنة لا غلّ في صدورهم.",
+      },
+    ],
+  },
+};

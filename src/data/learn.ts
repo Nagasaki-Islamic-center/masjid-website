@@ -1,4 +1,5 @@
 import type { Localized } from "@/i18n/LanguageProvider";
+import { paradise } from "./paradise";
 
 /*
  * "Learn about Islam" topics.
@@ -20,11 +21,13 @@ export type Evidence = {
 
 export type Topic = {
   slug: string;
-  icon: "book" | "utensils" | "heart" | "baby" | "rings" | "hijab" | "parents" | "elderly";
+  icon: "book" | "utensils" | "heart" | "baby" | "rings" | "hijab" | "parents" | "elderly" | "paradise";
   title: Localized;
   summary: Localized;
   points: Localized[];
   evidence: Evidence[];
+  /** Optional extra sections with their own heading, points and evidence (used by long topics). */
+  sections?: { title: Localized; points: Localized[]; evidence?: Evidence[] }[];
   extra?: { title: Localized; items: Localized[] };
 };
 
@@ -104,6 +107,7 @@ export const topics: Topic[] = [
       },
     ],
   },
+  paradise,
   {
     slug: "halal-food",
     icon: "utensils",

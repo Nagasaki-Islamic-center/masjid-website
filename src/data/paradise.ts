@@ -5,8 +5,7 @@ import type { Topic } from "./learn";
  * Verses: Arabic (Uthmani) + English (Saheeh International) from quran.com;
  * Indonesian from quran.kemenag.go.id (Kemenag RI, Edisi Penyempurnaan 2019);
  * Bengali from quran.gov.bd (Ministry of Religious Affairs, Bangladesh).
- * Japanese verse text: Mohamed's book 『クルアーン やさしい和訳』 is the source. Verses whose
- * page photo has not arrived yet are marked （意味） (a short explanation of the meaning).
+ * Japanese verse text: word for word from Mohamed's book 『クルアーン やさしい和訳』 (his page photos).
  * Hadith: Sahih al-Bukhari / Sahih Muslim only, Arabic from sunnah.com. Translations are our own
  * faithful wording.
  */
@@ -59,7 +58,7 @@ export const paradise: Topic = {
       meaning: {
         en: "The Prophet ﷺ said: “Allah said: ‘I have prepared for My righteous servants what no eye has seen, no ear has heard, and no human heart has ever imagined.’ Recite, if you wish: ‘No soul knows what has been hidden for them of comfort for eyes.’ (32:17)”",
         bn: "নবী ﷺ বলেছেন: “আল্লাহ বলেন: ‘আমি আমার নেক বান্দাদের জন্য এমন কিছু প্রস্তুত রেখেছি, যা কোনো চোখ দেখেনি, কোনো কান শোনেনি এবং কোনো মানুষের হৃদয়ে কল্পনাও আসেনি।’ তোমরা চাইলে পড়ো: ‘কেহই জানে না তাহাদের জন্য নয়ন প্রীতিকর কী লুক্কায়িত রাখা হইয়াছে।’ (৩২:১৭)”",
-        ja: "預言者ﷺは言われました。「アッラーは仰せられた。『われは正しいしもべたちのために、どんな目も見たことがなく、どんな耳も聞いたことがなく、どんな人の心にも浮かんだことのないものを用意した。』読みたければ読みなさい。『誰も、彼らのために隠されている目の喜びを知らない。』（32:17）」",
+        ja: "預言者ﷺは言われました。「アッラーは仰せられた。『われは正しいしもべたちのために、どんな目も見たことがなく、どんな耳も聞いたことがなく、どんな人の心にも浮かんだことのないものを用意した。』読みたければ読みなさい。『かれらの目の癒しとなる（喜ばせる）隠されたもの（善果）を誰も知りません。』（32:17）」",
         id: "Nabi ﷺ bersabda: “Allah berfirman: ‘Aku telah menyiapkan bagi hamba-hamba-Ku yang saleh apa yang belum pernah dilihat mata, belum pernah didengar telinga, dan tidak pernah terlintas di hati manusia.’ Bacalah jika kalian mau: ‘Tidak seorang pun mengetahui apa yang disembunyikan untuk mereka berupa (macam-macam nikmat) yang menyenangkan hati.’ (32:17)”",
         ar: "",
       },
@@ -72,11 +71,11 @@ export const paradise: Topic = {
       meaning: {
         en: "And no soul knows what has been hidden for them of comfort for eyes [i.e., satisfaction] as reward for what they used to do.",
         bn: "কেহই জানে না তাহাদের জন্য নয়ন প্রীতিকর কী লুক্কায়িত রাখা হইয়াছে তাহাদের কৃতকর্মের পুরস্কারস্বরূপ।",
-        ja: "（意味）誰も、彼らのために隠されている、目を喜ばせるものを知らない。それは、彼らが行ってきたことへの報いである。",
+        ja: "かれらが行なってきたことに対する報奨として、かれらの目の癒しとなる（喜ばせる）隠されたもの（善果）を誰も知りません。",
         id: "Tidak seorang pun mengetahui apa yang disembunyikan untuk mereka berupa (macam-macam nikmat) yang menyenangkan hati sebagai balasan terhadap apa yang selalu mereka kerjakan.",
         ar: "",
       },
-      ref: { en: "Qur'an, As-Sajdah 32:17", bn: "কুরআন, সূরা আস-সাজদাহ ৩২:১৭", ja: "クルアーン 跪拝章 32:17", id: "QS As-Sajdah 32:17", ar: "سورة السجدة ١٧" },
+      ref: { en: "Qur'an, As-Sajdah 32:17", bn: "কুরআন, সূরা আস-সাজদাহ ৩২:১৭", ja: "クルアーン 跪拝章 32:17（『クルアーン やさしい和訳』より）", id: "QS As-Sajdah 32:17", ar: "سورة السجدة ١٧" },
       link: "https://quran.com/32/17",
     },
     {
@@ -85,11 +84,11 @@ export const paradise: Topic = {
       meaning: {
         en: "Indeed, those who have believed and done righteous deeds - they will have the Gardens of Paradise as a lodging, wherein they abide eternally. They will not desire from it any transfer.",
         bn: "যাহারা ঈমান আনে ও সৎকর্ম করে তাহাদের আপ্যায়নের জন্য আছে ফিরদাওসের উদ্যান, সেখানে উহারা স্থায়ী হইবে, উহা হইতে স্থানান্তর কামনা করিবে না।",
-        ja: "（意味）本当に、信仰して善い行いをした人々には、もてなしとしてフィルダウスの楽園がある。彼らはそこに永遠にとどまり、そこから移りたいとは望まない。",
+        ja: "確かに信仰して善行に励む人たち、かれらには住みかとして天国の楽園があります。かれらはそこに、永遠に住みます。かれらはそこから移動することを望まないでしょう。",
         id: "Sesungguhnya orang-orang yang beriman dan beramal saleh memperoleh surga Firdaus sebagai tempat tinggal. Mereka kekal di dalamnya, mereka tidak ingin pindah dari sana.",
         ar: "",
       },
-      ref: { en: "Qur'an, Al-Kahf 18:107–108", bn: "কুরআন, সূরা আল-কাহফ ১৮:১০৭–১০৮", ja: "クルアーン 洞窟章 18:107〜108", id: "QS Al-Kahf 18:107–108", ar: "سورة الكهف ١٠٧–١٠٨" },
+      ref: { en: "Qur'an, Al-Kahf 18:107–108", bn: "কুরআন, সূরা আল-কাহফ ১৮:১০৭–১০৮", ja: "クルアーン 洞窟章 18:107〜108（『クルアーン やさしい和訳』より）", id: "QS Al-Kahf 18:107–108", ar: "سورة الكهف ١٠٧–١٠٨" },
       link: "https://quran.com/18/107-108",
     },
   ],
@@ -133,11 +132,11 @@ export const paradise: Topic = {
           meaning: {
             en: "And hasten to forgiveness from your Lord and a garden [i.e., Paradise] as wide as the heavens and earth, prepared for the righteous",
             bn: "তোমরা ধাবমান হও স্বীয় প্রতিপালকের ক্ষমার দিকে এবং সেই জান্নাতের দিকে যাহার বিস্তৃতি আসমান ও যমীনের ন্যায়, যাহা প্রস্তুত রাখা হইয়াছে মুত্তাকীদের জন্য,",
-            ja: "（意味）あなたがたの主からの赦しと、天と地ほどの広さの楽園へと急ぎなさい。それは（アッラーを）畏れる人々のために用意されている。",
+            ja: "あなた方の主からの赦しを得るために、また（アッラーを）意識する人たちのために用意されている、諸天と地ほどある広さの楽園のために、急ぎなさい。",
             id: "Bersegeralah menuju ampunan dari Tuhanmu dan surga (yang) luasnya (seperti) langit dan bumi yang disediakan bagi orang-orang yang bertakwa,",
             ar: "",
           },
-          ref: { en: "Qur'an, Al Imran 3:133", bn: "কুরআন, সূরা আলে ইমরান ৩:১৩৩", ja: "クルアーン イムラーン家章 3:133", id: "QS Ali ‘Imran 3:133", ar: "سورة آل عمران ١٣٣" },
+          ref: { en: "Qur'an, Al Imran 3:133", bn: "কুরআন, সূরা আলে ইমরান ৩:১৩৩", ja: "クルアーン イムラーン家章 3:133（『クルアーン やさしい和訳』より）", id: "QS Ali ‘Imran 3:133", ar: "سورة آل عمران ١٣٣" },
           link: "https://quran.com/3/133",
         },
         {
@@ -181,7 +180,7 @@ export const paradise: Topic = {
         {
           en: "The wine of Paradise is not like the wine of this world: it causes no headache and does not take away the mind (Qur'an 56:19). It is pure pleasure.",
           bn: "জান্নাতের পানীয় দুনিয়ার মদের মতো নয়: তা মাথাব্যথা ঘটায় না এবং বুদ্ধি নষ্ট করে না (কুরআন ৫৬:১৯)। তা কেবলই আনন্দ।",
-          ja: "天国の酒は、この世の酒とは違います。頭痛を起こすことも、理性を失わせることもありません（クルアーン56:19）。それは純粋な喜びです。",
+          ja: "天国の酒は、この世の酒とは違います。クルアーンには「（それを飲んで）頭痛も覚えず、酔うこともないのです」とあります（56:19、『クルアーン やさしい和訳』より）。それは純粋な喜びです。",
           id: "Khamar surga tidak seperti khamar dunia: ia tidak menyebabkan pusing dan tidak menghilangkan akal (QS Al-Waqi‘ah 56:19). Ia murni kenikmatan.",
           ar: "وخمر الجنة ليست كخمر الدنيا، {لَّا يُصَدَّعُونَ عَنْهَا وَلَا يُنزِفُونَ} (الواقعة ١٩)، بل هي لذّة خالصة.",
         },
@@ -207,11 +206,11 @@ export const paradise: Topic = {
           meaning: {
             en: "Is the description of Paradise, which the righteous are promised, wherein are rivers of water unaltered, rivers of milk the taste of which never changes, rivers of wine delicious to those who drink, and rivers of purified honey, in which they will have from all [kinds of] fruits and forgiveness from their Lord…",
             bn: "মুত্তাকীদেরকে যে জান্নাতের প্রতিশ্রুতি দেওয়া হইয়াছে তাহার দৃষ্টান্ত : উহাতে আছে নির্মল পানির নহর, আছে দুধের নহর যাহার স্বাদ অপরিবর্তনীয়, আছে পানকারীদের জন্য সুস্বাদু সুরার নহর, আছে পরিশোধিত মধুর নহর এবং সেখানে উহাদের জন্য থাকিবে বিবিধ ফলমূল আর তাহাদের প্রতিপালকের পক্ষ হইতে ক্ষমা।…",
-            ja: "（意味）（アッラーを）畏れる人々に約束された楽園のたとえ。そこには、濁ることのない水の川、味の変わらない乳の川、飲む人に美味な酒の川、そして澄んだ蜂蜜の川がある。そこで彼らは、あらゆる果物と、主からの赦しを得る……",
+            ja: "（アッラーを）意識する人に約束されている楽園の様子です。そこには腐ることのない水をたたえる川、味の変わることのない乳の川、飲む人に快い（美）酒の川、純良な蜜の川があります。またそこでは、すべての種類の果実と、かれらの主からのお赦しを得られます。……",
             id: "Perumpamaan surga yang dijanjikan kepada orang-orang yang bertakwa (adalah bahwa) di dalamnya ada sungai-sungai yang airnya tidak payau, sungai-sungai air susu yang rasanya tidak berubah, sungai-sungai khamar yang lezat bagi peminumnya, dan sungai-sungai madu yang murni. Di dalamnya mereka memperoleh segala macam buah dan ampunan dari Tuhan mereka. …",
             ar: "",
           },
-          ref: { en: "Qur'an, Muhammad 47:15 (part)", bn: "কুরআন, সূরা মুহাম্মদ ৪৭:১৫ (অংশ)", ja: "クルアーン ムハンマド章 47:15（一部）", id: "QS Muhammad 47:15 (sebagian)", ar: "سورة محمد ١٥ (جزء)" },
+          ref: { en: "Qur'an, Muhammad 47:15 (part)", bn: "কুরআন, সূরা মুহাম্মদ ৪৭:১৫ (অংশ)", ja: "クルアーン ムハンマド章 47:15（一部）（『クルアーン やさしい和訳』より）", id: "QS Muhammad 47:15 (sebagian)", ar: "سورة محمد ١٥ (جزء)" },
           link: "https://quran.com/47/15",
         },
         {
@@ -288,11 +287,11 @@ export const paradise: Topic = {
           meaning: {
             en: "And We will remove whatever is in their breasts of resentment, [so they will be] brothers, on thrones facing each other.",
             bn: "আমি তাহাদের অন্তর হইতে বিদ্বেষ দূর করিব; তাহারা ভ্রাতৃভাবে পরস্পর মুখোমুখি হইয়া আসনে অবস্থান করিবে,",
-            ja: "（意味）われは、彼らの胸にある恨みを取り除く。彼らは兄弟として、向かい合って寝台に座る。",
+            ja: "そしてわれらは、かれらの胸中のわだかまりを取り除き、（かれらは）兄弟として寝椅子の上に向かい合って横たわります。",
             id: "Kami mencabut segala rasa dendam yang ada dalam hati mereka. Mereka bersaudara (dan) duduk berhadap-hadapan di atas dipan.",
             ar: "",
           },
-          ref: { en: "Qur'an, Al-Hijr 15:47", bn: "কুরআন, সূরা আল-হিজর ১৫:৪৭", ja: "クルアーン アル・ヒジュル章 15:47", id: "QS Al-Hijr 15:47", ar: "سورة الحجر ٤٧" },
+          ref: { en: "Qur'an, Al-Hijr 15:47", bn: "কুরআন, সূরা আল-হিজর ১৫:৪৭", ja: "クルアーン アル・ヒジュル章 15:47（『クルアーン やさしい和訳』より）", id: "QS Al-Hijr 15:47", ar: "سورة الحجر ٤٧" },
           link: "https://quran.com/15/47",
         },
         {
@@ -301,11 +300,11 @@ export const paradise: Topic = {
           meaning: {
             en: "They will not hear therein ill speech or commission of sin - only a saying [of] peace, peace.",
             bn: "সেখানে তাহারা শুনিবে না কোন অসার অথবা পাপবাক্য, ‘সালাম’ আর ‘সালাম’ বাণী ব্যতীত।",
-            ja: "（意味）彼らはそこで、無益な話も罪深い話も聞かない。ただ「平安あれ、平安あれ」という言葉だけを聞く。",
+            ja: "そこでは、無益な言葉や、罪作りなことも聞くことはないのです。ただ平安を、平安を、と言われるだけです。",
             id: "Di sana mereka tidak mendengar percakapan yang sia-sia dan tidak (pula) percakapan yang menimbulkan dosa, kecuali (yang mereka dengar hanyalah) ucapan, “Salam… salam.”",
             ar: "",
           },
-          ref: { en: "Qur'an, Al-Waqi'ah 56:25–26", bn: "কুরআন, সূরা আল-ওয়াকিয়াহ ৫৬:২৫–২৬", ja: "クルアーン 出来事章 56:25〜26", id: "QS Al-Waqi‘ah 56:25–26", ar: "سورة الواقعة ٢٥–٢٦" },
+          ref: { en: "Qur'an, Al-Waqi'ah 56:25–26", bn: "কুরআন, সূরা আল-ওয়াকিয়াহ ৫৬:২৫–২৬", ja: "クルアーン 出来事章 56:25〜26（『クルアーン やさしい和訳』より）", id: "QS Al-Waqi‘ah 56:25–26", ar: "سورة الواقعة ٢٥–٢٦" },
           link: "https://quran.com/56/25-26",
         },
         {
@@ -389,11 +388,11 @@ export const paradise: Topic = {
           meaning: {
             en: "[Some] faces, that Day, will be radiant, looking at their Lord.",
             bn: "সেদিন কোন কোন মুখমণ্ডল উজ্জ্বল হইবে, তাহারা তাহাদের প্রতিপালকের দিকে তাকাইয়া থাকিবে।",
-            ja: "（意味）その日、ある顔は輝き、その主を仰ぎ見ている。",
+            ja: "その日、ある人たちの顔は輝き、かれらの主を仰ぎ見ます。",
             id: "Wajah-wajah (orang mukmin) pada hari itu berseri-seri (karena) memandang Tuhannya.",
             ar: "",
           },
-          ref: { en: "Qur'an, Al-Qiyamah 75:22–23", bn: "কুরআন, সূরা আল-কিয়ামাহ ৭৫:২২–২৩", ja: "クルアーン 復活章 75:22〜23", id: "QS Al-Qiyamah 75:22–23", ar: "سورة القيامة ٢٢–٢٣" },
+          ref: { en: "Qur'an, Al-Qiyamah 75:22–23", bn: "কুরআন, সূরা আল-কিয়ামাহ ৭৫:২২–২৩", ja: "クルアーン 復活章 75:22〜23（『クルアーン やさしい和訳』より）", id: "QS Al-Qiyamah 75:22–23", ar: "سورة القيامة ٢٢–٢٣" },
           link: "https://quran.com/75/22-23",
         },
         {
@@ -509,11 +508,11 @@ export const paradise: Topic = {
           meaning: {
             en: "“Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire.”",
             bn: "‘হে আমাদের প্রতিপালক! আমাদের দুনিয়াতে কল্যাণ দাও এবং আখিরাতে কল্যাণ দাও এবং আমাদেরকে দোজখের শাস্তি হইতে রক্ষা কর-’",
-            ja: "（意味）「私たちの主よ、この世で私たちに良いものを与え、来世でも良いものを与え、火の懲罰から私たちを守ってください。」",
+            ja: "「わたしたちの主よ、現世でわたしたちに良いものを与え、来世においても良いものを与えてください。そして（地獄の）火の苦痛から、わたしたちを守ってください」",
             id: "“Ya Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat serta lindungilah kami dari azab neraka.”",
             ar: "",
           },
-          ref: { en: "Qur'an, Al-Baqarah 2:201 (a du'a)", bn: "কুরআন, সূরা আল-বাকারা ২:২০১ (দোয়া)", ja: "クルアーン 雌牛章 2:201（祈り）", id: "QS Al-Baqarah 2:201 (doa)", ar: "سورة البقرة ٢٠١ (دعاء)" },
+          ref: { en: "Qur'an, Al-Baqarah 2:201 (a du'a)", bn: "কুরআন, সূরা আল-বাকারা ২:২০১ (দোয়া)", ja: "クルアーン 雌牛章 2:201（祈り）（『クルアーン やさしい和訳』より）", id: "QS Al-Baqarah 2:201 (doa)", ar: "سورة البقرة ٢٠١ (دعاء)" },
           link: "https://quran.com/2/201",
         },
       ],

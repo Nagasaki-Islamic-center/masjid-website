@@ -4,12 +4,12 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { useLanguage, type Localized } from "@/i18n/LanguageProvider";
 
-/* Booking for the two Jumu'ah prayers on Friday 1 January 2027 (12:20 and 13:00).
+/* Booking for the two Jumu'ah prayers on Friday 1 January 2027 (12:25 and 13:00).
  * Backend: netlify/functions/jumuah.mts (closes a prayer automatically at 150 people). */
 
 const API = "/.netlify/functions/jumuah";
 const PRAYERS = [
-  { id: "1220", time: "12:20", label: { en: "1st prayer", ja: "1回目", id: "Salat pertama", bn: "প্রথম জামাত", ar: "الصلاة الأولى" } },
+  { id: "1225", time: "12:25", label: { en: "1st prayer", ja: "1回目", id: "Salat pertama", bn: "প্রথম জামাত", ar: "الصلاة الأولى" } },
   { id: "1300", time: "13:00", label: { en: "2nd prayer", ja: "2回目", id: "Salat kedua", bn: "দ্বিতীয় জামাত", ar: "الصلاة الثانية" } },
 ] as const;
 

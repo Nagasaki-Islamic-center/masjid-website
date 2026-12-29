@@ -15,7 +15,7 @@ const JumuahBanner = () => {
         <CalendarCheck className="h-8 w-8 text-secondary shrink-0" />
         <div>
           <p className="font-bold text-lg">
-            {tx(JUMUAH_TEXT.title)} · <bdi dir="ltr">12:20</bdi> · <bdi dir="ltr">13:00</bdi>
+            {tx(JUMUAH_TEXT.title)} · <bdi dir="ltr">12:25</bdi> · <bdi dir="ltr">13:00</bdi>
           </p>
           <p className="text-sm text-muted-foreground">
             {tx({

@@ -1,15 +1,15 @@
 import { getStore } from "@netlify/blobs";
 
 /*
- * Jumu'ah booking for Friday 1 January 2027 (two prayers: 12:20 and 13:00, Japan time).
+ * Jumu'ah booking for Friday 1 January 2027 (two prayers: 12:25 and 13:00, Japan time).
  * Each booking is its own blob (no shared counter). Totals are the sum of all bookings.
  * A prayer closes automatically when it reaches CAP people.
- *   GET  /.netlify/functions/jumuah            -> { open, cap, prayers: { "1220": {...}, "1300": {...} } }
+ *   GET  /.netlify/functions/jumuah            -> { open, cap, prayers: { "1225": {...}, "1300": {...} } }
  *   POST /.netlify/functions/jumuah  {prayer, people}
  */
 
 const CAP = 150;
-const PRAYERS = ["1220", "1300"] as const;
+const PRAYERS = ["1225", "1300"] as const;
 type Prayer = (typeof PRAYERS)[number];
 const CLOSES_AT = Date.parse("2027-01-01T13:00:00+09:00"); // bookings close when the 2nd prayer starts
 const MAX_PEOPLE = 20;

@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 import { CalendarCheck, ArrowRight } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageProvider";
 import { JUMUAH_TEXT } from "@/pages/Jumuah";
@@ -10,7 +9,7 @@ const JumuahBanner = () => {
   const { tx } = useLanguage();
   if (Date.now() >= ENDS) return null;
   return (
-    <Link to="/jumuah" className="block bg-secondary/15 border-b border-secondary/40 hover:bg-secondary/25 transition-smooth">
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLScLsKtGYs1OjCk2PdIVdWpJ64D6s1dRLodG2IxaNpiZsWqeyA/viewform" target="_blank" rel="noopener noreferrer" className="block bg-secondary/15 border-b border-secondary/40 hover:bg-secondary/25 transition-smooth">
       <div className="container mx-auto px-4 py-4 flex flex-col md:flex-row items-center gap-3 justify-center text-center md:text-start">
         <CalendarCheck className="h-8 w-8 text-secondary shrink-0" />
         <div>
@@ -32,7 +31,7 @@ const JumuahBanner = () => {
           <ArrowRight className="h-4 w-4 rtl:rotate-180" />
         </span>
       </div>
-    </Link>
+    </a>
   );
 };
 

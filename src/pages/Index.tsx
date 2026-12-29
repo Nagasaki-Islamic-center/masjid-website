@@ -34,6 +34,7 @@ import QASection from "@/components/features/QASection";
 import LearnTeaser from "@/components/features/LearnTeaser";
 import PeaceBanner from "@/components/features/PeaceBanner";
 import QuickLinks from "@/components/features/QuickLinks";
+import JumuahBanner from "@/components/features/JumuahBanner";
 
 const Index = () => {
   const { tr, tx } = useLanguage();
@@ -44,6 +45,7 @@ const Index = () => {
   ];
   return (
     <div className="min-h-screen">
+      <JumuahBanner />
       {/* Interactive Hero Section with Background Image - UPDATED */}
       <div className="relative">
         <div

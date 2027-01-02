@@ -40,19 +40,6 @@ export const bookGroups: BookGroup[] = [
     title: { en: "The Qur'an: meanings and recitation", bn: "কুরআন: অর্থের অনুবাদ ও তিলাওয়াত", ja: "クルアーン：意味の日本語訳と読誦", id: "Al-Qur'an: terjemahan makna dan tilawah", ar: "القرآن الكريم: ترجمة المعاني والتلاوة" },
     books: [
       {
-        title: "クルアーン 日本語読解",
-        about: {
-          en: "The meanings of the Qur'an in plain, simple Japanese, for native speakers and learners of Japanese. All 114 surahs.",
-          bn: "সহজ ও সরল জাপানি ভাষায় কুরআনের অর্থ, জাপানিভাষী ও জাপানি শিক্ষার্থীদের জন্য। ১১৪টি সূরাই আছে।",
-          ja: "やさしく簡潔な日本語によるクルアーンの意味。日本語を母語とする方にも、学習中の方にも読みやすく書かれています。全114章。",
-          id: "Makna Al-Qur'an dalam bahasa Jepang yang mudah dan sederhana, untuk penutur asli dan pelajar bahasa Jepang. Lengkap 114 surah.",
-          ar: "معاني القرآن الكريم بلغة يابانية سهلة وبسيطة، لمن لغته اليابانية ولمن يتعلمها. بسوره الـ١١٤ كاملة.",
-        },
-        publisher: TOKYO_CAMII,
-        url: "https://institute.tokyocamii.org/wp-content/uploads/2024/09/QuranNihongoDokkai_edition01_03.pdf",
-        pdf: true,
-      },
-      {
         title: "聖クルアーン 意味の日本語訳（サイード佐藤 訳）",
         about: {
           en: "A Japanese translation of the meanings of the Qur'an by Saeed Sato. Read online or download the PDF.",

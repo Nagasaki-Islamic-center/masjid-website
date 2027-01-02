@@ -75,19 +75,6 @@ export const bookGroups: BookGroup[] = [
     title: { en: "Getting to know Islam", bn: "ইসলামকে জানা", ja: "イスラームを知る", id: "Mengenal Islam", ar: "تعرّف على الإسلام" },
     books: [
       {
-        title: "イスラムとは何か",
-        about: {
-          en: "An introduction to Islam for everyone: the meaning of Islam, the Prophet Muhammad ﷺ, the Qur'an and Sunnah, the pillars of faith, the five pillars, the mosque and the call to prayer.",
-          bn: "সবার জন্য ইসলামের পরিচিতি: ইসলামের অর্থ, নবী মুহাম্মাদ ﷺ, কুরআন ও সুন্নাহ, ঈমানের রুকন, ইসলামের পাঁচ স্তম্ভ, মসজিদ ও আজান।",
-          ja: "どなたにも分かるイスラーム入門。イスラームの意味、預言者ムハンマドﷺ、クルアーンとスンナ、六信、五行、モスクとアザーンについて。",
-          id: "Pengantar Islam untuk semua orang: makna Islam, Nabi Muhammad ﷺ, Al-Qur'an dan Sunnah, rukun iman, rukun Islam, masjid dan azan.",
-          ar: "مدخل إلى الإسلام للجميع: معنى الإسلام، والنبي محمد ﷺ، والقرآن والسنة، وأركان الإيمان، وأركان الإسلام الخمسة، والمسجد والأذان.",
-        },
-        publisher: DIYANET,
-        url: "https://diniyayinlar.diyanet.gov.tr/Documents/Islam-Nedir-Japonca.pdf",
-        pdf: true,
-      },
-      {
         title: "クルアーン、最後の啓示",
         about: {
           en: "What the Qur'an is: how it was revealed to the Prophet Muhammad ﷺ and how it was preserved.",

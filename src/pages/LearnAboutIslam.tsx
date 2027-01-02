@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { MessageCircle, Mail, ArrowRight, Bird, ExternalLink, Library } from "lucide-react";
+import { MessageCircle, Mail, ArrowRight, Bird, ExternalLink, Library, BookOpen } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { useLanguage } from "@/i18n/LanguageProvider";
@@ -130,6 +130,21 @@ const LearnAboutIslam = () => {
                 </Card>
               </Link>
             ))}
+            <Link to="/japanese-books" className="group">
+              <Card className="h-full hover-lift group-hover:border-primary/50 transition-smooth">
+                <CardContent className="p-6 space-y-3">
+                  <BookOpen className="h-8 w-8 text-secondary" />
+                  <h2 className="text-xl font-bold">{tx({ en: "Free Japanese books", bn: "বিনামূল্যে জাপানি বই", ja: "無料で読める日本語の本", id: "Buku berbahasa Jepang gratis", ar: "كتب يابانية مجانية" })}</h2>
+                  <p className="text-muted-foreground">
+                    {tx({ en: "The meanings of the Qur'an in Japanese, an introduction to Islam, du'as and children's books, free to read online or as PDF.", bn: "জাপানি ভাষায় কুরআনের অর্থ, ইসলামের পরিচিতি, দোয়া ও শিশুদের বই, অনলাইনে বা পিডিএফে বিনামূল্যে।", ja: "クルアーンの意味の日本語訳、イスラーム入門、ドゥアー、子ども向けの本を、オンラインやPDFで無料で読めます。", id: "Terjemahan makna Al-Qur'an dalam bahasa Jepang, pengantar Islam, doa dan buku anak-anak, gratis dibaca daring atau dalam PDF.", ar: "ترجمة معاني القرآن الكريم باليابانية، ومدخل إلى الإسلام، وأدعية، وكتب للأطفال، مجانًا على الإنترنت أو بصيغة PDF." })}
+                  </p>
+                  <span className="inline-flex items-center gap-1 text-primary font-medium">
+                    {tx({ en: "Read", bn: "পড়ুন", ja: "読む", id: "Baca", ar: "اقرأ" })}
+                    <ArrowRight className="h-4 w-4 rtl:rotate-180" />
+                  </span>
+                </CardContent>
+              </Card>
+            </Link>
             <Link to="/islam-and-peace" className="group">
               <Card className="h-full hover-lift group-hover:border-primary/50 transition-smooth">
                 <CardContent className="p-6 space-y-3">

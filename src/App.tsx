@@ -19,6 +19,7 @@ import LearnTopic from "./pages/LearnTopic";
 import Reminders from "./pages/Reminders";
 import NamesOfAllah from "./pages/NamesOfAllah";
 import Jumuah from "./pages/Jumuah";
+import JapaneseBooks from "./pages/JapaneseBooks";
 import "./Scrollbar.css";
 
 // Pages
@@ -69,6 +70,7 @@ const App = () => (
                 <Route path="/visit" element={<Visit />} />
                 <Route path="/khutba" element={<Khutba />} />
                 <Route path="/jumuah" element={<Jumuah />} />
+                <Route path="/japanese-books" element={<JapaneseBooks />} />
                 <Route path="*" element={<NotFound />} />
               </Routes>
             </main>

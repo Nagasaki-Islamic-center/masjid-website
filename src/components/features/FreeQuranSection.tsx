@@ -59,6 +59,16 @@ const FreeQuranSection = () => {
               >
                 <Link to="/donations">{t("quran.donateBtn")}</Link>
               </Button>
+              <Button
+                asChild
+                size="lg"
+                variant="ghost"
+                className="text-white hover:bg-white/10 hover:text-white"
+              >
+                <Link to="/japanese-books">
+                  {tx({ en: "Free PDF books", ja: "無料のPDF本", id: "Buku PDF gratis", ar: "كتب PDF مجانية", bn: "বিনামূল্যে পিডিএফ বই" })}
+                </Link>
+              </Button>
             </div>
           </div>
         </div>

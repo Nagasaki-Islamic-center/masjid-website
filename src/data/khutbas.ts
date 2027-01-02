@@ -22,6 +22,81 @@ export type Khutba = {
 
 export const khutbas: Khutba[] = [
   {
+    date: "2027-01-01",
+    hijri: { en: "Rajab 1448", bn: "রজব ১৪৪৮", ja: "ヒジュラ暦1448年 ラジャブ月", id: "Rajab 1448", ar: "رجب ١٤٤٨هـ" },
+    title: {
+      en: "Ash-Shakur: the Most Appreciative", bn: "আশ-শাকূর: পরম গুণগ্রাহী",
+      ja: "アッ・シャクール：わずかな善行にも厚く報いるお方",
+      id: "Asy-Syakur: Yang Maha Mensyukuri",
+      ar: "الشكور",
+    },
+    arabicTitle: "الشكور",
+    message: {
+      en: "Allah accepts the little we do and rewards it greatly. Thanking Him keeps His blessings and brings more, and after faith, the greatest thanks is the prayer.", bn: "আল্লাহ আমাদের সামান্য আমলও কবুল করেন এবং এর জন্য বিরাট প্রতিদান দেন। শোকর নিয়ামতকে রক্ষা করে ও বাড়িয়ে দেয়, আর ঈমানের পর সবচেয়ে বড় শোকর হলো সালাত।",
+      ja: "アッラーは私たちのわずかな善行も受け入れ、大きな報奨で報いてくださいます。感謝は恵みを守り、さらに増やします。そして信仰の次に最大の感謝は礼拝です。",
+      id: "Allah menerima amal kita yang sedikit dan membalasnya dengan pahala yang besar. Syukur menjaga nikmat dan menambahnya, dan setelah iman, syukur terbesar adalah shalat.",
+      ar: "الشكور يقبل من عباده اليسيرَ من العمل، ويجازيهم عليه الكثيرَ من الأجر. والشكر يحفظ النعم ويزيدها، وأعظم الشكر بعد الإيمان الصلاة.",
+    },
+    points: [
+      {
+        en: "Ash-Shakur accepts even a small deed from His servants and rewards it with a great reward (al-Sa‘di). A man moved a thorny branch off the road; Allah appreciated it and forgave him (Qur'an 35:30; 64:17; Bukhari 652).", bn: "আশ-শাকূর তাঁর বান্দাদের সামান্য আমলও কবুল করেন এবং এর জন্য বিরাট প্রতিদান দেন (সা‘দী)। এক ব্যক্তি রাস্তা থেকে একটি কাঁটাযুক্ত ডাল সরিয়ে দিয়েছিল; আল্লাহ তার এ কাজের কদর করলেন এবং তাকে ক্ষমা করে দিলেন (কুরআন ৩৫:৩০; ৬৪:১৭; বুখারি ৬৫২)।",
+        ja: "アッ・シャクールは、しもべのわずかな善行も受け入れ、大きな報奨で報いてくださるお方です（サアディー）。道からとげのある枝をどけた男がいました。アッラーはその行いを嘉し（よみし）、彼を赦されました（クルアーン 35:30、64:17、ブハーリー 652）。",
+        id: "Asy-Syakur menerima amal yang sedikit dari hamba-hamba-Nya dan membalasnya dengan pahala yang besar (as-Sa‘di). Seorang lelaki menyingkirkan dahan berduri dari jalan; Allah menghargainya lalu mengampuninya (QS 35:30; 64:17; Bukhari 652).",
+        ar: "الشكور: يقبل من عباده اليسيرَ من العمل، ويجازيهم عليه الكثيرَ من الأجر؛ رجلٌ أزاح غصنَ شوكٍ عن الطريق فشكر اللهُ له فغفر له (فاطر ٣٠؛ التغابن ١٧؛ البخاري ٦٥٢).",
+      },
+      {
+        en: "True thanks: the heart admits the blessing is from Allah, the tongue praises Him, the body obeys Him, and we never use His blessings to disobey Him (al-Sa‘di on 2:152 and 34:13).", bn: "প্রকৃত শোকর: অন্তর স্বীকার করে যে নিয়ামত আল্লাহর পক্ষ থেকে, জিহ্বা তাঁর প্রশংসা করে, দেহ তাঁর আনুগত্য করে, আর আমরা কখনো তাঁর নিয়ামত দিয়ে তাঁর অবাধ্যতা করি না (সা‘দী, ২:১৫২ ও ৩৪:১৩)।",
+        ja: "本当の感謝とは、恵みはアッラーからのものだと心で認め、舌でかれを讃え、体でかれに従い、その恵みを罪に使わないことです（サアディー、2:152・34:13）。",
+        id: "Syukur sejati: hati mengakui nikmat itu dari Allah, lisan memuji-Nya, anggota badan menaati-Nya, dan nikmat-Nya tidak dipakai untuk bermaksiat (as-Sa‘di, 2:152 dan 34:13).",
+        ar: "الشكر: أن يُقِرَّ القلبُ بأن النعمة من الله، ويُثنيَ اللسان، وتُطيعَ الجوارح، وألّا يُستعانَ بنِعَمِه على معصيته (السعدي على البقرة ١٥٢ وسبأ ١٣).",
+      },
+      {
+        en: "Allah tells us few of His servants are grateful (34:13). When many forget Him, be among the few who thank Him; glad tidings to the strangers (Muslim 145).", bn: "আল্লাহ জানিয়েছেন, কৃতজ্ঞ বান্দার সংখ্যা কম (৩৪:১৩)। যখন অনেকে তাঁকে ভুলে যায়, তখন সেই অল্প কয়েকজনের মধ্যে থাকুন যারা তাঁর শোকর করে; অপরিচিতদের জন্য সুসংবাদ (মুসলিম ১৪৫)।",
+        ja: "アッラーは、感謝するしもべは少ないと告げておられます（34:13）。多くの人がかれを忘れる時こそ、感謝する少数の一人になりましょう。「よそ者たちに幸いあれ」（ムスリム 145）。",
+        id: "Allah memberitakan bahwa sedikit hamba-Nya yang bersyukur (34:13). Saat banyak orang lupa kepada-Nya, jadilah bagian dari yang sedikit itu; beruntunglah orang-orang yang asing (Muslim 145).",
+        ar: "﴿وَقَلِيلٌ مِّنْ عِبَادِىَ ٱلشَّكُورُ﴾: كُن من القِلّةِ الشاكرين حين ينسى الكثيرون، ولا تستوحش من الغُربة؛ «فَطُوبَى لِلْغُرَبَاءِ» (مسلم ١٤٥).",
+      },
+      {
+        en: "After faith, prayer is the greatest thanks. He ﷺ prayed at night until his feet cracked; when asked why, he said: “Shouldn’t I love to be a thankful slave (of Allah)?” (Bukhari 4837)", bn: "ঈমানের পর সালাতই সবচেয়ে বড় শোকর। নবী ﷺ রাতে এত দীর্ঘ সালাত আদায় করতেন যে তাঁর পা ফেটে যেত; কারণ জিজ্ঞেস করা হলে তিনি বললেন: “আমি কি কৃতজ্ঞ বান্দা হতে ভালোবাসব না?” (বুখারি ৪৮৩৭)",
+        ja: "信仰の次に、礼拝こそ最大の感謝です。預言者ﷺは足がひび割れるほど夜の礼拝に立ち、理由を問われて「感謝するしもべでありたいと思わないことがあろうか」と言われました（ブハーリー 4837）。",
+        id: "Setelah iman, shalat adalah syukur terbesar. Beliau ﷺ shalat malam hingga kedua kaki beliau pecah-pecah; ketika ditanya, beliau bersabda: “Tidakkah aku suka menjadi hamba yang bersyukur?” (Bukhari 4837)",
+        ar: "الصلاة أعظم الشكر بعد الإيمان: قام ﷺ الليلَ حتى تفطّرت قدماه، فلمّا سُئل قال: «أَفَلاَ أُحِبُّ أَنْ أَكُونَ عَبْدًا شَكُورًا» (البخاري ٤٨٣٧).",
+      },
+      {
+        en: "Prayer is the first deed we will be asked about: “Indeed the first deed by which a servant will be called to account on the Day of Resurrection is his Salat.” (Tirmidhi 413)", bn: "সালাতই প্রথম আমল, যার হিসাব নেওয়া হবে: “কিয়ামতের দিন বান্দার আমলের মধ্যে সর্বপ্রথম তার সালাতের হিসাব নেওয়া হবে।” (তিরমিযি ৪১৩)",
+        ja: "礼拝は最初に問われる行いです。「審判の日に、しもべが行いの中で最初に清算されるのは、その礼拝です」（ティルミズィー 413）。",
+        id: "Shalat adalah amal pertama yang akan dihisab: “Sesungguhnya amal seorang hamba yang pertama kali dihisab pada hari kiamat adalah shalatnya.” (Tirmidzi 413)",
+        ar: "أوّلُ ما يُحاسَب عليه العبد صلاتُه: «إِنَّ أَوَّلَ مَا يُحَاسَبُ بِهِ الْعَبْدُ يَوْمَ الْقِيَامَةِ مِنْ عَمَلِهِ صَلاَتُهُ» (الترمذي ٤١٣).",
+      },
+      {
+        en: "The five prayers are like a river at your door in which you bathe five times a day: “That is the example of the five prayers with which Allah blots out (annuls) evil deeds.” (Bukhari 528)", bn: "পাঁচ ওয়াক্ত সালাত যেন ঘরের দরজার সামনে একটি নদী, যেখানে কেউ দিনে পাঁচবার গোসল করে: “এটাই পাঁচ ওয়াক্ত সালাতের উদাহরণ; এর মাধ্যমে আল্লাহ গুনাহসমূহ মুছে দেন।” (বুখারি ৫২৮)",
+        ja: "五回の礼拝は、家の戸口を流れる川で一日五回体を洗うようなものです。「それが五回の礼拝のたとえです。アッラーはそれによって罪を消し去られます」（ブハーリー 528）。",
+        id: "Shalat lima waktu seperti sungai di depan pintu rumah, tempat seseorang mandi lima kali sehari: “Itulah perumpamaan shalat lima waktu; dengannya Allah menghapus kesalahan-kesalahan.” (Bukhari 528)",
+        ar: "الصلوات الخمس كنهرٍ على باب أحدكم يغتسل فيه كلَّ يومٍ خمسًا: «فَذَلِكَ مِثْلُ الصَّلَوَاتِ الْخَمْسِ، يَمْحُو اللَّهُ بِهَا الْخَطَايَا» (البخاري ٥٢٨).",
+      },
+    ],
+    action: {
+      en: "Pray all five prayers on time this week: at work, in the lab, at school or on a trip, find a quiet corner and pray. If there is one prayer you usually miss, start the year with that one. Each night, say alhamdulillah for one blessing from your day.", bn: "এই সপ্তাহে পাঁচ ওয়াক্ত সালাত সময়মতো আদায় করুন: কর্মস্থলে, ল্যাবে, স্কুলে বা সফরে, একটি নিরিবিলি কোণ খুঁজে সালাত পড়ুন। যদি এমন কোনো সালাত থাকে যা সাধারণত ছুটে যায়, তবে নতুন বছর সেটি দিয়েই শুরু করুন। আর প্রতি রাতে দিনের একটি নিয়ামতের জন্য বলুন “আলহামদুলিল্লাহ”।",
+      ja: "今週は五回の礼拝を時間通りに行いましょう。職場でも研究室でも学校でも旅先でも、静かな場所を見つけて礼拝しましょう。いつも逃しがちな礼拝があれば、新年はその礼拝から始めましょう。毎晩、その日の恵みを一つ思い出して「アルハムドゥリッラー」と言いましょう。",
+      id: "Pekan ini, tunaikan shalat lima waktu tepat waktu: di tempat kerja, di laboratorium, di sekolah, atau dalam perjalanan, carilah sudut yang tenang dan shalatlah. Jika ada satu shalat yang biasanya terlewat, mulailah tahun ini dengan shalat itu. Setiap malam, ucapkan alhamdulillah atas satu nikmat hari itu.",
+      ar: "صلِّ الصلوات الخمس في وقتها هذا الأسبوع: في العمل أو المختبر أو المدرسة أو السفر، ابحث عن مكان هادئ وصلِّ. وإن كانت هناك صلاة تفوتك عادةً فابدأ العام بها. وقل كل ليلة «الحمد لله» على نعمة واحدة من يومك.",
+    },
+    arabicDhikr: "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+    evidence: [
+      { label: "Qur'an 14:7", link: "https://quran.com/14/7" },
+      { label: "Qur'an 35:30", link: "https://quran.com/35/30" },
+      { label: "Qur'an 64:17", link: "https://quran.com/64/17" },
+      { label: "Qur'an 2:152", link: "https://quran.com/2/152" },
+      { label: "Qur'an 34:13", link: "https://quran.com/34/13" },
+      { label: "Bukhari 652", link: "https://sunnah.com/bukhari:652" },
+      { label: "Muslim 145", link: "https://sunnah.com/muslim:145" },
+      { label: "Bukhari 4837", link: "https://sunnah.com/bukhari:4837" },
+      { label: "Tirmidhi 413", link: "https://sunnah.com/tirmidhi:413" },
+      { label: "Bukhari 528", link: "https://sunnah.com/bukhari:528" },
+      { label: "Abu Dawud 1522", link: "https://sunnah.com/abudawud:1522" },
+    ],
+  },
+  {
     date: "2026-12-25",
     hijri: { en: "Rajab 1448", bn: "রজব ১৪৪৮", ja: "ヒジュラ暦1448年 ラジャブ月", id: "Rajab 1448", ar: "رجب ١٤٤٨هـ" },
     title: {

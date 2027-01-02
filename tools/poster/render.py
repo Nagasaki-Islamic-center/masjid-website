@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render a poster artboard (.dc.html from the posters canvas) to a 1080x1080 PNG.
+"""Render a poster artboard (.dc.html from the posters canvas) to a PNG (1080 wide; the height comes from the artboard's $preview, default 1080).
 
 Usage:  python3 tools/poster/render.py <artboard.dc.html> src/assets/posters/YYYY-MM-DD-short-title.png
 
@@ -42,17 +42,20 @@ def build(src: str) -> str:
 
 async def main(inp, out):
     from playwright.async_api import async_playwright
-    html = build(open(inp, encoding="utf-8").read())
+    raw = open(inp, encoding="utf-8").read()
+    m = re.search(r'"\$preview"\s*:\s*\{[^}]*"height"\s*:\s*(\d+)', raw)
+    H = int(m.group(1)) if m else 1080
+    html = build(raw)
     tmp = pathlib.Path(out).with_suffix(".render.html")
     tmp.write_text(html, encoding="utf-8")
     async with async_playwright() as p:
         kw = {"executable_path": "/usr/bin/google-chrome"} if os.path.exists("/usr/bin/google-chrome") else {}
         b = await p.chromium.launch(**kw)
-        pg = await b.new_page(viewport={"width": 1080, "height": 1080})
+        pg = await b.new_page(viewport={"width": 1080, "height": H})
         await pg.goto(tmp.resolve().as_uri())
         await pg.evaluate("document.fonts.ready")
         await pg.wait_for_timeout(500)
-        await pg.screenshot(path=out, clip={"x": 0, "y": 0, "width": 1080, "height": 1080})
+        await pg.screenshot(path=out, clip={"x": 0, "y": 0, "width": 1080, "height": H})
         await b.close()
     tmp.unlink()
     print("saved", out)
